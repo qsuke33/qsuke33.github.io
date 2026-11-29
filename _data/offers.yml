@@ -7,7 +7,11 @@
 #  pixel: 同じく広告リンクに含まれる 1x1 の計測用画像の src（あれば）
 #  note:  ボタンの下に出す一言（任意）
 # =============================================================
-ideco: []
+ideco:
+  - name: "松井証券ではじめるiDeCo"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BGUE3+6FLN3M+3XCC+BXIYQ"
+    pixel: "https://www18.a8.net/0.gif?a8mat=4BGUE3+6FLN3M+3XCC+BXIYQ"
+    note: "申し込みや手数料の条件は、リンク先の公式サイトで確認してください"
 loan: []
 tedori: []
 nenshu-kabe: []
