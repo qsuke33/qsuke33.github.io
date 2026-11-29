@@ -27,7 +27,10 @@ rakuten_mobile_referral_url: "https://r10.to/h55HcN"
 
 # お問い合わせフォーム（Googleフォーム等）のURL。空欄なら「準備中」と表示。
 # X（旧Twitter）のユーザー名（@なし）。入れると記事の共有ボタンとフッターに反映
-x_username: ""
+x_username: "qsuke33"
+twitter:
+  username: qsuke33
+  card: summary_large_image
 
 contact_form_url: ""
 
