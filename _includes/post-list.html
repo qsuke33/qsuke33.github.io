@@ -9,9 +9,8 @@
       <span class="noimage">No Image</span>
       {%- endif -%}
       <div class="card-text">
-        {% unless post.pr == false %}<span class="card-pr">PR</span>{% endunless %}
         <h2>{{ post.title }}</h2>
-        <p class="post-meta">{{ post.date | date: '%Y年%-m月%-d日' }}{% if post.category %} ・ {{ post.category }}{% endif %}</p>
+        <p class="post-meta"><span>{{ post.date | date: '%Y年%-m月%-d日' }}{% if post.category %} ・ {{ post.category }}{% endif %}</span>{% unless post.pr == false %}<span class="card-pr">PR</span>{% endunless %}</p>
       </div>
     </a>
   </li>

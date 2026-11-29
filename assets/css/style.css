@@ -28,7 +28,10 @@ main.wrap { padding-top: 20px; padding-bottom: 40px; }
 .post-card a:hover { border-color: var(--accent); }
 .post-card img, .post-card .noimage { flex: 0 0 96px; width: 96px; height: 96px; object-fit: cover; border-radius: 6px; background: #eee; }
 .post-card .noimage { display: flex; align-items: center; justify-content: center; font-size: .7rem; color: var(--muted); }
-.card-text { min-width: 0; }
+.card-text { min-width: 0; flex: 1; display: flex; flex-direction: column; }
+.card-text .post-meta { margin-top: auto; display: flex; align-items: center; gap: 8px; }
+.card-text .post-meta .card-pr { margin-left: auto; flex: none; }
+.card-text .post-meta > span:first-child { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .card-text h2 { font-size: 1rem; line-height: 1.5; margin: 2px 0 4px; }
 .card-pr { font-size: .65rem; color: var(--muted); border: 1px solid var(--line); padding: 0 5px; border-radius: 3px; }
 .post-meta { margin: 0; font-size: .8rem; color: var(--muted); }
