@@ -227,3 +227,6 @@ main.wrap { padding-top: 20px; padding-bottom: 40px; }
 /* 大きな数字がはみ出さないように */
 .fs-big, .fs-sub, .result-value { overflow-wrap: anywhere; }
 .result-table td:last-child { white-space: normal; overflow-wrap: anywhere; }
+.share-x { margin: 24px 0 0; text-align: center; }
+.btn-x { display: inline-block; flex: none; padding: 8px 20px; background: transparent; color: var(--fg); border: 1px solid var(--line); font-size: .85rem; font-weight: 700; }
+.buy-buttons .btn { padding: 12px 8px; font-size: .9rem; white-space: nowrap; }

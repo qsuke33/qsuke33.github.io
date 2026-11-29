@@ -1,0 +1,5 @@
+{%- comment -%} 記事をXで共有するボタン。_config.yml の x_username があれば「@ユーザー名より」も付く {%- endcomment -%}
+{%- capture share_text -%}{{ page.title }}{%- endcapture -%}
+<p class="share-x">
+  <a class="btn btn-x" href="https://x.com/intent/post?text={{ share_text | cgi_escape }}&url={{ page.url | absolute_url | cgi_escape }}{% if site.x_username and site.x_username != '' %}&via={{ site.x_username }}{% endif %}" target="_blank" rel="noopener">𝕏 でシェアする</a>
+</p>
