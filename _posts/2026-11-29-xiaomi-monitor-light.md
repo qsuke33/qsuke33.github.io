@@ -4,7 +4,7 @@ date: 2026-11-29 18:39:09 +0900
 product: "Xiaomi モニター掛け式ライト（Mi Computer Monitor Light Bar）"
 category: "デスク周り"
 image: /assets/images/posts/xiaomi-monitor-light/7.jpg
-amazon_url: "https://www.amazon.co.jp/s?k=Xiaomi+%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E6%8E%9B%E3%81%91%E5%BC%8F%E3%83%A9%E3%82%A4%E3%83%88"
+amazon_asin: B08W2C5W59
 rakuten_url: "https://search.rakuten.co.jp/search/mall/Xiaomi+%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E6%8E%9B%E3%81%91%E5%BC%8F%E3%83%A9%E3%82%A4%E3%83%88/"
 ---
 
@@ -43,7 +43,7 @@ rakuten_url: "https://search.rakuten.co.jp/search/mall/Xiaomi+%E3%83%A2%E3%83%8B
 | 消費電力 | 5W（入力 5V/1A） |
 | 電源 | USB Type-C |
 | リモコン | 2.4GHzワイヤレス、単4電池2本 |
-| 対応モニター | 厚さ32mmまでのデスクトップ用モニター（ノートパソコンは非推奨） |
+| 対応モニター | 厚さ32mmまでのデスクトップ用モニター |
 
 ※メーカー公式サイトと製品の箱の表記をもとにしています。
 
@@ -81,14 +81,13 @@ rakuten_url: "https://search.rakuten.co.jp/search/mall/Xiaomi+%E3%83%A2%E3%83%8B
 
 メーカーによると、光が手前（手元）に向かうように設計されていて、画面に光が映り込みにくくなっています。
 
-## 気になるところ
+## 購入前のチェックポイント
 
-- **リモコンは電池式**です。単4電池2本が必要です。
+- **デスクトップ用モニター向け**です（厚さ32mmまで対応）。
+- 電源はUSBなので、パソコンやUSB充電器から給電できます。
+- リモコンは単4電池2本で動きます。
 
-![Xiaomi モニター掛け式ライト（Mi Computer Monitor Light Bar）](/assets/images/posts/xiaomi-monitor-light/4.jpg)
-
-- **ノートパソコンには向きません**。メーカーは厚さ32mmまでのデスクトップ用モニターでの使用を推奨しています。
-- 給電用に、パソコンやUSB充電器の**USBポートが1つ必要**です。
+![Xiaomi モニター掛け式ライトのリモコン（単4電池2本）](/assets/images/posts/xiaomi-monitor-light/4.jpg)
 
 ## まとめ：机を広く使いながら、手元を明るくしたい人に
 
