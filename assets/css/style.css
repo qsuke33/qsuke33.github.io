@@ -231,3 +231,5 @@ main.wrap { padding-top: 20px; padding-bottom: 40px; }
 .btn-x { display: inline-block; flex: none; padding: 8px 20px; background: transparent; color: var(--fg); border: 1px solid var(--line); font-size: .85rem; font-weight: 700; }
 .buy-buttons .btn { padding: 12px 8px; font-size: .9rem; white-space: nowrap; }
 .footer-nav a { display: inline-block; white-space: nowrap; }
+.rm-banner { padding-bottom: 22px; }
+.rm-pr { top: auto; bottom: 8px; right: 10px; }
