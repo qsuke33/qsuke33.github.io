@@ -1,20 +1,21 @@
 ---
-title: "【Xiaomiモニターライト レビュー】モニターに掛けるだけで手元が明るく。リモコンで明るさも色も変えられる"
+title: "Xiaomi（シャオミ）モニターライト レビュー｜掛けるだけで手元が明るい、リモコンで調光できる"
 date: 2026-11-29 18:39:09 +0900
 product: "Xiaomi モニター掛け式ライト（Mi Computer Monitor Light Bar）"
 category: "デスク周り"
 image: /assets/images/posts/xiaomi-monitor-light/7.jpg
 amazon_asin: B08W2C5W59
 rakuten_url: "https://search.rakuten.co.jp/search/mall/Xiaomi+%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E6%8E%9B%E3%81%91%E5%BC%8F%E3%83%A9%E3%82%A4%E3%83%88/"
+description: "Xiaomi（シャオミ）のモニター掛け式ライト（Mi Computer Monitor Light Bar）を実際の写真でレビュー。モニターに掛けるだけで手元を照らし、リモコンで明るさと色温度（2700〜6500K）を変えられます。スペック・取り付け方・対応モニターもまとめました。"
 ---
 
 **夜にパソコンを使うとき、キーボードや手元が暗くて困っていませんか？**
 
 デスクライトを置くと机が狭くなるし、光が画面に映り込むこともあります。そこで買ったのが、**Xiaomi（シャオミ）のモニター掛け式ライト**です。モニターの上に引っかけるだけで、手元を照らしてくれます。
 
-![Xiaomi モニター掛け式ライト（Mi Computer Monitor Light Bar）](/assets/images/posts/xiaomi-monitor-light/7.jpg)
+![Xiaomi モニターライトを電球色で点灯したところ](/assets/images/posts/xiaomi-monitor-light/7.jpg)
 
-## 結論：机を広く使いたい人のデスクライトはこれ
+## 結論：Xiaomi モニターライトは机を広く使いたい人のデスクライト
 
 - **モニターに掛けるだけ**。机の上にスタンドを置かないので場所をとらない
 - **手元のリモコン**で、明るさと色（白い光〜電球色）を変えられる
@@ -49,33 +50,33 @@ rakuten_url: "https://search.rakuten.co.jp/search/mall/Xiaomi+%E3%83%A2%E3%83%8B
 
 ## 開封：中身はシンプルな4点
 
-![Xiaomi モニター掛け式ライト（Mi Computer Monitor Light Bar）](/assets/images/posts/xiaomi-monitor-light/1.jpg)
+![Xiaomi モニターライト（Mi Computer Monitor Light Bar）の箱](/assets/images/posts/xiaomi-monitor-light/1.jpg)
 
 中に入っているのは、**ライト本体・リモコン・モニターに掛ける部品・USBケーブル**の4点です。
 
-![Xiaomi モニター掛け式ライト（Mi Computer Monitor Light Bar）](/assets/images/posts/xiaomi-monitor-light/2.jpg)
+![Xiaomi モニターライトの開封時の中身](/assets/images/posts/xiaomi-monitor-light/2.jpg)
 
-![Xiaomi モニター掛け式ライト（Mi Computer Monitor Light Bar）](/assets/images/posts/xiaomi-monitor-light/3.jpg)
+![Xiaomi モニターライトの付属品（本体・リモコン・クリップ・USBケーブル）](/assets/images/posts/xiaomi-monitor-light/3.jpg)
 
-## よいところ
+## Xiaomi モニターライトのよいところ
 
 ### 1. 白い光と電球色を切り替えられる
 
 記事の最初の写真が電球色、下の写真が白い光です。同じモニターで切り替えています。作業中はすっきりした白、夜はやわらかい電球色、と使い分けられます。
 
-![Xiaomi モニター掛け式ライト（Mi Computer Monitor Light Bar）](/assets/images/posts/xiaomi-monitor-light/6.jpg)
+![Xiaomi モニターライトを白い光で点灯したところ](/assets/images/posts/xiaomi-monitor-light/6.jpg)
 
 ### 2. 机の上のリモコンで操作できる
 
 丸いリモコンは、キーボードの横に置いておけます（写真の右側）。ライト本体に手を伸ばさなくても、手元で明るさや色を変えられます。
 
-![Xiaomi モニター掛け式ライト（Mi Computer Monitor Light Bar）](/assets/images/posts/xiaomi-monitor-light/8.jpg)
+![Xiaomi モニターライトのリモコンを机に置いたところ](/assets/images/posts/xiaomi-monitor-light/8.jpg)
 
 ### 3. 取り付けはモニターに掛けるだけ
 
 モニターの上に部品を引っかけて、ライト本体を載せるだけです。ネジや工具はいりません。USBケーブルは、モニターに掛ける部品の側に差し込みます。
 
-![Xiaomi モニター掛け式ライト（Mi Computer Monitor Light Bar）](/assets/images/posts/xiaomi-monitor-light/5.jpg)
+![Xiaomi モニターライトのクリップをモニターに掛けたところ](/assets/images/posts/xiaomi-monitor-light/5.jpg)
 
 ### 4. 画面に映り込みにくい設計
 

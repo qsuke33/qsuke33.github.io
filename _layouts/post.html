@@ -24,3 +24,7 @@ layout: default
 
   {% include related-posts.html %}
 </article>
+{%- if page.section == "money" -%}{%- assign crumb_name = "記事" -%}{%- assign crumb_url = "/" -%}{%- else -%}{%- assign crumb_name = "買ってよかったもの" -%}{%- assign crumb_url = "/reviews/" -%}{%- endif %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":{{ '/' | absolute_url | jsonify }}},{"@type":"ListItem","position":2,"name":{{ crumb_name | jsonify }},"item":{{ crumb_url | absolute_url | jsonify }}},{"@type":"ListItem","position":3,"name":{{ page.title | jsonify }},"item":{{ page.url | absolute_url | jsonify }}}]}
+</script>
