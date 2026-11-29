@@ -17,7 +17,7 @@ permalink: /tools/furusato/
   <h1 class="post-title">ふるさと納税 控除上限額シミュレーター</h1>
   <p class="tool-lead">2026年（令和8年）1〜12月に寄付する分の、<strong>自己負担2,000円で済む寄付額の上限の目安</strong>を計算します。令和8年度税制改正（基礎控除・給与所得控除の引き上げ）を反映しています。入力内容はこの端末の中だけで計算し、どこにも送信しません。</p>
 
-  <form id="calc" class="tool-form" onsubmit="return false">
+  <form id="calc" class="tool-form">
     <label>給与の年収（額面）
       <span class="field"><input id="income" type="number" inputmode="numeric" min="0" step="1" value="500"> 万円</span>
     </label>
@@ -42,6 +42,7 @@ permalink: /tools/furusato/
       <span class="field"><input id="other" type="number" inputmode="numeric" min="0" step="0.1" value="0"> 万円</span>
       <small>iDeCo・生命保険料控除・医療費控除などの合計。わからなければ0のままでOK。</small>
     </label>
+    <button type="submit" class="btn btn-run">計算する</button>
   </form>
 
   <section class="tool-result" aria-live="polite">
@@ -115,8 +116,13 @@ permalink: /tools/furusato/
     $('breakdown').innerHTML = rows.map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td></tr>'; }).join('');
   }
 
-  $('calc').addEventListener('input', calc);
-  $('calc').addEventListener('change', calc);
+  $('calc').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (document.activeElement) document.activeElement.blur();
+    calc();
+    var res = document.querySelector('.tool-result');
+    if (res) { var r = res.getBoundingClientRect(); if (r.top < 0 || r.top > window.innerHeight * 0.6) window.scrollBy({ top: r.top - 12, behavior: 'smooth' }); }
+  });
   calc();
 })();
 </script>

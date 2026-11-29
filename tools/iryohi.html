@@ -9,7 +9,7 @@ permalink: /tools/iryohi/
   <h1 class="post-title">医療費控除シミュレーター</h1>
   <p class="tool-lead">1年間（1〜12月）に家族で払った医療費から、<strong>確定申告でいくら税金が戻るか</strong>を計算します。市販薬の控除（セルフメディケーション税制）とどちらが得かも比べられます。入力内容はこの端末の中だけで計算し、どこにも送信しません。</p>
 
-  <form id="calc" class="tool-form" onsubmit="return false">
+  <form id="calc" class="tool-form">
     <label>申告する人の給与年収（額面）
       <span class="field"><input id="income" type="number" inputmode="numeric" min="0" step="1" value="500"> 万円</span>
       <small>家族の医療費は、所得の多い人がまとめて申告すると戻る額が大きくなりやすいです。</small>
@@ -26,6 +26,7 @@ permalink: /tools/iryohi/
       <span class="field"><input id="otc" type="number" inputmode="numeric" min="0" step="1000" value="0"> 円</span>
       <small>レシートに★や「控除対象」と書かれた市販薬。健康診断などを受けていることが条件です。</small>
     </label>
+    <button type="submit" class="btn btn-run">計算する</button>
   </form>
 
   <section class="tool-result" aria-live="polite">
@@ -107,8 +108,13 @@ permalink: /tools/iryohi/
     $('breakdown').innerHTML = rows.map(function (x) { return '<tr><td>' + x[0] + '</td><td>' + x[1] + '</td></tr>'; }).join('');
   }
 
-  $('calc').addEventListener('input', calc);
-  $('calc').addEventListener('change', calc);
+  $('calc').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (document.activeElement) document.activeElement.blur();
+    calc();
+    var res = document.querySelector('.tool-result');
+    if (res) { var r = res.getBoundingClientRect(); if (r.top < 0 || r.top > window.innerHeight * 0.6) window.scrollBy({ top: r.top - 12, behavior: 'smooth' }); }
+  });
   calc();
 })();
 </script>

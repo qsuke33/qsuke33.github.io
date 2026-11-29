@@ -83,7 +83,7 @@ permalink: /tools/fire/
     var list = [];
     for (var i = 0; i < 3; i++) {
       var a = val('a' + i), m = val('m' + i);
-      if (a !== null && m !== null && a >= 0 && a < 100) list.push({ age: Math.round(a), monthly: Math.max(0, m) * 10000 });
+      if (a !== null && m !== null && a >= 0 && a < 100) list.push({ age: Math.round(a), monthly: Math.min(Math.max(0, m), 100000) * 10000 });
     }
     return list.sort(function (x, y) { return x.age - y.age; });
   }

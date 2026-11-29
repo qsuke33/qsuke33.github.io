@@ -9,7 +9,7 @@ permalink: /tools/fukugyo/
   <h1 class="post-title">副業の税金シミュレーター</h1>
   <p class="tool-lead">会社員が副業で稼いだとき、<strong>税金がいくら増えるか</strong>と、<strong>確定申告が必要か（20万円ルール）</strong>を判定します。2026年（令和8年）の税制に対応しています。入力内容はこの端末の中だけで計算し、どこにも送信しません。</p>
 
-  <form id="calc" class="tool-form" onsubmit="return false">
+  <form id="calc" class="tool-form">
     <label>本業の給与年収（額面）
       <span class="field"><input id="income" type="number" inputmode="numeric" min="0" step="1" value="500"> 万円</span>
     </label>
@@ -26,6 +26,7 @@ permalink: /tools/fukugyo/
       <span class="field"><input id="cost" type="number" inputmode="numeric" min="0" step="1" value="10"> 万円</span>
       <small>仕入れ代、通信費や道具代のうち副業に使った分など。</small>
     </label>
+    <button type="submit" class="btn btn-run">計算する</button>
   </form>
 
   <section class="tool-result" aria-live="polite">
@@ -111,8 +112,14 @@ permalink: /tools/fukugyo/
     $('breakdown').innerHTML = rows.map(function (x) { return '<tr><td>' + x[0] + '</td><td>' + x[1] + '</td></tr>'; }).join('');
   }
 
-  $('calc').addEventListener('input', calc);
-  $('calc').addEventListener('change', calc);
+  $('calc').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (document.activeElement) document.activeElement.blur();
+    calc();
+    var res = document.querySelector('.tool-result');
+    if (res) { var r = res.getBoundingClientRect(); if (r.top < 0 || r.top > window.innerHeight * 0.6) window.scrollBy({ top: r.top - 12, behavior: 'smooth' }); }
+  });
+  $('kind').addEventListener('change', calc);
   calc();
 })();
 </script>

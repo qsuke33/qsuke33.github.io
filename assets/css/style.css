@@ -206,3 +206,21 @@ main.wrap { padding-top: 20px; padding-bottom: 40px; }
 .lg-item { display: inline-flex; align-items: center; gap: 6px; }
 .chart-wrap svg { width: 100%; height: auto; }
 .chart-wrap .tip { width: 170px; font-size: .8rem; }
+/* スマホでの読みやすさ（全ツール共通） */
+.tool-form small { font-size: .85rem; }
+.result-label { font-size: 1rem; }
+.result-note { font-size: .92rem; }
+.result-table { font-size: .95rem; }
+.verdicts li { font-size: .95rem; }
+.v-mark { font-size: .8rem; }
+.breakdown { font-size: .92rem; }
+.kabe-table { font-size: .92rem; }
+.tool-lead { font-size: 1rem; }
+.btn-run { margin-top: 8px; }
+/* トップの楽天モバイル案内：サイトの他のカードと同じ落ち着いた色に */
+.rm-banner { background: var(--card); border: 1px solid var(--line); }
+.rm-banner:hover { border-color: var(--accent); }
+.rm-banner strong { color: var(--accent); }
+/* 大きな数字がはみ出さないように */
+.fs-big, .fs-sub, .result-value { overflow-wrap: anywhere; }
+.result-table td:last-child { white-space: normal; overflow-wrap: anywhere; }

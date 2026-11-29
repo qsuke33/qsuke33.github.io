@@ -9,7 +9,7 @@ permalink: /tools/ideco/
   <h1 class="post-title">iDeCo 節税シミュレーター</h1>
   <p class="tool-lead">会社員・公務員が<strong>iDeCoに掛金を出すと、所得税と住民税がいくら安くなるか</strong>を計算します。<strong>2026年12月分（2027年1月引き落とし）から掛金の上限が引き上げられ</strong>、会社員は月6.2万円まで出せるようになります。入力内容はこの端末の中だけで計算し、どこにも送信しません。</p>
 
-  <form id="calc" class="tool-form" onsubmit="return false">
+  <form id="calc" class="tool-form">
     <label>給与の年収（額面）
       <span class="field"><input id="income" type="number" inputmode="numeric" min="0" step="1" value="500"> 万円</span>
     </label>
@@ -22,6 +22,7 @@ permalink: /tools/ideco/
     </label>
     <label class="check"><input id="age40" type="checkbox"> 40〜64歳</label>
     <label class="check"><input id="spouse" type="checkbox"> 配偶者控除を受けている</label>
+    <button type="submit" class="btn btn-run">計算する</button>
   </form>
 
   <section class="tool-result" aria-live="polite">
@@ -106,8 +107,13 @@ permalink: /tools/ideco/
     $('breakdown').innerHTML = rows.map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td></tr>'; }).join('');
   }
 
-  $('calc').addEventListener('input', calc);
-  $('calc').addEventListener('change', calc);
+  $('calc').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (document.activeElement) document.activeElement.blur();
+    calc();
+    var res = document.querySelector('.tool-result');
+    if (res) { var r = res.getBoundingClientRect(); if (r.top < 0 || r.top > window.innerHeight * 0.6) window.scrollBy({ top: r.top - 12, behavior: 'smooth' }); }
+  });
   calc();
 })();
 </script>

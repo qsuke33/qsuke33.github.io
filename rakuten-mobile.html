@@ -29,7 +29,7 @@ image: /assets/images/ogp.png
   </section>
 
   <h2 class="section-title">今のスマホ代と比べてみる</h2>
-  <form id="calc" class="tool-form" onsubmit="return false">
+  <form id="calc" class="tool-form">
     <label>今の毎月のスマホ代（1人分・税込）
       <span class="field"><input id="now" type="number" inputmode="numeric" min="0" step="100" value="7000"> 円</span>
       <small>端末代の分割払いは除いた、通信料だけの金額です。</small>
@@ -46,6 +46,7 @@ image: /assets/images/ogp.png
       <small>2人以上は家族割（1人あたり月110円引き）で計算します。</small>
     </label>
     <label class="check"><input id="mnp" type="checkbox" checked> 今の電話番号のまま乗り換える（MNP）</label>
+    <button type="submit" class="btn btn-run">計算する</button>
   </form>
 
   <section class="tool-result" aria-live="polite">
@@ -134,8 +135,13 @@ image: /assets/images/ogp.png
       ['1年目の合計メリット', yen(saveYear + pts)]
     ].map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td></tr>'; }).join('');
   }
-  $('calc').addEventListener('input', calc);
-  $('calc').addEventListener('change', calc);
+  $('calc').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (document.activeElement) document.activeElement.blur();
+    calc();
+    var res = document.querySelector('.tool-result');
+    if (res) { var r = res.getBoundingClientRect(); if (r.top < 0 || r.top > window.innerHeight * 0.6) window.scrollBy({ top: r.top - 12, behavior: 'smooth' }); }
+  });
   calc();
 })();
 </script>

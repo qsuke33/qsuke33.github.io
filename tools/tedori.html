@@ -9,7 +9,7 @@ permalink: /tools/tedori/
   <h1 class="post-title">手取り計算シミュレーター</h1>
   <p class="tool-lead">会社員の<strong>年収（額面）から手取り額</strong>を計算します。2026年（令和8年）の税制改正と、令和8年度の社会保険料率（4月から始まった子ども・子育て支援金を含む）を反映しています。入力内容はこの端末の中だけで計算し、どこにも送信しません。</p>
 
-  <form id="calc" class="tool-form" onsubmit="return false">
+  <form id="calc" class="tool-form">
     <label>給与の年収（額面・賞与込み）
       <span class="field"><input id="income" type="number" inputmode="numeric" min="0" step="1" value="500"> 万円</span>
     </label>
@@ -26,6 +26,7 @@ permalink: /tools/tedori/
       <label>70歳以上 <span class="field"><input id="dep_old" type="number" min="0" step="1" value="0"> 人</span></label>
       <small>15歳以下の子どもは扶養控除がないため、手取りに影響しません。</small>
     </fieldset>
+    <button type="submit" class="btn btn-run">計算する</button>
   </form>
 
   <section class="tool-result" aria-live="polite">
@@ -96,8 +97,13 @@ permalink: /tools/tedori/
     $('breakdown').innerHTML = rows.map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td></tr>'; }).join('');
   }
 
-  $('calc').addEventListener('input', calc);
-  $('calc').addEventListener('change', calc);
+  $('calc').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (document.activeElement) document.activeElement.blur();
+    calc();
+    var res = document.querySelector('.tool-result');
+    if (res) { var r = res.getBoundingClientRect(); if (r.top < 0 || r.top > window.innerHeight * 0.6) window.scrollBy({ top: r.top - 12, behavior: 'smooth' }); }
+  });
   calc();
 })();
 </script>

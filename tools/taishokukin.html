@@ -9,7 +9,7 @@ permalink: /tools/taishokukin/
   <h1 class="post-title">退職金の税金・手取りシミュレーター</h1>
   <p class="tool-lead">退職金（退職一時金）の額と勤続年数を入れると、<strong>かかる税金と手取り額</strong>を計算します。退職金は税金がとても優遇されていて、多くの人はほとんど税金がかかりません。入力内容はこの端末の中だけで計算し、どこにも送信しません。</p>
 
-  <form id="calc" class="tool-form" onsubmit="return false">
+  <form id="calc" class="tool-form">
     <label>退職金の額（額面）
       <span class="field"><input id="amount" type="number" inputmode="numeric" min="0" step="10" value="2000"> 万円</span>
     </label>
@@ -18,6 +18,7 @@ permalink: /tools/taishokukin/
       <small>1年未満の端数は切り上げます（例：22年3か月 → 23年）。</small>
     </label>
     <label class="check"><input id="disabled" type="checkbox"> 障害者になったことが直接の原因で退職した</label>
+    <button type="submit" class="btn btn-run">計算する</button>
   </form>
 
   <section class="tool-result" aria-live="polite">
@@ -93,8 +94,13 @@ permalink: /tools/taishokukin/
     $('breakdown').innerHTML = rows.map(function (x) { return '<tr><td>' + x[0] + '</td><td>' + x[1] + '</td></tr>'; }).join('');
   }
 
-  $('calc').addEventListener('input', calc);
-  $('calc').addEventListener('change', calc);
+  $('calc').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (document.activeElement) document.activeElement.blur();
+    calc();
+    var res = document.querySelector('.tool-result');
+    if (res) { var r = res.getBoundingClientRect(); if (r.top < 0 || r.top > window.innerHeight * 0.6) window.scrollBy({ top: r.top - 12, behavior: 'smooth' }); }
+  });
   calc();
 })();
 </script>

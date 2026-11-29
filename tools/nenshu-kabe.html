@@ -9,7 +9,7 @@ permalink: /tools/nenshu-kabe/
   <h1 class="post-title">年収の壁 早見表・判定ツール（2026年版）</h1>
   <p class="tool-lead">パート・アルバイトで働く人の<strong>年収（給与収入）を入れると、2026年（令和8年）のどの「壁」を超えるか</strong>がわかります。令和8年度税制改正で、所得税の壁は178万円、配偶者控除の壁は136万円に上がりました。</p>
 
-  <form id="calc" class="tool-form" onsubmit="return false">
+  <form id="calc" class="tool-form">
     <label>働く人の年収（給与・1〜12月の見込み）
       <span class="field"><input id="income" type="number" inputmode="numeric" min="0" step="1" value="130"> 万円</span>
     </label>
@@ -21,6 +21,7 @@ permalink: /tools/nenshu-kabe/
       </select>
     </label>
     <label class="check"><input id="ten20" type="checkbox"> 週20時間以上働いている（勤務先の社会保険に加入する可能性あり）</label>
+    <button type="submit" class="btn btn-run">判定する</button>
   </form>
 
   <section class="tool-result" aria-live="polite">
@@ -108,8 +109,13 @@ permalink: /tools/nenshu-kabe/
 
     $('verdicts').innerHTML = out.join('');
   }
-  $('calc').addEventListener('input', calc);
-  $('calc').addEventListener('change', calc);
+  $('calc').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (document.activeElement) document.activeElement.blur();
+    calc();
+    var res = document.querySelector('.tool-result');
+    if (res) { var r = res.getBoundingClientRect(); if (r.top < 0 || r.top > window.innerHeight * 0.6) window.scrollBy({ top: r.top - 12, behavior: 'smooth' }); }
+  });
   calc();
 })();
 </script>
