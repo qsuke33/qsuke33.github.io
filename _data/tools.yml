@@ -3,7 +3,7 @@
 - url: /tools/tedori/
   icon: wallet
   name: 手取り計算シミュレーター
-  summary: 年収（額面）から手取り・税金・社会保険料の内訳を計算
+  summary: 年収（額面）から手取りを計算。年収200万〜1500万円の早見表つき
 - url: /tools/fukugyo/
   icon: laptop
   name: 副業の税金シミュレーター
@@ -15,7 +15,7 @@
 - url: /tools/furusato/
   icon: gift
   name: ふるさと納税 控除上限額シミュレーター
-  summary: 自己負担2,000円で済む寄付額の上限の目安を計算
+  summary: 寄付額の上限の目安を計算。年収・家族別の早見表つき
 - url: /tools/ideco/
   icon: piggy
   name: iDeCo 節税シミュレーター

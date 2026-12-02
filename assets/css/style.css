@@ -239,3 +239,6 @@ main.wrap { padding-top: 20px; padding-bottom: 40px; }
 .post-list { grid-template-columns: minmax(0, 1fr); }
 .post-card, .post-card a { min-width: 0; max-width: 100%; }
 .card-text h2 { overflow-wrap: anywhere; }
+.hayami td, .hayami th { text-align: right; white-space: nowrap; }
+.hayami td:first-child, .hayami th:first-child { text-align: left; }
+.note-s { font-size: .82rem; color: var(--muted); }
