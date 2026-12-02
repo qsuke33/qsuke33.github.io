@@ -233,3 +233,9 @@ main.wrap { padding-top: 20px; padding-bottom: 40px; }
 .footer-nav a { display: inline-block; white-space: nowrap; }
 .rm-banner { padding-bottom: 22px; }
 .rm-pr { top: auto; bottom: 8px; right: 10px; }
+/* ヘッダーのメニュー：項目が増えても折り返しで崩れないように */
+.site-nav { display: flex; flex-wrap: wrap; gap: 2px 14px; }
+.site-nav a, .site-nav a:first-child { margin-left: 0; white-space: nowrap; }
+.post-list { grid-template-columns: minmax(0, 1fr); }
+.post-card, .post-card a { min-width: 0; max-width: 100%; }
+.card-text h2 { overflow-wrap: anywhere; }
