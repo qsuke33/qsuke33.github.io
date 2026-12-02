@@ -4,7 +4,7 @@ date: 2026-11-30 21:36:36 +0900
 product: "BOOX Picco（ブークス ピッコ）"
 category: "ガジェット"
 image: /assets/images/posts/boox-picco/3.jpg
-amazon_url: "https://www.amazon.co.jp/s?k=BOOX+Picco"
+amazon_asin: B0HKJLY83D
 description: "BOOX Picco（ブークス ピッコ）を実際の写真でレビュー。トランプサイズ・約58gの3.97インチ電子ペーパー端末で、フロントライト付き、物理ボタンでページ送り。保護フィルム3枚付き。青空文庫を縦書き・横書きで読んだ様子やスペックもまとめました。"
 rakuten_url: "https://search.rakuten.co.jp/search/mall/BOOX+Picco/"
 ---
