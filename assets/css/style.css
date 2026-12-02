@@ -242,3 +242,7 @@ main.wrap { padding-top: 20px; padding-bottom: 40px; }
 .hayami td, .hayami th { text-align: right; white-space: nowrap; }
 .hayami td:first-child, .hayami th:first-child { text-align: left; }
 .note-s { font-size: .82rem; color: var(--muted); }
+.blogmura { margin: 28px 0 8px; padding: 14px 16px; text-align: center; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+.blogmura-lead { margin: 0 0 8px; font-size: .88rem; color: var(--muted); }
+.blogmura img { display: inline-block; vertical-align: middle; }
+.blogmura-text { display: block; font-size: .8rem; margin-top: 4px; }
