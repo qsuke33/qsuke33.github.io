@@ -31,11 +31,6 @@ layout: default
 <h2 class="section-title"><a href="{{ '/money/' | relative_url }}">資産運用・お金の記事</a></h2>
 {% include post-list.html posts=money %}
 {%- endif -%}
-{%- assign guides = site.pages | where: "reading", true | sort: "date" | reverse -%}
-{%- if guides.size > 0 %}
-<h2 class="section-title"><a href="{{ '/yomimono/' | relative_url }}">読みもの</a></h2>
-{% include post-list.html posts=guides %}
-{%- endif -%}
 {%- if reviews.size > 0 %}
 <h2 class="section-title"><a href="{{ '/reviews/' | relative_url }}">買ってよかったもの</a></h2>
 {% include post-list.html posts=reviews %}
