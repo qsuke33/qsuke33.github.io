@@ -5,7 +5,7 @@
   thumb_text: "医療費控除|いくら戻る？"   # 大きく出す文字。| で改行（2〜3行）
   thumb_sub: "2026年分の確定申告"          # 上に小さく出す文字（任意）
   thumb_color: "#1d5b8f"                   # 背景色（任意。なければカテゴリの色）
-  thumb_icon: "medical"                    # イラスト（任意）：medical / gift / chart / phone / coins / chat
+  thumb_icon: "medical"                    # イラスト（任意）：medical / gift / chart / phone / coins / chat / doc
 
 出力（記事のファイル名からスラッグを取る）：
   assets/images/thumbs/<slug>-sq.png  … 一覧カード用（正方形）→ front matter の thumb
@@ -105,6 +105,14 @@ def icon(d, kind, x, y, size, bg):
         d.polygon([P(84, 84), P(90, 98), P(74, 86)], fill=ACCENT)
         d.line([P(50, 63), P(86, 63)], fill=bg, width=lw * 2)
         d.line([P(50, 75), P(76, 75)], fill=bg, width=lw * 2)
+    elif kind == "doc":
+        # 書類とペン、承認のチェック
+        d.rounded_rectangle(R(10, 6, 70, 94), radius=size * 0.05, fill=white)
+        d.rectangle(R(20, 16, 52, 24), fill=bg)
+        for yy in (36, 48, 60, 72):
+            d.line([P(20, yy), P(60, yy)], fill="#b8c4cf", width=lw)
+        d.ellipse(R(58, 54, 96, 92), fill=ACCENT, outline=white, width=lw)
+        d.line([P(67, 73), P(75, 81), P(88, 64)], fill=bg, width=lw * 2)
     elif kind == "coins":
         for i in range(4):
             yy = 78 - i * 12
