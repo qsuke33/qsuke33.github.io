@@ -255,4 +255,9 @@ main.wrap { padding-top: 20px; padding-bottom: 40px; }
 .manual-toc ~ table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .post-body .manual-toc ~ table th, .post-body .manual-toc ~ table td { text-align: left; vertical-align: top; min-width: 6.5em; padding: 8px 8px; border-bottom: 1px solid var(--line); }
 .manual-toc ~ table th { background: var(--card); white-space: nowrap; }
-.manual-toc ~ pre { overflow-x: auto; }
+.post-body pre { overflow-x: auto; max-width: 100%; }
+
+/* トップの3つの特徴を1行に */
+.trust { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.trust li { gap: 5px; white-space: nowrap; }
+@media (max-width: 420px) { .trust { gap: 4px 8px; font-size: .72rem; letter-spacing: -.02em; } .trust li { gap: 3px; } .trust .icon { width: 14px; height: 14px; } }

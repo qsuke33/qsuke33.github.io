@@ -1,0 +1,13 @@
+---
+layout: page
+title: 読みもの
+description: お金や暮らしに役立つ、じっくり読めるまとめ記事です。
+permalink: /yomimono/
+---
+<p>じっくり読めるまとめ記事です。</p>
+{%- assign guides = site.pages | where: "reading", true | sort: "date" | reverse -%}
+{%- if guides.size > 0 %}
+{% include post-list.html posts=guides %}
+{%- else %}
+<p class="empty">まだ記事がありません。</p>
+{%- endif %}

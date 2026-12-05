@@ -1,0 +1,13 @@
+---
+layout: page
+title: 資産運用・お金の記事
+description: 年収400万円台で資産4,000万円になった会社員が、インデックス投資・新NISA・iDeCo・楽天経済圏・税金や確定申告について書いた記事の一覧です。
+permalink: /money/
+---
+<p>インデックス投資・新NISA・iDeCo・楽天経済圏・税金や確定申告など、お金の記事の一覧です。</p>
+{%- assign money = site.posts | where: "section", "money" -%}
+{%- if money.size > 0 %}
+{% include post-list.html posts=money %}
+{%- else %}
+<p class="empty">まだ記事がありません。</p>
+{%- endif %}

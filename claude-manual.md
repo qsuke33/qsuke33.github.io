@@ -7,6 +7,7 @@ date: 2026-12-03
 updated: 2026-12-03
 image: /assets/images/thumbs/claude-manual.png
 thumb: /assets/images/thumbs/claude-manual-sq.png
+reading: true
 ---
 
 質問に答えてもらうだけで終わらせず、資料を作らせ、仕事を任せ、定期作業を自動化する。そこまでの道のりを16章にまとめました。
