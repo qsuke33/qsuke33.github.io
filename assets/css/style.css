@@ -246,3 +246,13 @@ main.wrap { padding-top: 20px; padding-bottom: 40px; }
 .blogmura-lead { margin: 0 0 8px; font-size: .88rem; color: var(--muted); }
 .blogmura img { display: inline-block; vertical-align: middle; }
 .blogmura-text { display: block; font-size: .8rem; margin-top: 4px; }
+
+/* Claude 完全活用マニュアル：目次 */
+.manual-toc { margin: 16px 0 24px; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+.manual-toc p { margin: 0 0 6px; }
+.manual-toc ol { margin: 0; padding-left: 1.6em; line-height: 1.9; }
+.post-body h2[id^="ch"] { scroll-margin-top: 12px; }
+.manual-toc ~ table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.post-body .manual-toc ~ table th, .post-body .manual-toc ~ table td { text-align: left; vertical-align: top; min-width: 6.5em; padding: 8px 8px; border-bottom: 1px solid var(--line); }
+.manual-toc ~ table th { background: var(--card); white-space: nowrap; }
+.manual-toc ~ pre { overflow-x: auto; }

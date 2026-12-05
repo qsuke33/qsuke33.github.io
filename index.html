@@ -31,6 +31,11 @@ layout: default
 <h2 class="section-title">資産運用・お金の記事</h2>
 {% include post-list.html posts=money %}
 {%- endif -%}
+{%- assign guides = site.pages | where: "permalink", "/claude-manual/" -%}
+{%- if guides.size > 0 %}
+<h2 class="section-title">読みもの</h2>
+{% include post-list.html posts=guides %}
+{%- endif -%}
 {%- if reviews.size > 0 %}
 <h2 class="section-title"><a href="{{ '/reviews/' | relative_url }}">買ってよかったもの</a></h2>
 {% include post-list.html posts=reviews %}
