@@ -1,0 +1,19 @@
+---
+layout: game
+title: 数字タッチ 1〜25｜ブラウザで遊べる無料の集中力ゲーム
+game_name: 🔢 数字タッチ 1〜25
+description: バラバラに並んだ1から25の数字を、順番にできるだけ速くタッチする無料の集中力ゲーム。クリアタイムとベスト記録を表示します。スマホでもパソコンでも遊べます。
+permalink: /games/touch/
+game_js: /assets/js/games/touch.js
+---
+<p class="game-lead">1から25まで、順番にできるだけ速くタッチしてください。まちがえると1秒のペナルティです。</p>
+<div class="game-hud"><span>次は <span id="next">1</span></span><span>タイム <span id="time">0.00</span>秒</span></div>
+<div class="game-stage" id="stage">
+  <div class="touch-grid" id="grid"></div>
+  <div class="game-overlay" id="ov">
+    <p class="big" id="ov-title">数字タッチ 1〜25</p>
+    <p id="ov-msg">20秒を切れたらかなり速いです</p>
+    <p class="game-best" id="ov-best"></p>
+    <button class="game-btn" id="start" type="button">スタート</button>
+  </div>
+</div>

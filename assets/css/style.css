@@ -261,3 +261,41 @@ main.wrap { padding-top: 20px; padding-bottom: 40px; }
 .trust { display: flex; flex-wrap: wrap; gap: 6px 18px; }
 .trust li { gap: 5px; white-space: nowrap; }
 @media (max-width: 420px) { .trust { gap: 4px 8px; font-size: .72rem; letter-spacing: -.02em; } .trust li { gap: 3px; } .trust .icon { width: 14px; height: 14px; } }
+
+/* ブラウザゲームセンター（/games/） */
+.game-list .game-emoji { font-size: 1.6rem; background: #fff7e0; }
+.game-page .game-more { margin-top: 36px; font-size: 1.1rem; }
+.game-lead { font-size: .95rem; color: var(--muted); margin: 0 0 12px; }
+.game-hud { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; font-weight: 700; margin: 0 0 8px; font-variant-numeric: tabular-nums; }
+.game-hud span { white-space: nowrap; }
+.game-stage { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; }
+.game-stage canvas { display: block; width: 100%; height: auto; }
+.game-overlay { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 16px; text-align: center; background: rgba(250,250,247,.93); }
+.game-overlay[hidden] { display: none; }
+.game-overlay .big { margin: 0; font-size: 2rem; font-weight: 800; line-height: 1.3; }
+.game-overlay p { margin: 0; }
+.game-btn { display: inline-block; padding: 12px 32px; border: 0; border-radius: 999px; background: var(--accent); color: #fff; font: inherit; font-weight: 700; font-size: 1.05rem; cursor: pointer; }
+.game-btn:focus-visible { outline: 3px solid #9cc9b9; }
+.game-best { font-size: .9rem; color: var(--muted); }
+.game-new { color: #b3261e; font-weight: 700; }
+/* 暗算 */
+.anzan-q { margin: 0; padding: 24px 8px 8px; font-size: 2.2rem; font-weight: 800; text-align: center; font-variant-numeric: tabular-nums; }
+.anzan-in { margin: 0 auto 12px; min-height: 1.6em; width: 60%; border-bottom: 2px solid var(--accent); font-size: 1.8rem; font-weight: 700; text-align: center; font-variant-numeric: tabular-nums; }
+.anzan-in.ng { border-color: #b3261e; color: #b3261e; }
+.keypad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; padding: 0 12px 14px; max-width: 360px; margin: 0 auto; }
+.keypad button { padding: 14px 0; border: 1px solid var(--line); border-radius: 10px; background: #f4f3ef; font: inherit; font-size: 1.3rem; font-weight: 700; cursor: pointer; touch-action: manipulation; }
+.keypad button:active { background: #e4e2dc; }
+.keypad .ok { background: var(--accent); color: #fff; border-color: var(--accent); }
+/* 数字タッチ */
+.touch-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; padding: 10px; }
+.touch-grid button { aspect-ratio: 1; border: 1px solid var(--line); border-radius: 8px; background: #f4f3ef; font: inherit; font-size: clamp(1rem, 5vw, 1.5rem); font-weight: 800; color: var(--fg); cursor: pointer; touch-action: manipulation; padding: 0; }
+.touch-grid button.done { background: #eef6f2; color: #b9d6cb; border-color: #eef6f2; }
+.touch-grid button.miss { animation: miss .25s; }
+@keyframes miss { 50% { background: #f6d5d2; } }
+/* 反射神経 */
+.hanno-pad { height: 300px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; padding: 16px; cursor: pointer; font-weight: 700; font-size: 1.2rem; color: #fff; touch-action: manipulation; }
+.hanno-pad small { font-size: .9rem; font-weight: 400; }
+.hanno-pad.wait { background: #b3261e; }
+.hanno-pad.go { background: #1f8a6d; }
+.hanno-pad.idle { background: #46505a; }
+.hanno-pad .ms { font-size: 2.4rem; font-weight: 800; }

@@ -1,0 +1,17 @@
+# ゲームセンター（/games/）の一覧。上から順に表示
+- url: /games/coin/
+  emoji: "🪙"
+  name: コインキャッチ
+  summary: 財布を動かして落ちてくるコインを集める。ムダづかい爆弾はよけて！
+- url: /games/anzan/
+  emoji: "🧮"
+  name: 60秒 暗算チャレンジ
+  summary: 足し算・引き算・かけ算を60秒で何問解けるか
+- url: /games/touch/
+  emoji: "🔢"
+  name: 数字タッチ 1〜25
+  summary: バラバラに並んだ1〜25を順番にタッチ。集中力をタイムで測る
+- url: /games/hanno/
+  emoji: "⚡"
+  name: 反射神経テスト
+  summary: 画面が緑になった瞬間にタップ。5回の平均で反応速度を測る

@@ -1,0 +1,13 @@
+---
+layout: game
+title: 反射神経テスト｜ブラウザで反応速度を測る無料ゲーム
+game_name: ⚡ 反射神経テスト
+description: 画面が赤から緑に変わった瞬間にタップして、反応速度をミリ秒で測る無料のブラウザゲーム。5回の平均とベスト記録を表示します。スマホでもパソコンでも遊べます。
+permalink: /games/hanno/
+game_js: /assets/js/games/hanno.js
+---
+<p class="game-lead">赤い画面が<strong>緑に変わった瞬間</strong>にタップ（パソコンはクリックかスペースキー）。5回の平均で反応速度を測ります。緑になる前に押すとやり直しです。</p>
+<div class="game-hud"><span>回数 <span id="round">0</span>/5</span><span>平均 <span id="avg">—</span></span></div>
+<div class="game-stage">
+  <div class="hanno-pad idle" id="pad" role="button" tabindex="0"><span>タップしてスタート</span><small id="best"></small></div>
+</div>

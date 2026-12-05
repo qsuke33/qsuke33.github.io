@@ -1,0 +1,8 @@
+{%- comment -%} _data/games.yml の一覧。include.exclude に URL を渡すとそのゲームを除く {%- endcomment -%}
+<ul class="tool-list game-list">
+{%- for g in site.data.games -%}
+  {%- if g.url != include.exclude -%}
+  <li><a href="{{ g.url | relative_url }}"><span class="tool-icon game-emoji" aria-hidden="true">{{ g.emoji }}</span><span class="tool-text"><strong>{{ g.name }}</strong><span>{{ g.summary }}</span></span></a></li>
+  {%- endif -%}
+{%- endfor -%}
+</ul>

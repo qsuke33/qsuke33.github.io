@@ -1,0 +1,26 @@
+---
+layout: game
+title: 60秒 暗算チャレンジ｜ブラウザで遊べる無料の脳トレ
+game_name: 🧮 60秒 暗算チャレンジ
+description: 足し算・引き算・かけ算を60秒で何問解けるかに挑戦する無料の脳トレゲーム。正解するほど問題がむずかしくなります。スマホは画面のボタン、パソコンはキーボードで答えられます。
+permalink: /games/anzan/
+game_js: /assets/js/games/anzan.js
+---
+<p class="game-lead">60秒で何問解けるかに挑戦。正解するほど数が大きくなります。パソコンはキーボードの数字キーとEnterでも答えられます。</p>
+<div class="game-hud"><span>残り <span id="time">60</span>秒</span><span>正解 <span id="score">0</span>問</span></div>
+<div class="game-stage" id="stage">
+  <p class="anzan-q" id="q">？</p>
+  <div class="anzan-in" id="in" aria-live="polite"></div>
+  <div class="keypad" id="pad">
+    <button type="button">7</button><button type="button">8</button><button type="button">9</button>
+    <button type="button">4</button><button type="button">5</button><button type="button">6</button>
+    <button type="button">1</button><button type="button">2</button><button type="button">3</button>
+    <button type="button" data-k="del" aria-label="1文字消す">⌫</button><button type="button">0</button><button type="button" data-k="ok" class="ok">OK</button>
+  </div>
+  <div class="game-overlay" id="ov">
+    <p class="big" id="ov-title">60秒 暗算チャレンジ</p>
+    <p id="ov-msg">＋ − × の計算を、できるだけ速く</p>
+    <p class="game-best" id="ov-best"></p>
+    <button class="game-btn" id="start" type="button">スタート</button>
+  </div>
+</div>

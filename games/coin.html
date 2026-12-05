@@ -1,0 +1,19 @@
+---
+layout: game
+title: コインキャッチ｜ブラウザで遊べる無料ミニゲーム
+game_name: 🪙 コインキャッチ
+description: 財布を左右に動かして、落ちてくるコインを集める無料ブラウザゲーム。ムダづかい爆弾に3回当たるとゲームオーバー。スマホは指でなぞるだけ、パソコンは矢印キーやマウスで遊べます。
+permalink: /games/coin/
+game_js: /assets/js/games/coin.js
+---
+<p class="game-lead">財布を動かして、落ちてくるコインを集めましょう。<strong>💣ムダづかい爆弾</strong>に3回当たるとゲームオーバー。スマホは画面を指でなぞる、パソコンは←→キーかマウスで動かします。</p>
+<div class="game-hud"><span>貯金 <span id="score">0</span>円</span><span>ライフ <span id="life">❤️❤️❤️</span></span></div>
+<div class="game-stage" id="stage">
+  <canvas id="cv" width="360" height="480" aria-label="コインキャッチのゲーム画面"></canvas>
+  <div class="game-overlay" id="ov">
+    <p class="big" id="ov-title">コインキャッチ</p>
+    <p id="ov-msg">🪙10円・🟡50円・⚪100円・💰500円</p>
+    <p class="game-best" id="ov-best"></p>
+    <button class="game-btn" id="start" type="button">スタート</button>
+  </div>
+</div>
