@@ -4,6 +4,7 @@ category: 税金・制度
 section: money
 description: "2026年（令和8年）分の医療費控除を、会社員向けにまとめました。10万円を超えなくても使える条件、家族の分の合算、対象になるもの・ならないもの、セルフメディケーション税制との選び方、マイナポータル連携を使った確定申告の手順、還付の目安まで。"
 thumb_text: "医療費控除|いくら戻る？"
+thumb_icon: "medical"
 thumb_sub: "2026年分の確定申告"
 image: /assets/images/thumbs/iryohi-kojo-yarikata.png
 thumb: /assets/images/thumbs/iryohi-kojo-yarikata-sq.png

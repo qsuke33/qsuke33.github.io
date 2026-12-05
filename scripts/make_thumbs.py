@@ -5,6 +5,7 @@
   thumb_text: "医療費控除|いくら戻る？"   # 大きく出す文字。| で改行（2〜3行）
   thumb_sub: "2026年分の確定申告"          # 上に小さく出す文字（任意）
   thumb_color: "#1d5b8f"                   # 背景色（任意。なければカテゴリの色）
+  thumb_icon: "medical"                    # イラスト（任意）：medical / gift / chart / phone / coins
 
 出力（記事のファイル名からスラッグを取る）：
   assets/images/thumbs/<slug>-sq.png  … 一覧カード用（正方形）→ front matter の thumb
@@ -54,24 +55,90 @@ def fit(draw, text, max_w, start, weight=800):
     return font(size, weight)
 
 
-def render(w, h, lines, sub, color, footer):
-    img = Image.new("RGB", (w, h), color)
+SS = 2  # なめらかにするため2倍で描いて縮小する
+
+
+def icon(d, kind, x, y, size, bg):
+    """(x, y) を左上とする size 四方にイラストを描く。座標は 0〜100 の比率で指定"""
+    def P(px, py):
+        return (x + px * size / 100, y + py * size / 100)
+
+    def R(x0, y0, x1, y1):
+        return [P(x0, y0), P(x1, y1)]
+
+    lw = max(2, int(size * 0.035))
+    white, red, dark = "#ffffff", "#e0473f", "#22303c"
+    if kind == "medical":
+        d.rounded_rectangle(R(8, 14, 78, 92), radius=size * 0.08, fill=white)
+        d.rounded_rectangle(R(28, 6, 58, 22), radius=size * 0.04, fill=ACCENT)
+        d.rectangle(R(37, 34, 49, 74), fill=red)
+        d.rectangle(R(23, 48, 63, 60), fill=red)
+        # カプセル
+        d.rounded_rectangle(R(60, 62, 98, 82), radius=size * 0.1, fill=ACCENT, outline=white, width=lw)
+        d.rectangle(R(79, 64, 80, 80), fill=white)
+    elif kind == "gift":
+        d.rectangle(R(12, 42, 88, 94), fill=ACCENT)
+        d.rectangle(R(6, 28, 94, 44), fill="#ffe8a0")
+        d.rectangle(R(44, 28, 56, 94), fill=white)
+        d.rectangle(R(12, 60, 88, 68), fill=white)
+        d.ellipse(R(24, 6, 50, 30), outline=white, width=lw * 2)
+        d.ellipse(R(50, 6, 76, 30), outline=white, width=lw * 2)
+    elif kind == "chart":
+        for i, hgt in enumerate([28, 44, 60, 80]):
+            x0 = 8 + i * 22
+            d.rounded_rectangle(R(x0, 94 - hgt, x0 + 16, 94), radius=size * 0.02, fill=white)
+        d.line([P(8, 58), P(36, 44), P(56, 34), P(88, 10)], fill=ACCENT, width=lw * 2)
+        d.polygon([P(94, 4), P(76, 8), P(90, 22)], fill=ACCENT)
+    elif kind == "phone":
+        d.rounded_rectangle(R(20, 8, 64, 94), radius=size * 0.08, fill=white)
+        d.rounded_rectangle(R(25, 18, 59, 80), radius=size * 0.03, fill=dark)
+        d.ellipse(R(38, 84, 46, 92), fill=dark)
+        for r in (14, 24, 34):
+            d.arc(R(66 - r, 30 - r, 66 + r, 30 + r), start=-80, end=10, fill=ACCENT, width=lw * 2)
+        d.ellipse(R(63, 27, 69, 33), fill=ACCENT)
+    elif kind == "coins":
+        for i in range(4):
+            yy = 78 - i * 12
+            d.ellipse(R(6, yy, 56, yy + 18), fill=ACCENT, outline="#c99a1e", width=lw)
+        d.ellipse(R(44, 18, 96, 70), fill=ACCENT, outline=white, width=lw * 2)
+        f = font(int(size * 0.34))
+        d.text(P(70, 44), "¥", font=f, fill=bg, anchor="mm")
+
+
+def render(w, h, lines, sub, color, kind):
+    W, H = w * SS, h * SS
+    img = Image.new("RGB", (W, H), color)
     d = ImageDraw.Draw(img)
-    pad = int(w * 0.08)
-    max_w = w - pad * 2
-    # 下に細いアクセントの帯
-    d.rectangle([0, h - int(h * 0.035), w, h], fill=ACCENT)
+    pad = int(W * 0.08)
+    d.rectangle([0, H - int(H * 0.035), W, H], fill=ACCENT)
+    square = w == h
 
-    sub_f = fit(d, sub, max_w, int(h * 0.085), 700) if sub else None
-    main_start = int(h * (0.30 if len(lines) <= 2 else 0.22))
-    fonts = [fit(d, ln, max_w, main_start) for ln in lines]
-    # 行ごとに大きさがばらつかないよう、最小のサイズにそろえる
-    size = min(f.size for f in fonts)
-    mf = font(size)
-    line_h = int(size * 1.22)
+    if kind and square:
+        # 正方形：右上にイラスト、下に文字（サブ見出しは小さくて読めないので出さない）
+        isz = int(W * 0.46)
+        icon(d, kind, W - pad - isz, int(H * 0.07), isz, color)
+        max_w = W - pad * 2
+        fonts = [fit(d, ln, max_w, int(H * 0.17)) for ln in lines]
+        mf = font(min(f.size for f in fonts))
+        line_h = int(mf.size * 1.2)
+        y = H - int(H * 0.08) - line_h * len(lines)
+        for ln in lines:
+            d.text((pad, y), ln, font=mf, fill="#ffffff")
+            y += line_h
+        return img.resize((w, h), Image.LANCZOS)
 
+    text_w = W - pad * 2
+    if kind:
+        isz = int(H * 0.56)
+        icon(d, kind, W - pad - isz, (H - isz) // 2 - int(H * 0.02), isz, color)
+        text_w = W - pad * 2 - isz - int(W * 0.03)
+
+    sub_f = fit(d, sub, text_w, int(H * 0.075), 700) if sub else None
+    fonts = [fit(d, ln, text_w, int(H * (0.26 if len(lines) <= 2 else 0.2))) for ln in lines]
+    mf = font(min(f.size for f in fonts))
+    line_h = int(mf.size * 1.22)
     block_h = line_h * len(lines) + (int(sub_f.size * 1.9) if sub_f else 0)
-    y = (h - block_h) // 2 - int(h * 0.02)
+    y = (H - block_h) // 2 - int(H * 0.02)
     if sub_f:
         tw = d.textlength(sub, font=sub_f)
         bh = int(sub_f.size * 1.45)
@@ -81,10 +148,7 @@ def render(w, h, lines, sub, color, footer):
     for ln in lines:
         d.text((pad, y), ln, font=mf, fill="#ffffff")
         y += line_h
-    if footer:
-        ff = font(int(h * 0.045), 600)
-        d.text((w - pad, h - int(h * 0.07)), footer, font=ff, fill="#ffffffcc", anchor="rb")
-    return img
+    return img.resize((w, h), Image.LANCZOS)
 
 
 def front_matter(path):
@@ -116,8 +180,8 @@ def main():
         lines = fm["thumb_text"].split("|")
         sub = fm.get("thumb_sub", "")
         color = fm.get("thumb_color") or COLORS.get(fm.get("category", ""), DEFAULT_COLOR)
-        render(480, 480, lines, sub, color, "").save(os.path.join(OUT, slug + "-sq.png"), optimize=True)
-        render(1200, 630, lines, sub, color, "").save(os.path.join(OUT, slug + ".png"), optimize=True)
+        render(480, 480, lines, sub, color, fm.get("thumb_icon", "")).save(os.path.join(OUT, slug + "-sq.png"), optimize=True)
+        render(1200, 630, lines, sub, color, fm.get("thumb_icon", "")).save(os.path.join(OUT, slug + ".png"), optimize=True)
         print("作成:", slug)
         n += 1
     print(n, "件")

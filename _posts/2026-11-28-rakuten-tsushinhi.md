@@ -4,6 +4,7 @@ category: 楽天経済圏
 section: money
 description: "楽天ひかりに乗り換え、妻に楽天モバイルを紹介し、楽天グループの株主優待で回線を1年無料に。資産4,000万円の会社員が実際にやった、通信費を下げてポイントを増やす方法を、2026年11月時点の公式条件とあわせてまとめました。"
 thumb_text: "通信費を|楽天でおトクに"
+thumb_icon: "phone"
 thumb_sub: "モバイル・ひかり・株主優待"
 image: /assets/images/thumbs/rakuten-tsushinhi.png
 thumb: /assets/images/thumbs/rakuten-tsushinhi-sq.png

@@ -5,6 +5,7 @@ section: money
 description: "2026年に寄付したふるさと納税は、ワンストップ特例（申請期限は2027年1月10日）と確定申告のどちらで控除を受けるべき？使える条件、医療費控除や副業があるときの注意、確定申告をするとワンストップが無効になる落とし穴まで、2026年分に合わせてまとめました。"
 thumb_text: "ふるさと納税|ワンストップ？|確定申告？"
 thumb_color: "#1f7a5f"
+thumb_icon: "gift"
 thumb_sub: "期限は1月10日"
 image: /assets/images/thumbs/furusato-onestop-kakuteishinkoku.png
 thumb: /assets/images/thumbs/furusato-onestop-kakuteishinkoku-sq.png

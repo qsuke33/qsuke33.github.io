@@ -5,6 +5,7 @@ section: money
 description: "会社員の副業は年20万円以下なら確定申告不要？「売上」ではなく「所得（売上−経費）」で判定すること、アルバイトの場合の数え方、住民税の申告は別に必要なこと、医療費控除やふるさと納税で申告するときの注意、会社に知られにくくする住民税の納め方まで、2026年分に合わせて解説します。"
 thumb_text: "副業の|20万円ルール"
 thumb_color: "#5a3e8c"
+thumb_icon: "coins"
 thumb_sub: "確定申告いる？いらない？"
 image: /assets/images/thumbs/fukugyo-20man-rule.png
 thumb: /assets/images/thumbs/fukugyo-20man-rule-sq.png
