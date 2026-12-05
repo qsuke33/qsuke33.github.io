@@ -79,4 +79,4 @@ iDeCoは「掛金を出す → 年末調整で書く」までやって、はじ�
 - [ふるさと納税の上限額シミュレーター]({{ '/tools/furusato/' | relative_url }})（iDeCoをしていると上限が少し下がります）
 - [手取り計算シミュレーター]({{ '/tools/tedori/' | relative_url }})
 
-<p class="note">※2026年12月時点の制度にもとづく一般的な説明です。詳細は国税庁のタックスアンサー（No.1135 小規模企業共済等掛金控除）や、勤め先の年末調整の案内、iDeCo公式サイトで確認してください。</p>
+<p class="note">※2026年12月時点の制度にもとづく一般的な説明です。詳細は国税庁のタックスアンサー（<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1135.htm" target="_blank" rel="noopener">No.1135 小規模企業共済等掛金控除</a>）や、勤め先の年末調整の案内、<a href="https://www.ideco-koushiki.jp/" target="_blank" rel="noopener">iDeCo公式サイト</a>で確認してください。</p>

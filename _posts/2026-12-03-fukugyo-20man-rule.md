@@ -76,7 +76,7 @@ thumb: /assets/images/thumbs/fukugyo-20man-rule-sq.png
 
 ## 2026年分の確定申告の期間
 
-2026年分の確定申告は、**2027年2月16日（火）〜3月15日（月）**です。国税庁の「確定申告書等作成コーナー」を使えば、スマホでも作れます。
+2026年分の確定申告は、**2027年2月16日（火）〜3月15日（月）**です。国税庁の「[確定申告書等作成コーナー](https://www.keisan.nta.go.jp/){:target="_blank" rel="noopener"}」を使えば、スマホでも作れます。
 
 ## まとめ：まずは自分が申告するべきか判定しよう
 
@@ -91,4 +91,4 @@ thumb: /assets/images/thumbs/fukugyo-20man-rule-sq.png
 - [手取り計算シミュレーター]({{ '/tools/tedori/' | relative_url }})
 - [年収の壁シミュレーター]({{ '/tools/nenshu-kabe/' | relative_url }})（家族の扶養に入っている人の副業）
 
-<p class="note">※2026年12月時点の制度にもとづく一般的な説明です。詳細は国税庁のタックスアンサー（No.1900 給与所得者で確定申告が必要な人）や、お住まいの市区町村の案内で確認してください。</p>
+<p class="note">※2026年12月時点の制度にもとづく一般的な説明です。詳細は国税庁のタックスアンサー（<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1900.htm" target="_blank" rel="noopener">No.1900 給与所得者で確定申告が必要な人</a>）や、お住まいの市区町村の案内で確認してください。</p>

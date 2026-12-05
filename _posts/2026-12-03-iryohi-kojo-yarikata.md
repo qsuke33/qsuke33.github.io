@@ -80,7 +80,7 @@ thumb: /assets/images/thumbs/iryohi-kojo-yarikata-sq.png
 - 健康保険組合などから届く「**医療費のお知らせ（医療費通知）**」があれば、そのまま使えます。
 
 ### 2. 確定申告書を作る
-- 国税庁の「**確定申告書等作成コーナー**」で、画面の案内どおりに入力します。源泉徴収票の数字と、医療費の合計を入れるだけです。
+- 国税庁の「**[確定申告書等作成コーナー](https://www.keisan.nta.go.jp/){:target="_blank" rel="noopener"}**」で、画面の案内どおりに入力します。源泉徴収票の数字と、医療費の合計を入れるだけです。
 - **マイナンバーカードがあれば、マイナポータル連携**で、医療費の情報を自動で取り込めます（2026年分の医療費の情報は、翌年2月ごろにそろいます）。
 - 領収書の提出はいりません。代わりに「医療費控除の明細書」を付けます。**領収書は5年間保管**します。
 
@@ -112,4 +112,4 @@ thumb: /assets/images/thumbs/iryohi-kojo-yarikata-sq.png
 - [ふるさと納税の上限額シミュレーター]({{ '/tools/furusato/' | relative_url }})（医療費控除がある年は上限が少し下がります）
 - [手取り計算シミュレーター]({{ '/tools/tedori/' | relative_url }})
 
-<p class="note">※2026年12月時点の制度にもとづく一般的な説明です。対象になるかの判断や手続きの詳細は、国税庁のタックスアンサー（No.1120 医療費を支払ったとき、No.1129 セルフメディケーション税制）で確認してください。</p>
+<p class="note">※2026年12月時点の制度にもとづく一般的な説明です。対象になるかの判断や手続きの詳細は、国税庁のタックスアンサー（<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm" target="_blank" rel="noopener">No.1120 医療費を支払ったとき</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1129.htm" target="_blank" rel="noopener">No.1129 セルフメディケーション税制</a>）で確認してください。</p>
