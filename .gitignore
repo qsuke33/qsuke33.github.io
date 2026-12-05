@@ -14,3 +14,4 @@ inbox/*
 
 # 公開前の下書き（公開リポジトリに載せない。確認後に _posts/ へ移す）
 _drafts/
+scripts/.fonts/

@@ -3,14 +3,15 @@
   {%- for post in include.posts limit: include.limit -%}
   <li class="post-card">
     <a href="{{ post.url | relative_url }}">
-      {%- if post.image -%}
-      <img src="{{ post.image | relative_url }}" alt="{{ post.product | default: post.title }}" loading="lazy" width="160" height="160">
+      {%- assign card_img = post.thumb | default: post.image -%}
+      {%- if card_img -%}
+      <img src="{{ card_img | relative_url }}" alt="{{ post.product | default: post.title }}" loading="lazy" width="160" height="160">
       {%- else -%}
       <span class="noimage">No Image</span>
       {%- endif -%}
       <div class="card-text">
         <h2>{{ post.title }}</h2>
-        <p class="post-meta"><span>{{ post.date | date: '%Y年%-m月%-d日' }}{% if post.category %} ・ {{ post.category }}{% endif %}</span>{% unless post.pr == false %}<span class="card-pr">PR</span>{% endunless %}</p>
+        <p class="post-meta"><span>{{ post.date | date: '%Y年%-m月%-d日' }}{% if post.category %} ・ {{ post.category }}{% endif %}</span></p>
       </div>
     </a>
   </li>

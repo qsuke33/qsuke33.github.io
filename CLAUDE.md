@@ -25,6 +25,8 @@
 - 値段は書かない（Amazonアソシエイトの規約。価格は変わるため「最新価格は販売ページで」とする）。
 - 写真は必ず `python3 scripts/process_inbox.py` を通す（EXIF削除・縮小・透かし）。元写真はコミットしない。
 - 全記事の冒頭に広告表示（`_includes/pr-label.html`）が自動で入る。消したり読みにくくしたりしない。
+  （記事一覧のカードの「PR」バッジは、オーナーの判断で 2026-12-05 に外した。記事内の表示は残す）
+- 写真のない記事（お金の記事など）は、front matter に `thumb_text`（`|`で改行）・`thumb_sub`・`thumb`・`image` を書いて `python3 scripts/make_thumbs.py` でサムネとOGP画像を作る。「No Image」やサイト共通画像のままにしない（オーナー指示 2026-12-05）。
 
 ## 便利アプリのページ
 
