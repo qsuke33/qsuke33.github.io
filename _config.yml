@@ -54,6 +54,7 @@ exclude:
   - inbox/
   - scripts/
   - README.md
+  - CLAUDE.md
   - Gemfile
   - Gemfile.lock
   - vendor/
