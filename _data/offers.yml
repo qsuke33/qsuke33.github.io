@@ -12,6 +12,10 @@ ideco:
     url: "https://px.a8.net/svt/ejp?a8mat=4BGUE3+6FLN3M+3XCC+BXIYQ"
     pixel: "https://www18.a8.net/0.gif?a8mat=4BGUE3+6FLN3M+3XCC+BXIYQ"
     note: "申し込みや手数料の条件は、リンク先の公式サイトで確認してください"
-loan: []
+loan:
+  - name: "モゲチェックで住宅ローンを無料で比べる（これから家を買う人）"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BGV5Z+8SQMLU+3SUE+15QWXU"
+    pixel: "https://www13.a8.net/0.gif?a8mat=4BGV5Z+8SQMLU+3SUE+15QWXU"
+    note: "サービスの内容や条件は、リンク先の公式サイトで確認してください"
 tedori: []
 nenshu-kabe: []
