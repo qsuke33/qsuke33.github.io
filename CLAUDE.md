@@ -28,6 +28,13 @@
   （記事一覧のカードの「PR」バッジは、オーナーの判断で 2026-12-05 に外した。記事内の表示は残す）
 - 写真のない記事（お金の記事など）は、front matter に `thumb_text`（`|`で改行）・`thumb_sub`・`thumb_icon`（イラスト）・`thumb`・`image` を書いて `python3 scripts/make_thumbs.py` でサムネとOGP画像を作る。「No Image」やサイト共通画像のままにしない。文字だけでなくイラストやグラフも入れる（オーナー指示 2026-12-05）。合うイラストがなければ make_thumbs.py の icon() に足す。
 
+## お金の記事の作り（オーナー指示 2026-12-07「見やすく、リピーターが増えやすく、利益が出やすい作りに」）
+
+- front matter に `topic:` を必ず書く（`_data/topics.yml` の key：zeikin 税金・控除／toushi NISA・iDeCo・投資／jutaku 住宅ローン／kakei 家計・節約）。カテゴリのページは /money/<key>/。
+- 文字だらけにしない。部品（CSS は style.css）：冒頭の「この記事のポイント」（`<div class="summary" markdown="1">`）、`point`／`caution` の枠、数字の比較は `bars` の棒グラフ。見本は `_posts/2026-12-07-nenshu400-jutaku-loan.md`。
+- 広告（`offers.html`）がある記事は、最後だけでなく前半（ポイントの後）にも置く。
+- 記事の上にはサムネ（image）が自動で出る。最後に X のフォロー案内が自動で出る。
+
 ## ほかのサイト（PIKA GAMES など）とは統合しない
 
 - 「便利アプリ」（/apps/）のメニューとページは、2026-12-06 オーナーの指示で削除した。

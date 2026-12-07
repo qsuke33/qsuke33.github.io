@@ -11,7 +11,7 @@
       {%- endif -%}
       <div class="card-text">
         <h2>{{ post.title }}</h2>
-        <p class="post-meta"><span>{{ post.date | date: '%Y年%-m月%-d日' }}{% if post.category %} ・ {{ post.category }}{% endif %}</span></p>
+        <p class="post-meta"><span>{{ post.date | date: '%Y年%-m月%-d日' }}{% if post.topic %}{% assign tp = site.data.topics | where: 'key', post.topic | first %} ・ {{ tp.name }}{% elsif post.category %} ・ {{ post.category }}{% endif %}</span></p>
       </div>
     </a>
   </li>

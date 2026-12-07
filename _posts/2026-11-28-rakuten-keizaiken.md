@@ -2,6 +2,7 @@
 title: "資産4,000万円の会社員の楽天経済圏｜SPU9倍、2026年は10万ポイント超え。無理しない使い方"
 category: 楽天経済圏
 section: money
+topic: kakei
 image: /assets/images/posts/rakuten/point-jisseki.jpg
 description: "年収400万円台で資産4,000万円を貯めた会社員の楽天経済圏の使い方。カード・銀行・証券・モバイル・ひかりでSPUは普段9倍。2026年の獲得ポイントは10万ポイント超え。2026年最新のSPU一覧・お買い物マラソンのルールもまとめました。"
 ---

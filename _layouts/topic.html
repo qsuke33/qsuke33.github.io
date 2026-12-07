@@ -1,0 +1,10 @@
+---
+layout: default
+---
+{%- assign t = site.data.topics | where: "key", page.topic_key | first -%}
+<div class="crumbs"><a href="{{ '/' | relative_url }}">ホーム</a> › <a href="{{ '/money/' | relative_url }}">お金の記事</a> › {{ t.name }}</div>
+<h1 class="post-title">{{ t.icon }} {{ t.name }}の記事</h1>
+<p>{{ t.lead }}</p>
+{% include topic-nav.html current=t.key %}
+{%- assign posts = site.posts | where: "topic", t.key -%}
+{% include post-list.html posts=posts %}

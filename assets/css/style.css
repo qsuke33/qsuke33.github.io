@@ -284,3 +284,15 @@ main.wrap { padding-top: 20px; padding-bottom: 40px; }
 .offer .btn { padding: 14px 16px; border-radius: 999px; box-shadow: 0 3px 0 #1d4a3e; }
 .offer .btn::after { content: " ›"; }
 .offer-free { display: inline-block; margin-bottom: 4px; padding: 0 10px; background: #e3a23b; color: #fff; font-size: .75rem; font-weight: 800; border-radius: 999px; }
+/* カテゴリ */
+.topic-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 12px 0 18px; }
+.topic-nav a { display: flex; align-items: center; gap: 6px; padding: 10px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; color: var(--fg); font-weight: 700; font-size: .9rem; text-decoration: none; line-height: 1.4; }
+.topic-nav a span { font-size: 1.15rem; }
+.topic-nav a small { margin-left: auto; padding: 0 7px; background: #f0eee8; border-radius: 999px; color: var(--muted); font-size: .75rem; font-weight: 700; }
+.topic-nav a.on, .topic-nav a:hover { border-color: var(--accent); background: #edf6f2; }
+.more { margin: 8px 0 20px; text-align: right; font-size: .9rem; }
+a.tag { color: var(--muted); text-decoration: none; }
+.eyecatch { display: block; width: 100%; margin: 8px 0 16px; border-radius: 12px; }
+.follow-x { margin: 20px 0; padding: 16px; background: #f3f6f8; border-radius: 12px; text-align: center; font-size: .92rem; }
+.follow-x p { margin: 0 0 10px; }
+.follow-x .btn { display: block; max-width: 360px; margin: 0 auto; background: #111; border-radius: 999px; }

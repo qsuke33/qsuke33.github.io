@@ -1,0 +1,17 @@
+# お金の記事のカテゴリ。記事の front matter に topic: <key> を書く
+- key: zeikin
+  name: 税金・控除
+  icon: "🧾"
+  lead: 年末調整・確定申告・医療費控除・ふるさと納税・副業の税金など、払いすぎた税金を取り戻すための記事です。
+- key: toushi
+  name: NISA・iDeCo・投資
+  icon: "📈"
+  lead: 新NISA・iDeCo・インデックス投資・証券口座の選び方など、資産をつくるための記事です。
+- key: jutaku
+  name: 住宅ローン
+  icon: "🏠"
+  lead: いくら借りられるか、金利の比べ方、住宅ローン控除の手続きなど、家とお金の記事です。
+- key: kakei
+  name: 家計・節約
+  icon: "👛"
+  lead: 手取りの計算、通信費などの固定費の見直し、楽天経済圏のポイントなど、毎月の家計の記事です。

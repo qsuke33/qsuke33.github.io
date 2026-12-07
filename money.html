@@ -1,13 +1,16 @@
 ---
 layout: page
 title: 資産運用・お金の記事
-description: 年収400万円台で資産4,000万円になった会社員が、インデックス投資・新NISA・iDeCo・楽天経済圏・税金や確定申告について書いた記事の一覧です。
+description: 年収400万円台で資産4,000万円になった会社員が、インデックス投資・新NISA・iDeCo・住宅ローン・税金や確定申告・家計の節約について書いた記事の一覧です。
 permalink: /money/
 ---
-<p>インデックス投資・新NISA・iDeCo・楽天経済圏・税金や確定申告など、お金の記事の一覧です。</p>
-{%- assign money = site.posts | where: "section", "money" -%}
-{%- if money.size > 0 %}
-{% include post-list.html posts=money %}
-{%- else %}
-<p class="empty">まだ記事がありません。</p>
-{%- endif %}
+<p>気になるカテゴリを選んでください。</p>
+{% include topic-nav.html %}
+{%- for t in site.data.topics -%}
+{%- assign posts = site.posts | where: "topic", t.key -%}
+{%- if posts.size > 0 %}
+<h2 class="section-title"><a href="{{ '/money/' | append: t.key | append: '/' | relative_url }}">{{ t.icon }} {{ t.name }}</a></h2>
+{% include post-list.html posts=posts limit=3 %}
+{%- if posts.size > 3 %}<p class="more"><a href="{{ '/money/' | append: t.key | append: '/' | relative_url }}">{{ t.name }}の記事をすべて見る（{{ posts.size }}本）›</a></p>{% endif %}
+{%- endif -%}
+{%- endfor %}

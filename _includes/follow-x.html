@@ -1,0 +1,7 @@
+{%- comment -%} 記事の最後の「Xで新しい記事をお知らせ」。リピーター向け {%- endcomment -%}
+{%- if site.x_username and site.x_username != '' and page.section == "money" -%}
+<div class="follow-x">
+  <p><strong>新しい記事や、制度が変わったときのお知らせ</strong>は、Xで投稿しています。</p>
+  <a class="btn" href="https://x.com/{{ site.x_username }}" target="_blank" rel="noopener">𝕏 @{{ site.x_username }} をフォローする</a>
+</div>
+{%- endif -%}

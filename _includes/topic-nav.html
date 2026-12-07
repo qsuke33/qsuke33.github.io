@@ -1,0 +1,7 @@
+{%- comment -%} お金の記事のカテゴリボタン。include.current に今のカテゴリの key {%- endcomment -%}
+<nav class="topic-nav" aria-label="お金の記事のカテゴリ">
+  {%- for t in site.data.topics -%}
+  {%- assign n = site.posts | where: "topic", t.key | size -%}
+  <a href="{{ '/money/' | append: t.key | append: '/' | relative_url }}"{% if include.current == t.key %} class="on" aria-current="page"{% endif %}><span>{{ t.icon }}</span>{{ t.name }}<small>{{ n }}</small></a>
+  {%- endfor -%}
+</nav>

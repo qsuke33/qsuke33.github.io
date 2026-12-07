@@ -29,7 +29,9 @@ layout: default
 {%- assign reviews = site.posts | where_exp: "p", "p.section != 'money'" -%}
 {%- if money.size > 0 %}
 <h2 class="section-title"><a href="{{ '/money/' | relative_url }}">資産運用・お金の記事</a></h2>
-{% include post-list.html posts=money %}
+{% include topic-nav.html %}
+{% include post-list.html posts=money limit=6 %}
+<p class="more"><a href="{{ '/money/' | relative_url }}">お金の記事をすべて見る（{{ money.size }}本）›</a></p>
 {%- endif -%}
 {%- if reviews.size > 0 %}
 <h2 class="section-title"><a href="{{ '/reviews/' | relative_url }}">買ってよかったもの</a></h2>
