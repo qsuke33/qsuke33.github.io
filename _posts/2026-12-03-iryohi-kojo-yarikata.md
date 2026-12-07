@@ -22,6 +22,14 @@ thumb: /assets/images/thumbs/iryohi-kojo-yarikata-sq.png
 
 結論から書くと、**家族全員の医療費の合計が10万円を超えた人**は、確定申告をすると税金が戻ってきます。所得が200万円未満の人は、10万円を超えていなくても対象になることがあります。
 
+<div class="summary" markdown="1">
+<p class="summary-ttl">この記事のポイント</p>
+
+- 家族全員の医療費が**10万円**（所得200万円未満なら所得の5%）を超えたら対象
+- 会社員も年末調整では受けられないので、**自分で確定申告**が必要
+- 市販薬が多い年は**セルフメディケーション税制**と比べる（使えるのはどちらか一方）
+</div>
+
 会社員は年末調整では受けられないので、**自分で確定申告**が必要です。この記事では、2026年（1〜12月）に払った医療費について、対象・計算・手続きの順にまとめます。
 
 <p class="cta-inline"><a class="btn" href="{{ '/tools/iryohi/' | relative_url }}">医療費控除でいくら戻るか計算する（無料）</a></p>
@@ -42,13 +50,20 @@ thumb: /assets/images/thumbs/iryohi-kojo-yarikata-sq.png
 | 医療費20万円、所得税率5% | 控除10万円 × (5% ＋ 10%) | **約1万5,000円** |
 | 医療費30万円、所得税率10% | 控除20万円 × (10% ＋ 10%) | **約4万円** |
 
+<div class="bars">
+<p class="bars-ttl">払った医療費ごとの、戻る・安くなる目安</p>
+<div class="bar"><span>20万円</span><span class="bar-track"><span class="bar-fill alt" style="width:38%">約1.5万円</span></span></div>
+<div class="bar"><span>30万円</span><span class="bar-track"><span class="bar-fill" style="width:100%">約4万円</span></span></div>
+<p class="bars-note">医療費20万円は所得税率5%、30万円は所得税率10%の場合（所得税＋住民税10%）</p>
+</div>
+
 所得税は確定申告のあとに口座へ振り込まれ（還付）、住民税は**翌年6月からの分が安く**なります。
 
 ## 家族の分は1人にまとめられる
 
 医療費控除は、**生計を一にする家族（配偶者・子・親など）の分を合算**できます。共働きで財布が別でも、生活費を一緒にしていれば合算できます。
 
-まとめる人は、**所得税率がいちばん高い人**にすると、戻る額が大きくなります。ただし、その人が実際に払ったことが前提です。
+<div class="point"><p><span class="point-ttl">ポイント</span>まとめる人は、<strong>所得税率がいちばん高い人</strong>にすると、戻る額が大きくなります。ただし、その人が実際に払ったことが前提です。</p></div>
 
 ## 対象になるもの・ならないもの
 
@@ -96,7 +111,7 @@ thumb: /assets/images/thumbs/iryohi-kojo-yarikata-sq.png
 
 ## ふるさと納税をしている人は注意
 
-ワンストップ特例を出していても、**確定申告をするとワンストップ特例は無効**になります。医療費控除で確定申告をするときは、その年の**ふるさと納税の寄付もすべて**申告書に書いてください。
+<div class="caution"><p><span class="point-ttl">注意</span>ワンストップ特例を出していても、<strong>確定申告をするとワンストップ特例は無効</strong>になります。医療費控除で確定申告をするときは、その年の<strong>ふるさと納税の寄付もすべて</strong>申告書に書いてください。</p></div>
 
 詳しくは「[ふるさと納税はワンストップ特例と確定申告どっち？]({{ '/posts/2026/12/03/furusato-onestop-kakuteishinkoku/' | relative_url }})」にまとめています。
 

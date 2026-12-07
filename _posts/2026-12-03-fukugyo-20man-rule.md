@@ -16,6 +16,14 @@ thumb: /assets/images/thumbs/fukugyo-20man-rule-sq.png
 
 結論から書くと、**会社で年末調整を受けている会社員は、副業の「所得」が年20万円以下なら、所得税の確定申告はいりません**。
 
+<div class="summary" markdown="1">
+<p class="summary-ttl">この記事のポイント</p>
+
+- 判定するのは売上ではなく**所得（売上−経費）**。年**20万円以下**なら所得税の確定申告は不要
+- アルバイトの副業は、経費を引かずに**給与の額面**で判定
+- 住民税には20万円ルールがないので、**市区町村への申告が別に必要**
+</div>
+
 ただし、**住民税には20万円ルールがない**ので、市区町村への申告は別に必要です。ここを知らずに何もしない人が多いので、順番に整理します。
 
 <p class="cta-inline"><a class="btn" href="{{ '/tools/fukugyo/' | relative_url }}">副業の税金と申告の要・不要を判定する（無料）</a></p>
@@ -29,9 +37,16 @@ thumb: /assets/images/thumbs/fukugyo-20man-rule-sq.png
 | ブログ・せどり・業務委託など | 30万円 | 12万円 | **18万円** | 不要 |
 | 同上 | 30万円 | 5万円 | **25万円** | 必要 |
 
+<div class="bars">
+<p class="bars-ttl">売上30万円の副業、所得で判定すると</p>
+<div class="bar"><span>経費12万</span><span class="bar-track"><span class="bar-fill" style="width:72%">所得18万円→不要</span></span></div>
+<div class="bar"><span>経費5万</span><span class="bar-track"><span class="bar-fill alt" style="width:100%">所得25万円→必要</span></span></div>
+<p class="bars-note">所得＝売上−経費。年20万円以下なら所得税の確定申告は不要（年末調整を受けている会社員の場合）</p>
+</div>
+
 経費になるのは、副業のために使ったお金です（仕入れ代、送料、ソフト代、通信費のうち副業で使った分など）。**レシートや明細は残しておきましょう**。
 
-20万円は、**1月〜12月の1年間の合計**です。副業が2つ以上あるときは、すべて足して判定します。
+<div class="point"><p><span class="point-ttl">ポイント</span>20万円は、<strong>1月〜12月の1年間の合計</strong>です。副業が2つ以上あるときは、すべて足して判定します。</p></div>
 
 ## アルバイト（給与）の副業は数え方が違う
 
@@ -49,7 +64,7 @@ thumb: /assets/images/thumbs/fukugyo-20man-rule-sq.png
 
 ## 住民税の申告は別に必要
 
-20万円ルールは**所得税だけの話**です。住民税には同じルールがないので、確定申告をしない場合は、**お住まいの市区町村に住民税の申告**をします。
+<div class="caution"><p><span class="point-ttl">注意</span>20万円ルールは<strong>所得税だけの話</strong>です。住民税には同じルールがないので、確定申告をしない場合は、<strong>お住まいの市区町村に住民税の申告</strong>をします。</p></div>
 
 - 申告書は市区町村のサイトや窓口でもらえます。期限は確定申告と同じ3月15日ごろです
 - 確定申告をした人は、その情報が市区町村に送られるので、**住民税の申告は不要**です

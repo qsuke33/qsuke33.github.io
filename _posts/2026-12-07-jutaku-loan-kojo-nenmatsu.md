@@ -16,9 +16,19 @@ thumb: /assets/images/thumbs/jutaku-loan-kojo-nenmatsu-sq.png
 
 結論から書くと、**2年目以降の会社員は、税務署から届いた「住宅借入金等特別控除申告書」と、金融機関から届いた「年末残高等証明書」を勤め先に出す**だけで、年末調整で控除を受けられます。
 
+<div class="summary" markdown="1">
+<p class="summary-ttl">この記事のポイント</p>
+
+- 2年目以降の会社員は、**税務署からの申告書**と**金融機関からの残高証明書**を勤め先に出すだけ
+- 控除額の目安は**年末のローン残高×0.7%**（残高3,000万円なら1年で21万円）
+- 間に合わなくても、**確定申告で取り戻せる**（5年前の分までさかのぼれる）
+</div>
+
 住宅ローン控除は、**年末のローン残高の0.7%**が税金から戻る、会社員にとっていちばん大きな節税のひとつです。出し忘れないように、順番に確認しましょう。
 
 <p class="cta-inline"><a class="btn" href="{{ '/tools/loan/' | relative_url }}">住宅ローンの返済額を計算する（無料）</a></p>
+
+{% include offers.html key="loan" title="借り換えで返済額が減るか調べるなら" %}
 
 ## 1年目は確定申告、2年目からは年末調整
 
@@ -27,7 +37,7 @@ thumb: /assets/images/thumbs/jutaku-loan-kojo-nenmatsu-sq.png
 | **住み始めた最初の年** | **確定申告**が必要（会社員も） |
 | **2年目以降** | **年末調整**で受けられる（確定申告はいらない） |
 
-1年目に確定申告をすると、**税務署から2年目以降の分の「申告書」がまとめて届きます**。毎年1枚ずつ使うので、残りの年の分をなくさないように保管しておきましょう。
+<div class="point"><p><span class="point-ttl">ポイント</span>1年目に確定申告をすると、<strong>税務署から2年目以降の分の「申告書」がまとめて届きます</strong>。毎年1枚ずつ使うので、残りの年の分をなくさないように保管しておきましょう。</p></div>
 
 ## 年末調整で出す書類は2つ
 
@@ -65,7 +75,7 @@ thumb: /assets/images/thumbs/jutaku-loan-kojo-nenmatsu-sq.png
 
 ## 住宅ローン控除がある人のふるさと納税は要注意
 
-住宅ローン控除で所得税がほとんどゼロになる人は、**ふるさと納税の上限が下がる**ことがあります（所得税から引ききれない分が住民税から引かれるため）。寄付する前に、少し余裕を持たせた額にしておきましょう。
+<div class="caution"><p><span class="point-ttl">注意</span>住宅ローン控除で所得税がほとんどゼロになる人は、<strong>ふるさと納税の上限が下がる</strong>ことがあります（所得税から引ききれない分が住民税から引かれるため）。寄付する前に、少し余裕を持たせた額にしておきましょう。</p></div>
 
 - [ふるさと納税の上限額シミュレーター]({{ '/tools/furusato/' | relative_url }})
 - [ふるさと納税はいつまで？年末の5つのチェック]({{ '/posts/2026/12/05/furusato-nenmatsu/' | relative_url }})
@@ -81,6 +91,14 @@ thumb: /assets/images/thumbs/jutaku-loan-kojo-nenmatsu-sq.png
 | 0.9% | 約9.5万円 | 約3,424万円 |
 | 1.4% | 約10.2万円 | 約3,676万円 |
 | 1.9% | 約10.9万円 | 約3,938万円 |
+
+<div class="bars">
+<p class="bars-ttl">金利ごとの総返済額（3,000万円・30年）</p>
+<div class="bar"><span>0.9%</span><span class="bar-track"><span class="bar-fill alt" style="width:87%">約3,424万円</span></span></div>
+<div class="bar"><span>1.4%</span><span class="bar-track"><span class="bar-fill alt" style="width:93%">約3,676万円</span></span></div>
+<div class="bar"><span>1.9%</span><span class="bar-track"><span class="bar-fill" style="width:100%">約3,938万円</span></span></div>
+<p class="bars-note">借入額3,000万円・30年・元利均等で計算</p>
+</div>
 
 **金利が0.5%違うだけで、総返済額は約250万円**変わります。自分のローンの条件で、金利が上がったときの返済額を一度計算しておくと安心です。
 

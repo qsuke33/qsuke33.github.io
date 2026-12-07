@@ -23,6 +23,14 @@ thumb: /assets/images/thumbs/furusato-onestop-kakuteishinkoku-sq.png
 
 結論から書くと、**会社員で、寄付先が5自治体以内、ほかに確定申告をする理由がない人はワンストップ特例**が手軽です。それ以外の人は確定申告になります。
 
+<div class="summary" markdown="1">
+<p class="summary-ttl">この記事のポイント</p>
+
+- 会社員で寄付先が**5自治体以内**、ほかに確定申告をする理由がなければ**ワンストップ特例**
+- ワンストップ特例の申請書は、**2027年1月10日まで**に寄付先の自治体に届く必要がある
+- 確定申告をすると、**ワンストップ特例の申請はすべて無効**になる
+</div>
+
 この記事では、2026年（1〜12月）に寄付した分について、期限と選び方をまとめます。
 
 ## 結論：こう選べばOK
@@ -35,7 +43,7 @@ thumb: /assets/images/thumbs/furusato-onestop-kakuteishinkoku-sq.png
 | **副業**の所得が20万円を超えるなど、確定申告が必要 | 確定申告 |
 | 自営業・フリーランス | 確定申告 |
 
-同じ自治体に何回寄付しても、数えるのは「1自治体」です。
+<div class="point"><p><span class="point-ttl">ポイント</span>同じ自治体に何回寄付しても、数えるのは<strong>「1自治体」</strong>です。</p></div>
 
 ## ワンストップ特例のポイント
 
@@ -61,7 +69,7 @@ thumb: /assets/images/thumbs/furusato-onestop-kakuteishinkoku-sq.png
 ### 確定申告をすると、ワンストップ特例は無効になる
 いちばん多い落とし穴です。医療費控除などで確定申告をすると、**出していたワンストップ特例の申請はすべて無効**になります。
 
-確定申告をする人は、**ワンストップ特例を出した分も含めて、その年の寄付をすべて**確定申告書に書いてください。書き漏らすと、その分は控除されません。
+<div class="caution"><p><span class="point-ttl">注意</span>確定申告をする人は、<strong>ワンストップ特例を出した分も含めて、その年の寄付をすべて</strong>確定申告書に書いてください。書き漏らすと、その分は控除されません。</p></div>
 
 ### 申告期間
 2026年分の確定申告は、**2027年2月16日（火）〜3月15日（月）**です。税金が戻ってくるだけの申告（還付申告）なら、1月から出せます。
@@ -81,7 +89,7 @@ thumb: /assets/images/thumbs/furusato-onestop-kakuteishinkoku-sq.png
 
 ## 年内の寄付は12月31日まで
 
-2026年分として控除を受けられるのは、**12月31日までに決済が終わった寄付**です。年末は混み合うので、早めに済ませるのがおすすめです。
+<div class="point"><p><span class="point-ttl">ポイント</span>2026年分として控除を受けられるのは、<strong>12月31日までに決済が終わった寄付</strong>です。年末は混み合うので、早めに済ませるのがおすすめです。</p></div>
 
 <p class="cta-inline"><a class="btn btn-rakuten" href="{{ rakuten_link }}" target="_blank" rel="sponsored noopener">楽天ふるさと納税で返礼品を探す</a></p>
 

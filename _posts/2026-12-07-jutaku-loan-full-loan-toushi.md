@@ -18,7 +18,17 @@ thumb: /assets/images/thumbs/jutaku-loan-full-loan-toushi-sq.png
 
 理由はシンプルで、**住宅ローン控除（残高の1%）のほうが、ローンの金利（0.75%）より大きかった**からです。年収はずっと400万円台ですが、資産は今、約4,000万円になっています。
 
+<div class="summary" markdown="1">
+<p class="summary-ttl">この記事のポイント</p>
+
+- 2020年に**頭金なし・借入3,500万円**で家を建て、返せるお金はインデックスファンドで運用し続けた
+- 理由は、**住宅ローン控除（残高の1%）がローンの金利（0.75%）より大きかった**から
+- 今から買う人は**控除0.7%・金利は上がる流れ**。まずは金利の低いローンを比べる
+</div>
+
 <p class="cta-inline"><a class="btn" href="{{ '/tools/loan/' | relative_url }}">住宅ローンの返済額を計算する（無料）</a></p>
+
+{% include offers.html key="loan" title="これから住宅ローンを借りるなら" %}
 
 ## 私の住宅ローンの条件
 
@@ -37,9 +47,17 @@ thumb: /assets/images/thumbs/jutaku-loan-full-loan-toushi-sq.png
 
 控除の額は「**年末のローン残高×1%**」です。たとえば残高が3,000万円なら、1年で30万円の計算になります。残高が減るにつれて、控除も少しずつ小さくなります（11〜13年目は、家の価格をもとにした別の上限があります）。
 
-ここでのポイントは、**金利0.75%のローンに対して、控除は残高の1%**だということです。団信の上乗せを入れても0.95%なので、計算上は、**払う利息より控除のほうが大きい**ことになります。
+<div class="bars">
+<p class="bars-ttl">私の場合：控除のほうが金利より大きかった</p>
+<div class="bar"><span>控除率</span><span class="bar-track"><span class="bar-fill" style="width:100%">残高の1%</span></span></div>
+<div class="bar"><span>金利</span><span class="bar-track"><span class="bar-fill alt" style="width:75%">0.75%</span></span></div>
+<div class="bar"><span>団信込み</span><span class="bar-track"><span class="bar-fill alt" style="width:95%">0.95%</span></span></div>
+<p class="bars-note">2020年7月入居。変動金利0.75%、団体信用生命保険の上乗せ0.2%を含めると0.95%</p>
+</div>
 
-ただし、控除で戻るのは**その年に払った所得税と住民税（上限あり）の範囲まで**です。年収によっては、控除の全部は使いきれません。
+<div class="point"><p><span class="point-ttl">ポイント</span>ここでのポイントは、<strong>金利0.75%のローンに対して、控除は残高の1%</strong>だということです。団信の上乗せを入れても0.95%なので、計算上は、<strong>払う利息より控除のほうが大きい</strong>ことになります。</p></div>
+
+<div class="caution"><p><span class="point-ttl">注意</span>ただし、控除で戻るのは<strong>その年に払った所得税と住民税（上限あり）の範囲まで</strong>です。年収によっては、控除の全部は使いきれません。</p></div>
 
 ## だから、繰上返済より投資を選んだ
 

@@ -15,9 +15,19 @@ thumb: /assets/images/thumbs/nenshu400-tedori-sq.png
 
 結論から書くと、**年収400万円の手取りは年およそ318万円、月にするとおよそ26.5万円**です（独身・40歳未満・ボーナスなしの場合の目安）。額面の約2割、年80万円ほどが税金と社会保険料で引かれます。
 
+<div class="summary" markdown="1">
+<p class="summary-ttl">この記事のポイント</p>
+
+- 年収400万円の手取りは**年約318万円・月約26.5万円**（独身・40歳未満・ボーナスなし）
+- 引かれるお金のうち、**約7割は社会保険料**
+- 手取りを増やすなら、**iDeCo・ふるさと納税・医療費控除**で税金を減らす
+</div>
+
 自分の条件（ボーナス・扶養・年齢）で計算したい人は、シミュレーターに年収を入れるだけでわかります。
 
 <p class="cta-inline"><a class="btn" href="{{ '/tools/tedori/' | relative_url }}">手取りを計算する（無料・2026年の税制対応）</a></p>
+
+{% include offers.html key="ideco" title="iDeCoで税金を減らすなら" %}
 
 ## 年収400万円の手取りの内訳（2026年）
 
@@ -33,7 +43,7 @@ thumb: /assets/images/thumbs/nenshu400-tedori-sq.png
 | 住民税 | −約176,600円 | 約14,700円 |
 | **手取り** | **約3,177,000円** | **約264,800円** |
 
-いちばん大きいのは**厚生年金保険料**で、年37万円ほど。社会保険料の合計は年約59万円で、**税金（所得税＋住民税）の約2.5倍**です。
+<div class="point"><p><span class="point-ttl">ポイント</span>いちばん大きいのは<strong>厚生年金保険料</strong>で、年37万円ほど。社会保険料の合計は年約59万円で、<strong>税金（所得税＋住民税）の約2.5倍</strong>です。</p></div>
 
 ※健康保険は協会けんぽの全国平均の料率で計算しています。加入している健康保険組合や、都道府県によって少し変わります。
 
@@ -46,7 +56,14 @@ thumb: /assets/images/thumbs/nenshu400-tedori-sq.png
 | 配偶者を扶養している | 約323万円 | 約26.9万円 |
 | ボーナスが年4か月分（100万円）ある | 約318万円 | **ボーナスのない月は約19.9万円** |
 
-ボーナスがある人は、**年収が同じでも毎月の手取りはぐっと少なく**なります。家計は「ボーナスのない月の手取り」で組むと安心です。
+<div class="bars">
+<p class="bars-ttl">年収400万円の毎月の手取り</p>
+<div class="bar"><span>賞与なし</span><span class="bar-track"><span class="bar-fill" style="width:100%">約26.5万円</span></span></div>
+<div class="bar"><span>賞与あり</span><span class="bar-track"><span class="bar-fill alt" style="width:75%">約19.9万円</span></span></div>
+<p class="bars-note">独身・40歳未満。賞与ありはボーナスが年4か月分（100万円）の場合の、ボーナスのない月の手取り</p>
+</div>
+
+<div class="point"><p><span class="point-ttl">ポイント</span>ボーナスがある人は、<strong>年収が同じでも毎月の手取りはぐっと少なく</strong>なります。家計は「ボーナスのない月の手取り」で組むと安心です。</p></div>
 
 ## 2026年は所得税が少し安くなっている
 
