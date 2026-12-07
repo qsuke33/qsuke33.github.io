@@ -15,6 +15,14 @@ thumb: /assets/images/thumbs/nenshu400-jutaku-loan-sq.png
 
 結論から書くと、**無理なく返せる目安は、年収の25%（毎月約8.3万円）を返済にあてる場合で、借入額およそ2,500万〜3,000万円**です（35年・金利1〜2%の場合）。
 
+<div class="summary" markdown="1">
+<p class="summary-ttl">この記事のポイント</p>
+
+- 無理のない返済は**月8万円前後**（手取りの30%ほど）
+- 銀行の上限（年収の35%）まで借りると、**手取りの4割以上**が返済に
+- 金利が1%上がると、借りられる額は**350万〜600万円**減る
+</div>
+
 銀行が「貸してくれる額」と、家計が「無理なく返せる額」は違います。手取りから逆算して、自分に合う額を確かめておきましょう。
 
 <p class="cta-inline"><a class="btn" href="{{ '/tools/loan/' | relative_url }}">住宅ローンの返済額を計算する（無料）</a></p>
@@ -29,7 +37,16 @@ thumb: /assets/images/thumbs/nenshu400-jutaku-loan-sq.png
 | **25%** | **約8.3万円** | **約2,950万円** | **約2,520万円** |
 | 35% | 約11.7万円 | 約4,130万円 | 約3,520万円 |
 
-**金利が1%上がるだけで、同じ返済額で借りられる額は350万〜600万円ほど減ります**。金利が上がる流れのなかでは、借入額に余裕を持たせておくことが大切です。
+<div class="bars">
+<p class="bars-ttl">毎月約8.3万円の返済で借りられる額（35年）</p>
+<div class="bar"><span>金利1%</span><span class="bar-track"><span class="bar-fill" style="width:100%">約2,950万円</span></span></div>
+<div class="bar"><span>金利2%</span><span class="bar-track"><span class="bar-fill alt" style="width:85%">約2,520万円</span></span></div>
+<p class="bars-note">返済負担率25%・元利均等で計算</p>
+</div>
+
+<div class="point"><p><span class="point-ttl">ポイント</span>金利が1%上がるだけで、同じ返済額で借りられる額は<strong>350万〜600万円ほど減ります</strong>。金利が上がる流れのなかでは、借入額に余裕を持たせておくことが大切です。</p></div>
+
+{% include offers.html key="loan" title="借りる前に、金利を無料で比べておく" %}
 
 ## 「貸してくれる額」で借りると、家計が苦しくなりやすい
 
@@ -63,7 +80,7 @@ thumb: /assets/images/thumbs/nenshu400-jutaku-loan-sq.png
 
 住宅ローンを組んで家を買うと、**年末のローン残高の0.7%**が所得税（引ききれなければ住民税）から戻る「住宅ローン控除」が使えます。残高2,500万円なら、**1年で約17.5万円**が目安です（家の種類などで上限があります）。
 
-ただし、年収400万円くらいの人は、もともと払っている税金がそれほど多くありません。**控除額の全部は戻らない**こともあるので、「控除があるから多めに借りても大丈夫」とは考えないほうが安全です。
+<div class="caution"><p><span class="point-ttl">注意</span>年収400万円くらいの人は、もともと払っている税金がそれほど多くありません。<strong>控除額の全部は戻らない</strong>こともあるので、「控除があるから多めに借りても大丈夫」とは考えないほうが安全です。</p></div>
 
 - [住宅ローン控除の年末調整のやり方]({{ '/posts/2026/12/07/jutaku-loan-kojo-nenmatsu/' | relative_url }})
 

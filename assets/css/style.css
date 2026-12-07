@@ -261,3 +261,26 @@ main.wrap { padding-top: 20px; padding-bottom: 40px; }
 .trust { display: flex; flex-wrap: wrap; gap: 6px 18px; }
 .trust li { gap: 5px; white-space: nowrap; }
 @media (max-width: 420px) { .trust { gap: 4px 8px; font-size: .72rem; letter-spacing: -.02em; } .trust li { gap: 3px; } .trust .icon { width: 14px; height: 14px; } }
+/* 記事の読みやすさ（要点ボックス・ポイント・グラフ・広告カード） */
+.summary { margin: 18px 0; padding: 14px 16px; background: #fffaf0; border: 2px solid #f0c75e; border-radius: 12px; }
+.summary-ttl { margin: 0 0 6px; font-weight: 800; color: #7a5200; }
+.summary ul { margin: 0; padding-left: 1.2em; }
+.summary li { margin: 2px 0; }
+.point, .caution { margin: 18px 0; padding: 12px 14px 12px 14px; border-radius: 10px; }
+.point { background: #edf6f2; border-left: 6px solid var(--accent); }
+.caution { background: #fff3f1; border-left: 6px solid #d0574b; }
+.point p, .caution p { margin: 0; }
+.point-ttl { display: block; font-weight: 800; color: var(--accent); }
+.caution .point-ttl { color: #b23a2e; }
+.bars { margin: 18px 0; padding: 14px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+.bars-ttl { margin: 0 0 10px; font-weight: 800; font-size: .95rem; }
+.bar { display: grid; grid-template-columns: 4.6em 1fr; align-items: center; gap: 8px; margin: 8px 0; font-size: .85rem; }
+.bar-track { background: #f0eee8; border-radius: 6px; overflow: hidden; }
+.bar-fill { display: block; padding: 4px 8px; background: var(--accent); color: #fff; font-weight: 700; white-space: nowrap; border-radius: 6px; }
+.bar-fill.alt { background: #e3a23b; }
+.bars-note { margin: 6px 0 0; font-size: .78rem; color: var(--muted); }
+.offers { padding: 16px; background: var(--card); border: 2px solid var(--accent); border-radius: 14px; box-shadow: 0 4px 14px rgba(0,0,0,.06); }
+.offers h2 { margin: 6px 0 10px; text-align: center; }
+.offer .btn { padding: 14px 16px; border-radius: 999px; box-shadow: 0 3px 0 #1d4a3e; }
+.offer .btn::after { content: " ›"; }
+.offer-free { display: inline-block; margin-bottom: 4px; padding: 0 10px; background: #e3a23b; color: #fff; font-size: .75rem; font-weight: 800; border-radius: 999px; }

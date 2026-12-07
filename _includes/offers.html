@@ -9,6 +9,7 @@
   {%- if include.title -%}<h2>{{ include.title }}</h2>{%- endif -%}
   {%- for o in offers -%}
   <div class="offer">
+    {%- if o.badge -%}<span class="offer-free">{{ o.badge }}</span>{%- endif -%}
     <a class="btn" href="{{ o.url }}" target="_blank" rel="sponsored noopener">{{ o.name }}</a>
     {%- if o.pixel -%}<img src="{{ o.pixel }}" width="1" height="1" alt="" style="border:0">{%- endif -%}
     {%- if o.note -%}<p class="offer-note">{{ o.note }}</p>{%- endif -%}

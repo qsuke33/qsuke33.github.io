@@ -14,10 +14,12 @@ ideco:
     note: "申し込みや手数料の条件は、リンク先の公式サイトで確認してください"
 loan:
   - name: "モゲチェックで住宅ローンを無料で比べる（これから家を買う人）"
+    badge: "無料"
     url: "https://px.a8.net/svt/ejp?a8mat=4BGV5Z+8SQMLU+3SUE+15QWXU"
     pixel: "https://www13.a8.net/0.gif?a8mat=4BGV5Z+8SQMLU+3SUE+15QWXU"
     note: "サービスの内容や条件は、リンク先の公式サイトで確認してください"
   - name: "モゲチェックで今の住宅ローンを見直す（借り換えを考えている人）"
+    badge: "無料"
     url: "https://px.a8.net/svt/ejp?a8mat=4BGV5Z+8P60Z6+3SUE+601S2"
     pixel: "https://www11.a8.net/0.gif?a8mat=4BGV5Z+8P60Z6+3SUE+601S2"
 tedori: []
