@@ -2,7 +2,7 @@
 
 サイト：https://qsuke33.com（Cloudflare Pages / Jekyll。2026-12-09 に GitHub Pages の qsuke33.github.io から移転。旧アドレスは GitHub Pages の独自ドメイン設定（CNAME ファイル）で新アドレスへ転送）。main に push すると Cloudflare Pages（プロジェクト qsuke33）が自動でビルドして公開する。運用手順は README.md を参照。
 - Cloudflare Pages のビルド設定：`bundle exec jekyll build` → `_site`、環境変数 RUBY_VERSION=3.3.6・LANG/LC_ALL=C.UTF-8（ないとテーマの scss で US-ASCII エラー）・JEKYLL_ENV=production。DNS（qsuke33.com）と Pages は環境の Cloudflare トークン（Pages Edit、qsuke33.com の DNS Edit）で API から操作できる。www.qsuke33.com も同じ中身を返す（canonical は qsuke33.com）。
-- **push 後の公開確認（2026-12-09 時点）**：main に push しても Cloudflare の自動ビルドが動かない（Cloudflare の GitHub アプリにこのリポジトリの権限がない見込み。オーナーに追加を依頼中）。push したら API でデプロイを起動する：`curl -s -X POST https://api.cloudflare.com/client/v4/accounts/8b19b467294c18b11eb0f49049925887/pages/projects/qsuke33/deployments -F branch=main`。数分後に `.../deployments?per_page=3` で最新が success になったか確かめる。push で自動ビルド（trigger の type が github:push）が出るようになったら、この項目を消す。
+- **push 後の公開確認**：main に push すると Cloudflare が自動でビルドする（2026-12-10 オーナーが Cloudflare の GitHub アプリにこのリポジトリを追加）。数分後に `curl -s https://api.cloudflare.com/client/v4/accounts/8b19b467294c18b11eb0f49049925887/pages/projects/qsuke33/deployments?per_page=3` で最新が main の最新コミットで success になったか確かめる。自動ビルドが出ないときは `curl -s -X POST .../pages/projects/qsuke33/deployments -F branch=main` で起動する。
 - 2026-12-09 以前に X・Threads に投稿した記事URLは旧アドレス（qsuke33.github.io）。送信済みの確認ではどちらのアドレスも同じ記事として扱う。
 
 ## 反映ルール（オーナー qsuke33 の指示、2026-11-28 更新）
