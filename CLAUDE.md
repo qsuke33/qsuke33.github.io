@@ -1,6 +1,6 @@
 # このリポジトリで作業する Claude へ
 
-サイト：https://qsuke33.github.io（GitHub Pages / Jekyll）。運用手順は README.md を参照。
+サイト：https://qsuke33.com（Cloudflare Pages / Jekyll。2026-12-09 に GitHub Pages の qsuke33.github.io から移転。旧アドレスは GitHub Pages の独自ドメイン設定（CNAME ファイル）で新アドレスへ転送）。main に push すると Cloudflare Pages（プロジェクト qsuke33）が自動でビルドして公開する。運用手順は README.md を参照。
 
 ## 反映ルール（オーナー qsuke33 の指示、2026-11-28 更新）
 
