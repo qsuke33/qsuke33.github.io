@@ -1,6 +1,7 @@
 # このリポジトリで作業する Claude へ
 
 サイト：https://qsuke33.com（Cloudflare Pages / Jekyll。2026-12-09 に GitHub Pages の qsuke33.github.io から移転。旧アドレスは GitHub Pages の独自ドメイン設定（CNAME ファイル）で新アドレスへ転送）。main に push すると Cloudflare Pages（プロジェクト qsuke33）が自動でビルドして公開する。運用手順は README.md を参照。
+- Cloudflare Pages のビルド設定：`bundle exec jekyll build` → `_site`、環境変数 RUBY_VERSION=3.3.6・LANG/LC_ALL=C.UTF-8（ないとテーマの scss で US-ASCII エラー）・JEKYLL_ENV=production。DNS（qsuke33.com）と Pages は環境の Cloudflare トークン（Pages Edit、qsuke33.com の DNS Edit）で API から操作できる。www.qsuke33.com も同じ中身を返す（canonical は qsuke33.com）。
 
 ## 反映ルール（オーナー qsuke33 の指示、2026-11-28 更新）
 
