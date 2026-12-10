@@ -21,7 +21,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import make_thumbs as mt  # noqa: E402
 
 OUT = os.path.join(mt.ROOT, "assets", "images", "sns")
-COLORS = {"up": "#1f7a5f", "down": "#a8322d", "flat": "#2f4858", "news": "#1d5b8f"}
+COLORS = {"up": "#1f7a5f", "down": "#a8322d", "flat": "#2f4858", "news": "#1d5b8f",
+          "crash": "#b3121b", "surge": "#0f8a3c"}
 
 _base_icon = mt.icon
 
@@ -32,7 +33,19 @@ def icon(d, kind, x, y, size, bg):
 
     lw = max(2, int(size * 0.035))
     white, accent = "#ffffff", mt.ACCENT
-    if kind in ("up", "down", "flat"):
+    if kind in ("crash", "surge"):
+        # 大きく動いた日：ギザギザの線と、太い大きな矢印（目を引くように）
+        down = kind == "crash"
+        pts = ([(2, 8), (16, 22), (26, 14), (40, 40), (50, 32), (64, 62), (74, 56), (90, 90)] if down
+               else [(2, 90), (16, 74), (26, 82), (40, 54), (50, 62), (64, 32), (74, 38), (90, 6)])
+        d.line([P(*p) for p in pts], fill=white, width=lw * 2, joint="curve")
+        # 太い矢印
+        if down:
+            body = [P(52, 6), P(78, 6), P(78, 56), P(96, 56), P(65, 96), P(34, 56), P(52, 56)]
+        else:
+            body = [P(52, 94), P(78, 94), P(78, 44), P(96, 44), P(65, 4), P(34, 44), P(52, 44)]
+        d.polygon(body, fill=accent, outline=white, width=lw)
+    elif kind in ("up", "down", "flat"):
         # 方眼の上に折れ線と矢印
         for yy in (20, 45, 70, 95):
             d.line([P(4, yy), P(96, yy)], fill="#d9e2e8", width=max(1, lw // 2))
