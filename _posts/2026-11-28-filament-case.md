@@ -5,6 +5,7 @@ product: "YOOPAI フィラメント収納ボックス 4個セット"
 category: "3Dプリンター"
 image: /assets/images/posts/filament-case/2.jpg
 amazon_asin: B0G71S34HC
+rakuten_url: "https://search.rakuten.co.jp/search/mall/YOOPAI+%E3%83%95%E3%82%A3%E3%83%A9%E3%83%A1%E3%83%B3%E3%83%88%E5%8F%8E%E7%B4%8D%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9/"
 description: "クローズ型AMSがないBambu Lab A1 miniのフィラメント保管に、YOOPAIのフィラメント収納ボックス4個セットを買いました。1巻ぴったり収まり、ふたの締まりがよく、重ねて置けて、シリカゲル付き。実際の写真つきで紹介します。"
 ---
 
