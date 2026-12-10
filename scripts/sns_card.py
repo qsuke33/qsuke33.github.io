@@ -3,6 +3,7 @@
 
 使い方：
   python3 scripts/sns_card.py <名前> "<大きい文字。|で改行>" [--sub "上の小さい文字"] [--icon up] [--color "#1f7a5f"]
+      [--photo <写真ファイル>]   … 写真を背景にする（写真があるときはこちらを優先。.jpg で出力）
 例：
   python3 scripts/sns_card.py 20261210-us "S&P500|+0.01%" --sub "12/9 米国株" --icon up
 
@@ -67,6 +68,43 @@ def icon(d, kind, x, y, size, bg):
 mt.icon = icon
 
 
+def photo_card(photo, lines, sub):
+    """写真を背景にして、左側を暗くして文字をのせる（写真を優先するとき用）"""
+    from PIL import Image, ImageDraw
+    W, H = 1200 * mt.SS, 675 * mt.SS
+    src = Image.open(photo).convert("RGB")
+    r = max(W / src.width, H / src.height)
+    src = src.resize((int(src.width * r) + 1, int(src.height * r) + 1), Image.LANCZOS)
+    left, top = (src.width - W) // 2, (src.height - H) // 2
+    img = src.crop((left, top, left + W, top + H)).convert("RGBA")
+    shade = Image.new("RGBA", (W, H))
+    sd = ImageDraw.Draw(shade)
+    for x in range(W):  # 左ほど暗いグラデーション
+        a = int(205 * max(0.0, 1 - x / (W * 0.85)) + 40)
+        sd.line([(x, 0), (x, H)], fill=(10, 20, 30, min(a, 235)))
+    img = Image.alpha_composite(img, shade).convert("RGB")
+    d = ImageDraw.Draw(img)
+    pad = int(W * 0.07)
+    text_w = int(W * 0.62)
+    d.rectangle([0, H - int(H * 0.035), W, H], fill=mt.ACCENT)
+    sub_f = mt.fit(d, sub, text_w, int(H * 0.075), 700) if sub else None
+    fonts = [mt.fit(d, ln, text_w, int(H * (0.2 if len(lines) <= 2 else 0.16))) for ln in lines]
+    mf = mt.font(min(f.size for f in fonts))
+    line_h = int(mf.size * 1.22)
+    block_h = line_h * len(lines) + (int(sub_f.size * 1.9) if sub_f else 0)
+    y = (H - block_h) // 2
+    if sub_f:
+        tw = d.textlength(sub, font=sub_f)
+        bh = int(sub_f.size * 1.45)
+        d.rounded_rectangle([pad, y, pad + tw + sub_f.size, y + bh], radius=bh // 2, fill=mt.ACCENT)
+        d.text((pad + sub_f.size / 2, y + bh / 2), sub, font=sub_f, fill="#22303c", anchor="lm")
+        y += int(sub_f.size * 1.9)
+    for ln in lines:
+        d.text((pad, y), ln, font=mf, fill="#ffffff", stroke_width=mt.SS * 2, stroke_fill="#0a141e")
+        y += line_h
+    return img.resize((1200, 675), Image.LANCZOS)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("name")
@@ -74,18 +112,24 @@ def main():
     ap.add_argument("--sub", default="")
     ap.add_argument("--icon", default="news")
     ap.add_argument("--color", default="")
+    ap.add_argument("--photo", default="", help="背景に使う写真（free_photo.py で取ったもの）")
     a = ap.parse_args()
     if not os.path.exists(mt.FONT):
         os.makedirs(mt.FONT_DIR, exist_ok=True)
         import urllib.request
         urllib.request.urlretrieve(mt.FONT_URL, mt.FONT)
     color = a.color or COLORS.get(a.icon, mt.DEFAULT_COLOR)
-    img = mt.render(1200, 675, a.text.split("|"), a.sub, color, a.icon)
     os.makedirs(OUT, exist_ok=True)
-    path = os.path.join(OUT, a.name + ".png")
-    img.save(path, optimize=True)
+    if a.photo:
+        img = photo_card(a.photo, a.text.split("|"), a.sub)
+        path = os.path.join(OUT, a.name + ".jpg")
+        img.save(path, quality=85, optimize=True)
+    else:
+        img = mt.render(1200, 675, a.text.split("|"), a.sub, color, a.icon)
+        path = os.path.join(OUT, a.name + ".png")
+        img.save(path, optimize=True)
     print(path)
-    print("https://qsuke33.com/assets/images/sns/%s.png" % a.name)
+    print("https://qsuke33.com/assets/images/sns/" + os.path.basename(path))
 
 
 if __name__ == "__main__":

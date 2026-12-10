@@ -80,6 +80,7 @@
 - **Threads（qsuke33）にも、X と同じ投稿を同時に流す**（2026-12-03 オーナーが Threads を Buffer に連携。チャンネルID 6b10c1d58541f09ecb2774eb）。Threads はハッシュタグが1投稿に1つまでなので、Threads 用は1つだけにする（#PR は「PR」の文字にして本文に残す）。
 - **X・Threads の投稿には必ず画像を1枚付ける**（2026-12-10 オーナー指示「文字だけだと読む気がしない。イラストや写真をかませて。簡単なものでいい」）。
   - 記事・ツールを紹介する投稿：その記事の front matter の `image`（サムネ・OGP画像）か、レビュー記事なら記事の写真を使う。
+  - **写真があれば写真を優先する**（オーナー 2026-12-10「毎回イラストにこだわる必要ない。写真があったらそれが優先」）。`assets/images/sns/stock/` の写真（nyse 米国株・boj 日銀・diet 国会。パブリックドメイン/CC0、出典は `assets/images/sns/CREDITS.md`）が合えば `sns_card.py ... --photo assets/images/sns/stock/<名前>.jpg` で文字をのせる。新しく探すのは `scripts/free_photo.py`（Wikimedia の PD・CC0 だけ）で1回まで。混雑で取れないときや合う写真がないときは、探し続けずイラストにする（トークンを使いすぎない。オーナー指示）。
   - 株価・ニュースの投稿：`python3 scripts/sns_card.py <YYYYMMDD-用途> "<大きい文字|2行目>" --sub "<上の小さい文字>" --icon <up/down/flat/news など>` で作り、commit・push して公開されてから使う（画像の文字は確認できた事実だけ。煽らない）。
   - 投稿は `python3 scripts/buffer_post.py <本文ファイル> [--threads <Threads用本文>] --image <https://qsuke33.com/...> --alt "<画像の説明>"`（文字数の確認・画像の公開待ち・X と Threads への投稿をまとめて行う）。予約投稿は createPost の `assets: [{image: {url, metadata: {altText}}}]` で付ける。
   - 他人の写真・ロゴ・報道の画像は使わない（著作権）。フリー素材を使うときは商用利用・クレジット不要を確かめたものだけ。

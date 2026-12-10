@@ -1,0 +1,3 @@
+- File:New York Stock Exchange Entrance.jpg（CC0）https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Entrance.jpg — nyse.jpg
+- File:Bank of Japan building.jpg（CC0）https://commons.wikimedia.org/wiki/File:Bank_of_Japan_building.jpg — boj.jpg
+- File:National Diet Building - Tokyo, Japan - DSC06736.JPG（CC0）https://commons.wikimedia.org/wiki/File:National_Diet_Building_-_Tokyo,_Japan_-_DSC06736.JPG — diet.jpg
