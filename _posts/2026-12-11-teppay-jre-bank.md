@@ -1,13 +1,13 @@
 ---
-title: "teppay（テッペイ）とJRE BANKで新幹線4割引｜20%還元は12月13日まで【2026年】"
+title: "teppay（テッペイ）とJRE BANKで新幹線4割引｜割引券を1枚多くもらう方法【2026年】"
 category: ポイント活用
 section: money
 topic: kakei
-description: "JR東日本のコード決済teppay（テッペイ）の20%ポイント還元（上限5,000ポイント）は12月13日に早期終了。12月14日からはビックカメラで20%還元も。さらに12月25日の判定から、JRE BANK口座からteppayにチャージすると新幹線などが4割引になる優待割引券が1枚増えます。使い方と条件をまとめました。"
+description: "JR東日本のコード決済teppay（テッペイ）の使い方と、12月14日〜25日のビックカメラ20%還元。さらに12月25日の判定から、JRE BANK口座からteppayにチャージすると新幹線などが4割引になる優待割引券が1枚増えます。使い方と条件をまとめました。"
 thumb_text: "teppay×JRE BANK|新幹線4割引"
 thumb_color: "#1f7a3a"
 thumb_icon: "phone"
-thumb_sub: "20%還元は12/13まで"
+thumb_sub: "割引券を1枚多く"
 image: /assets/images/thumbs/teppay-jre-bank.png
 thumb: /assets/images/thumbs/teppay-jre-bank-sq.png
 ---
@@ -19,7 +19,6 @@ thumb: /assets/images/thumbs/teppay-jre-bank-sq.png
 <div class="summary" markdown="1">
 <p class="summary-ttl">この記事のポイント</p>
 
-- teppay の**20%ポイント還元（上限5,000ポイント）は12月13日まで**（予定より早く終了）
 - 12月14日〜25日は、**ビックカメラで teppay 20%還元**のキャンペーン
 - 12月25日の判定から、**JRE BANK から teppay にチャージすると、4割引の割引券が1枚増える**
 </div>
@@ -35,30 +34,9 @@ teppay は、JR東日本が2026年10月20日に始めたコード決済です。
 
 <div class="point"><p><span class="point-ttl">ポイント</span>改札は今までどおり Suica の残高で通ります。teppay の残高から Suica へチャージすることもできるので、<strong>電車にも買い物にも、同じアプリ1つで使えます</strong>。</p></div>
 
-## 20%還元キャンペーンは12月13日まで（急ぎ）
+## 12月14日〜25日はビックカメラで teppay 20%還元
 
-![teppay公式サイトのキャンペーンページ上部。「ご好評につきまもなく終了！12/13(日)まで」の帯と、「みんなでteppay！20%ポイント還元」、キャンペーン期間 2026年11月4日〜2026年12月13日の表示](/assets/images/posts/teppay-jre-bank/teppay-campaign.jpg)
-<p class="note">出典：teppay公式サイト「<a href="https://www.teppay.jp/campaign-pointrewards-cp/" target="_blank" rel="noopener">みんなでteppay！20%還元キャンペーン</a>」</p>
-
-「みんなでteppay！20%ポイント還元キャンペーン」は、**使った額の20%が teppay ポイントで戻る**キャンペーンです。
-
-- **事前のエントリーが必要**（teppay のキャンペーンページから）
-- 対象のお店で**1回500円以上**を teppay のコード決済で払う
-- 戻るのは**期間限定の teppay ポイント**で、**1人5,000ポイントまで**（2万5,000円分の支払いで上限）
-
-<div class="bars">
-<p class="bars-ttl">2万5,000円を teppay で払ったときに戻るポイント</p>
-<div class="bar"><span>teppay</span><span class="bar-track"><span class="bar-fill" style="width:100%">5,000ポイント（20%）</span></span></div>
-<p class="bars-note">20%還元キャンペーン。1人5,000ポイントまで</p>
-</div>
-
-もともとは12月25日までの予定でしたが、**利用が多く、12月13日（日）で早めに終了**することになりました。還元の対象は**12月13日23:59までの利用分**です。日用品や年末の買い物の予定がある人は、エントリーを済ませて**13日までに使っておく**のがおすすめです。
-
-<div class="caution"><p><span class="point-ttl">チェックポイント</span>Suica へのチャージ、モバイルSuicaの定期券、おトクなきっぷ・グリーン券の購入、teppay JCBプリカでの支払いは<strong>対象外</strong>です。</p></div>
-
-### 12月14日〜25日はビックカメラで20%還元
-
-13日で終わった後も、**12月14日〜25日はビックカメラ全店（Air BicCamera を含む）で teppay の20%還元**のキャンペーンがあります。こちらもエントリーが必要です。ネット通販・コジマ・ソフマップ・じゃんぱらは対象外です。年末に家電を買う予定があるなら、この期間が狙い目です。
+**12月14日〜25日は、ビックカメラ全店（Air BicCamera を含む）で teppay の20%還元**のキャンペーンがあります。こちらもエントリーが必要です。ネット通販・コジマ・ソフマップ・じゃんぱらは対象外です。年末に家電を買う予定があるなら、この期間が狙い目です。
 
 ## JRE BANK の「4割引の割引券」で新幹線が安くなる
 
@@ -97,7 +75,6 @@ JRE BANK の割引券に、**teppay の条件が新しく加わりました**。
 
 ## まとめ：東日本の新幹線をよく使うなら、今が始めどき
 
-- teppay の**20%還元は12月13日まで**。エントリーを忘れずに
 - **12月14日〜25日はビックカメラで20%還元**
 - **JRE BANK から teppay にチャージ**すると、新幹線などの**4割引の割引券が1枚増える**
 - 2027年3月25日までの「つなげてトク旅キャンペーン」で、**さらに1枚**もらえる
@@ -106,4 +83,4 @@ JRE BANK の割引券に、**teppay の条件が新しく加わりました**。
 
 ポイントを WAON POINT に集めてウエルシアで使う方法は「[ウエル活のやり方]({{ '/posts/2026/12/11/welkatsu-toushi-point/' | relative_url }})」にまとめています。
 
-<p class="note">※ キャンペーン・特典の内容は2026年12月11日時点の報道・公式発表をもとにしています。最新の条件は、teppay・JRE BANK の公式サイトでご確認ください。</p>
+<p class="note">※ キャンペーン・特典の内容は2026年12月14日時点の報道・公式発表をもとにしています。最新の条件は、teppay・JRE BANK の公式サイトでご確認ください。</p>
