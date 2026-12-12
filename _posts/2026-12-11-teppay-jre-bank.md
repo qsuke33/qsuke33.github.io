@@ -8,7 +8,7 @@ thumb_text: "teppay×JRE BANK|新幹線4割引"
 thumb_color: "#1f7a3a"
 thumb_icon: "phone"
 thumb_sub: "割引券を1枚多く"
-image: /assets/images/thumbs/teppay-jre-bank.png
+image: /assets/images/thumbs/teppay-jre-bank-2.png
 thumb: /assets/images/thumbs/teppay-jre-bank-sq.png
 ---
 
