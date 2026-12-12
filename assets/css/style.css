@@ -236,6 +236,8 @@ main.wrap { padding-top: 20px; padding-bottom: 40px; }
 /* ヘッダーのメニュー：項目が増えても折り返しで崩れないように */
 .site-nav { display: flex; flex-wrap: wrap; gap: 2px 14px; }
 .site-nav a, .site-nav a:first-child { margin-left: 0; white-space: nowrap; }
+.site-nav a { display: inline-flex; align-items: center; gap: 4px; }
+.nav-ic { width: 1.05em; height: 1.05em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .post-list { grid-template-columns: minmax(0, 1fr); }
 .post-card, .post-card a { min-width: 0; max-width: 100%; }
 .card-text h2 { overflow-wrap: anywhere; }
@@ -296,3 +298,11 @@ a.tag { color: var(--muted); text-decoration: none; }
 .follow-x { margin: 20px 0; padding: 16px; background: #f3f6f8; border-radius: 12px; text-align: center; font-size: .92rem; }
 .follow-x p { margin: 0 0 10px; }
 .follow-x .btn { display: block; max-width: 360px; margin: 0 auto; background: #111; border-radius: 999px; }
+@media (max-width: 420px) {
+  .site-nav { gap: 4px 10px; }
+  .site-nav a { gap: 3px; font-size: .85rem; }
+}
+@media (max-width: 380px) {
+  .site-nav { gap: 4px 8px; }
+  .site-nav a { font-size: .8rem; }
+}
