@@ -3,7 +3,7 @@
 
 使い方：
   python3 scripts/buffer_post.py <X用の本文ファイル> [--threads <Threads用の本文ファイル>]
-      [--image <画像URL>] [--alt "画像の説明"] [--dry]
+      [--image <画像URL>] [--alt "画像の説明"] [--at <予約日時UTC>] [--dry]
 
 - 本文は X の重み付き文字数（日本語2・URL 23）で 280 以内か確かめてから投稿する。
 - --threads を省くと、X と同じ本文を Threads にも出す（Threads はハッシュタグ1つまで）。
@@ -46,10 +46,13 @@ def wait_live(url):
     return False
 
 
-def post(ch, text, image, alt):
+def post(ch, text, image, alt, at=None):
     q = ("mutation($i:CreatePostInput!){createPost(input:$i){"
          "... on PostActionSuccess{post{id status}} ... on MutationError{message}}}")
     i = {"text": text, "channelId": ch, "schedulingType": "automatic", "mode": "shareNow"}
+    if at:
+        i["mode"] = "customScheduled"
+        i["dueAt"] = at
     if image:
         i["assets"] = [{"image": {"url": image, "metadata": {"altText": alt or "投稿の画像"}}}]
     return gql(q, {"i": i})
@@ -61,6 +64,7 @@ def main():
     ap.add_argument("--threads")
     ap.add_argument("--image")
     ap.add_argument("--alt", default="")
+    ap.add_argument("--at", help="予約日時（例 2026-12-18T11:00:00.000Z）。省くと今すぐ投稿")
     ap.add_argument("--dry", action="store_true")
     a = ap.parse_args()
     xt = open(a.text_file, encoding="utf-8").read().strip()
@@ -76,8 +80,8 @@ def main():
     if a.dry:
         print("確認のみ（投稿していません）")
         return
-    print("X:", post(X_CH, xt, a.image, a.alt))
-    print("Threads:", post(THREADS_CH, tt, a.image, a.alt))
+    print("X:", post(X_CH, xt, a.image, a.alt, a.at))
+    print("Threads:", post(THREADS_CH, tt, a.image, a.alt, a.at))
 
 
 if __name__ == "__main__":
