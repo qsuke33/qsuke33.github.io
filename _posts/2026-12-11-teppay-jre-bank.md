@@ -54,6 +54,21 @@ JRE BANK は、楽天銀行と JR東日本が一緒に提供している銀行�
 
 <div class="caution"><p><span class="point-ttl">チェックポイント</span>使えるのは<strong>JR東日本の路線内</strong>です。グランクラス・プレミアムグリーン・個室・寝台列車は運賃だけが割引になり、定期券・回数券・Suica は対象外です。東日本の新幹線で帰省や出張をする人に向いています。</p></div>
 
+### 普通列車のグリーン車に無料で乗れる「Suicaグリーン券」
+
+JRE BANK には、**普通列車のグリーン車に無料で乗れる「Suicaグリーン券」（モバイルSuica限定）**の特典もあります。
+
+- 判定日（**3月・6月・9月・12月の各25日**）の時点で、JRE BANK の**資産残高が50万円以上**なら1枚（年4回の判定で、最大年4枚）
+- JRE POINT とのリンク登録に加えて、**モバイルSuicaの会員登録と、JRE POINT WEB へのモバイルSuicaの登録**が必要
+- 届くのは判定月の翌々月1日以降で、有効期間は進呈日から約3か月
+- 使えるのは JR東日本の路線内。モバイルSuicaアプリで受け取ったグリーン券はその日限りなので、**乗る日に受け取ります**
+
+![モバイルSuica限定 Suicaグリーン券の進呈画面。有効期間は2026年8月1日から10月31日まで](/assets/images/posts/teppay-jre-bank/suica-green.jpg)
+
+私にもグリーン券が届きました。上の画面は以前に届いたもので、有効期間は2026年8月1日〜10月31日でした（この分の期限は終わっています）。
+
+<p class="note">出典：楽天銀行 JRE BANK の<a href="https://www.rakuten-bank.co.jp/jrebank/campaign/jreg-tokuten/" target="_blank" rel="noopener">JR東日本グループ特典の詳細ページ</a>、<a href="https://www.rakuten-bank.co.jp/jrebank/campaign/" target="_blank" rel="noopener">キャンペーン・プログラム一覧</a></p>
+
 ## 12月25日の判定から、teppay で割引券が1枚増える
 
 JRE BANK の割引券に、**teppay の条件が新しく加わりました**。2026年12月25日の判定から、次の条件を満たすと**割引券が1枚もらえます**（これまでの条件の分に上乗せ）。
