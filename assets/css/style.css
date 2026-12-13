@@ -232,6 +232,7 @@ main.wrap { padding-top: 20px; padding-bottom: 40px; }
 .buy-buttons .btn { padding: 12px 8px; font-size: .9rem; white-space: nowrap; }
 .footer-nav a { display: inline-block; white-space: nowrap; }
 .rm-banner { padding-bottom: 22px; }
+.rm-banner-bottom { margin-top: 28px; }
 .rm-pr { top: auto; bottom: 8px; right: 10px; }
 /* ヘッダーのメニュー：項目が増えても折り返しで崩れないように */
 .site-nav { display: flex; flex-wrap: wrap; gap: 2px 14px; }
