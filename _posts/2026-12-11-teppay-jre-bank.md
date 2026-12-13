@@ -10,6 +10,7 @@ thumb_icon: "phone"
 thumb_sub: "割引券を1枚多く"
 image: /assets/images/thumbs/teppay-jre-bank-2.png
 thumb: /assets/images/thumbs/teppay-jre-bank-sq.png
+last_modified_at: 2026-12-13
 ---
 
 **「新幹線代をもっと安くしたい」「新しいコード決済のteppayって、得なの？」と気になっていませんか？**

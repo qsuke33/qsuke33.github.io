@@ -35,6 +35,9 @@ main.wrap { padding-top: 20px; padding-bottom: 40px; }
 .card-text h2 { font-size: 1rem; line-height: 1.5; margin: 2px 0 4px; }
 .card-pr { font-size: .65rem; color: var(--muted); border: 1px solid var(--line); padding: 0 5px; border-radius: 3px; }
 .post-meta { margin: 0; font-size: .8rem; color: var(--muted); }
+.post-meta .updated { margin-left: 4px; }
+.byline { margin: 2px 0 10px; font-size: .8rem; color: var(--muted); line-height: 1.6; }
+.byline a { font-weight: 700; }
 .tag { margin-left: 8px; padding: 0 8px; border: 1px solid var(--line); border-radius: 999px; }
 .empty { color: var(--muted); }
 

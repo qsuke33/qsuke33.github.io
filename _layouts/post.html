@@ -7,10 +7,12 @@ layout: default
   <h1 class="post-title">{{ page.title }}</h1>
   <p class="post-meta">
     <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y年%-m月%-d日' }}</time>
+    {%- if page.last_modified_at %}{% assign lm = page.last_modified_at | date: '%Y%m%d' %}{% assign pd = page.date | date: '%Y%m%d' %}{% if lm > pd %}<span class="updated">（更新：<time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: '%Y年%-m月%-d日' }}</time>）</span>{% endif %}{% endif %}
     {%- if page.topic -%}{%- assign tp = site.data.topics | where: "key", page.topic | first -%}
     <a class="tag" href="{{ '/money/' | append: page.topic | append: '/' | relative_url }}">{{ tp.name }}</a>
     {%- elsif page.category %}<span class="tag">{{ page.category }}</span>{% endif %}
   </p>
+  <p class="byline">書いた人：<a href="{{ '/profile/' | relative_url }}" rel="author">{{ site.author }}</a><span class="byline-note">（年収400万円台の会社員。インデックス投資で資産約4,000万円）</span></p>
   {%- if page.section == "money" and page.image %}
   <img class="eyecatch" src="{{ page.image | relative_url }}" alt="{{ page.thumb_text | replace: '|', ' ' | default: page.title }}" width="1200" height="630">
   {%- endif %}

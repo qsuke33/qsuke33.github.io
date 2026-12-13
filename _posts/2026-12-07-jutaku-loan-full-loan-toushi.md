@@ -103,3 +103,5 @@ thumb: /assets/images/thumbs/jutaku-loan-full-loan-toushi-sq.png
 <p class="cta-inline"><a class="btn" href="{{ '/tools/loan/' | relative_url }}">住宅ローン返済シミュレーターで計算する</a></p>
 
 <p class="note">※筆者の住宅ローンと住宅ローン控除の書類にもとづく実例です。控除の条件（控除率・期間・残高の上限）は、住み始めた年や住宅の種類で変わります。投資には元本割れのリスクがあります。</p>
+
+<p class="note">参考（公式の情報）：<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1212.htm" target="_blank" rel="noopener">国税庁「No.1212 住宅の新築等をし、令和3年までに居住の用に供した場合」（控除1%・13年の特例）</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1211-1.htm" target="_blank" rel="noopener">国税庁「No.1211-1 住宅の新築等をし、令和4年以降に居住の用に供した場合」（控除0.7%）</a></p>
