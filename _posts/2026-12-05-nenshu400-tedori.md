@@ -116,3 +116,5 @@ iDeCoの掛金は全額が所得控除になります。年収400万円（所得
 {% include offers.html key="ideco" title="iDeCoで手取りを増やすなら" %}
 
 <p class="note">※2026年（令和8年）の税制と、令和8年度の協会けんぽの平均料率などで計算した目安です。実際の金額は、勤め先の健康保険、住んでいる自治体、通勤手当、各種控除で変わります。</p>
+
+<p class="note">参考（公式の情報）：<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1410.htm" target="_blank" rel="noopener">国税庁「No.1410 給与所得控除」</a>、<a href="https://www.nta.go.jp/users/gensen/2025kiso/index.htm" target="_blank" rel="noopener">国税庁「令和7年度税制改正による所得税の基礎控除の見直し等について」</a>、<a href="https://www.kyoukaikenpo.or.jp/g7/cat330/sb3130/r08/" target="_blank" rel="noopener">協会けんぽ「令和8年度の保険料率」（子ども・子育て支援金を含む）</a>、<a href="https://www.nenkin.go.jp/service/kounen/hokenryo/hoshu/20150515-01.html" target="_blank" rel="noopener">日本年金機構「厚生年金保険の保険料」</a></p>

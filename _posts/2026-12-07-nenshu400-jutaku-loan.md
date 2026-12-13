@@ -109,3 +109,5 @@ thumb: /assets/images/thumbs/nenshu400-jutaku-loan-sq.png
 - [年収400万円の手取りはいくら？]({{ '/posts/2026/12/05/nenshu400-tedori/' | relative_url }})
 
 <p class="note">※計算は返済期間・金利を一定とした元利均等返済の目安です。実際に借りられる額は、金融機関の審査（勤続年数・ほかの借り入れなど）や金利の種類で変わります。2026年12月時点の情報にもとづきます。</p>
+
+<p class="note">参考（公式の情報）：<a href="https://www.flat35.com/loan/lineup/flat35/conditions/index.html" target="_blank" rel="noopener">住宅金融支援機構「【フラット35】ご利用条件」（総返済負担率）</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1211-1.htm" target="_blank" rel="noopener">国税庁「No.1211-1 住宅の新築等をし、令和4年以降に居住の用に供した場合」（控除0.7%）</a></p>
