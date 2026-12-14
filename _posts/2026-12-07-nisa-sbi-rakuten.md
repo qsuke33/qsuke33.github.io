@@ -9,6 +9,7 @@ thumb_icon: "chart"
 thumb_sub: "新NISAの口座選び"
 image: /assets/images/thumbs/nisa-sbi-rakuten.png
 thumb: /assets/images/thumbs/nisa-sbi-rakuten-sq.png
+last_modified_at: 2026-12-14
 ---
 
 **「新NISAを始めたいけど、SBI証券と楽天証券、どっちで口座を作ればいいの？」と迷っていませんか？**
@@ -82,6 +83,28 @@ thumb: /assets/images/thumbs/nisa-sbi-rakuten-sq.png
 - **楽天証券（投信残高ポイント）**：対象は「楽天・プラス」シリーズの6本だけ。たとえば「楽天・プラス・S&P500」は年0.028%
 
 人気の「eMAXIS Slim」シリーズを持つなら、**ポイントがもらえるのはSBI証券**です。率は小さいですが、残高が増えるほど、毎年もらえる額も増えます。
+
+## 私の新NISA：SBI証券で、つみたて投資枠はクレカ積立の月10万円
+
+私は新NISAをSBI証券で使っています。やり方はシンプルです。
+
+- **つみたて投資枠**：「eMAXIS Slim 米国株式（S&P500）」を、クレジットカードで**毎月10万円**（上限いっぱい）積み立て。カードのポイントも狙っています
+- **成長投資枠**：年240万円の枠を、**一括**で買います
+- 新NISAの生涯の枠（1,800万円）は、**最短の5年で埋める**予定です
+
+![SBI証券の投信積立の設定画面。eMAXIS Slim 米国株式（S&P500）、預り区分NISA（つみたて）、1か月の積立金額100,000円、毎月1日]({{ "/assets/images/posts/nisa/nisa-tsumitate-fund.jpg" | relative_url }})
+<p class="caption">つみたて投資枠の積立設定。eMAXIS Slim 米国株式（S&P500）を、毎月1日に10万円です。</p>
+
+![SBI証券のNISA投資可能額の画面。2026年の成長投資枠2,400,000円とつみたて投資枠1,200,000円をどちらも100%使い、生涯投資枠は18,000,000円のうち10,749,936円]({{ "/assets/images/posts/nisa/nisa-waku.jpg" | relative_url }})
+<p class="caption">2026年の枠の使い方（2026年12月14日の画面）。成長投資枠240万円も、つみたて投資枠120万円も使い切りました。</p>
+
+![SBI証券のNISAの画面。成長投資枠は12,000,000円のうち7,199,987円を使用。投信積立の設定は1か月あたりつみたて投資枠100,000円、1年あたり1,200,000円]({{ "/assets/images/posts/nisa/nisa-tsumitate-settei.jpg" | relative_url }})
+<p class="caption">成長投資枠の使った額（生涯1,200万円のうち約720万円）と、積立の設定（月10万円、年120万円）。</p>
+
+![SBI証券の口座状況の画面。NISA資産残高13,623,691円、評価損益は+2,873,429円（+26.72%）]({{ "/assets/images/posts/nisa/nisa-zandaka.jpg" | relative_url }})
+<p class="caption">NISA口座の資産残高（2026年12月14日）。評価損益は+26.72%です。</p>
+
+クレカ積立のポイントの率は、カードと条件で変わります。自分のカードの率は、上の表で確かめてください。
 
 ## 楽天経済圏の人には、楽天証券の良さもある
 
