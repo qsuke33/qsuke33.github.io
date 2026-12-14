@@ -123,6 +123,20 @@ def icon(d, kind, x, y, size, bg):
         d.ellipse(R(62, 50, 98, 86), fill=ACCENT, outline=white, width=lw)
         f = font(int(size * 0.22))
         d.text(P(80, 68), "¥", font=f, fill=bg, anchor="mm")
+    elif kind == "cart":
+        # 買い物かごと食料品、税率の札（消費税・食費の話）
+        d.ellipse(R(14, 20, 40, 46), fill="#e0473f")                 # トマト
+        d.polygon([P(22, 20), P(27, 14), P(32, 20)], fill="#3fa34d")
+        d.rounded_rectangle(R(38, 8, 50, 44), radius=size * 0.05, fill="#f08a24")  # にんじん
+        d.polygon([P(38, 8), P(44, 0), P(50, 8)], fill="#3fa34d")
+        d.ellipse(R(50, 18, 76, 44), fill="#3fa34d")                 # キャベツ
+        d.arc(R(10, 6, 80, 70), 200, 340, fill=white, width=lw * 2)  # 取っ手
+        d.polygon([P(4, 40), P(86, 40), P(76, 94), P(14, 94)], fill=white)
+        for xx in (24, 38, 52, 66):
+            d.line([P(xx, 48), P(xx - 2, 88)], fill=bg, width=lw)
+        d.ellipse(R(58, 52, 100, 94), fill=ACCENT, outline=white, width=lw)
+        f = font(int(size * 0.2), "Black") if False else font(int(size * 0.2))
+        d.text(P(79, 73), "1%", font=f, fill=dark, anchor="mm")
     elif kind == "coins":
         for i in range(4):
             yy = 78 - i * 12
