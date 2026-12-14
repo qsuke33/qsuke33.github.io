@@ -70,6 +70,7 @@
 - 「便利アプリ」（/apps/）のメニューとページは、2026-12-06 オーナーの指示で削除した。
 - ゲームサイト PIKA GAMES（別リポジトリ qsuke33/pika-games）はお金のサイトと**統合しない**（オーナー指示 2026-12-06）。お金のサイトからゲームへのリンクや紹介は置かない。Google にも別サイトとして扱ってもらう方針。
 - 2026-12-07、オーナーの指示で PIKA GAMES の公開を停止した（GitHub Pages を Unpublish。リポジトリは残っている）。
+- 旧アドレス qsuke33.github.io/pika-games/… は GitHub の転送で qsuke33.com/pika-games/… になり、Search Console で 404 と通知された（2026-12-14）。ルートの `_redirects`（Cloudflare Pages の 301 設定。`_config.yml` の include で出力に入れている）で PRELOAD の /play/ に転送している。ゲームを追加・改名したら合わせて直す。サイト内からゲームへのリンクは引き続き置かない。
 
 ## 検索対策（SEO）（オーナーの希望：商品名で検索したとき上位に出す）
 

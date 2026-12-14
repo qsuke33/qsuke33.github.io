@@ -1,0 +1,26 @@
+# Cloudflare Pages のリダイレクト設定（301）。
+# 旧 PIKA GAMES（qsuke33.github.io/pika-games/、旧アドレスからの転送で qsuke33.com/pika-games/ になる）は
+# ゲームサイト PRELOAD のミニゲームに移った。Search Console の 404 対策として転送する（2026-12-14）。
+# 行を消すと、また 404 に戻るので注意。
+/pika-games/chain        https://preload-games.com/play/chain/    301
+/pika-games/chain/*      https://preload-games.com/play/chain/    301
+/pika-games/dash         https://preload-games.com/play/dash/     301
+/pika-games/dash/*       https://preload-games.com/play/dash/     301
+/pika-games/brick        https://preload-games.com/play/brick/    301
+/pika-games/brick/*      https://preload-games.com/play/brick/    301
+/pika-games/slash        https://preload-games.com/play/slash/    301
+/pika-games/slash/*      https://preload-games.com/play/slash/    301
+/pika-games/stack        https://preload-games.com/play/stack/    301
+/pika-games/stack/*      https://preload-games.com/play/stack/    301
+/pika-games/beat         https://preload-games.com/play/beat/     301
+/pika-games/beat/*       https://preload-games.com/play/beat/     301
+/pika-games/shooter      https://preload-games.com/play/shooter/  301
+/pika-games/shooter/*    https://preload-games.com/play/shooter/  301
+/pika-games/hole         https://preload-games.com/play/hole/     301
+/pika-games/hole/*       https://preload-games.com/play/hole/     301
+/pika-games/crowd        https://preload-games.com/play/crowd/    301
+/pika-games/crowd/*      https://preload-games.com/play/crowd/    301
+/pika-games/press        https://preload-games.com/play/press/    301
+/pika-games/press/*      https://preload-games.com/play/press/    301
+/pika-games              https://preload-games.com/play/          301
+/pika-games/*            https://preload-games.com/play/          301
