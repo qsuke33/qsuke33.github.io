@@ -4,7 +4,7 @@ date: 2026-12-15 21:35:18 +0900
 product: "Bambu Lab PETG Matte（純正フィラメント）"
 category: "3Dプリンター"
 image: /assets/images/posts/bambu-petg-matte/1.jpg
-amazon_url: "https://www.amazon.co.jp/s?k=Bambu+Lab+PETG+Matte"
+amazon_url: "https://www.amazon.co.jp/s?k=bambu+lab+%E3%83%95%E3%82%A3%E3%83%A9%E3%83%A1%E3%83%B3%E3%83%88"
 description: "Bambu Lab 純正フィラメント PETG Matte を実際の写真でレビュー。AMS に入れるだけで素材と色を自動で認識、純正ならではの安心感。直販のスプール付きセットの中身、印刷温度230〜260℃・乾燥条件など箱の表記、保管のコツもまとめました。"
 rakuten_url: "https://search.rakuten.co.jp/search/mall/Bambu+Lab+PETG+Matte/"
 ---
