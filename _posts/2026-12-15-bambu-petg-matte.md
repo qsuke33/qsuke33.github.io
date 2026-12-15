@@ -20,7 +20,7 @@ rakuten_url: "https://search.rakuten.co.jp/search/mall/Bambu+Lab+PETG+Matte/"
 - **AMS に入れるだけで自動で認識**。素材や色を手で設定しなくていい
 - **純正ならではの安心感**。プリンターに合わせた設定がそのまま使える
 - **スプール付き**で、届いたその日から使える
-- **マットで見た目がきれい**。PLA とはひと味違う、落ち着いた質感
+- **マットで見た目がきれい**。テカりの少ない、落ち着いた質感
 
 {% include buy-buttons.html %}
 
