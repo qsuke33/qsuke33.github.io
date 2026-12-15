@@ -20,7 +20,7 @@ rakuten_url: "https://search.rakuten.co.jp/search/mall/Bambu+Lab+PETG+Matte/"
 - **AMS に入れるだけで自動で認識**。素材や色を手で設定しなくていい
 - **純正ならではの安心感**。プリンターに合わせた設定がそのまま使える
 - **スプール付き**で、届いたその日から使える
-- マットな仕上がりの **PETG**。PLA とはひと味違う質感
+- **マットで見た目がきれい**。PLA とはひと味違う、落ち着いた質感
 
 {% include buy-buttons.html %}
 
@@ -63,7 +63,11 @@ rakuten_url: "https://search.rakuten.co.jp/search/mall/Bambu+Lab+PETG+Matte/"
 
 ![残量の目盛りが付いた Bambu Lab PETG Matte のスプール](/assets/images/posts/bambu-petg-matte/2.jpg)
 
-### 4. 箱のラベルで中身がすぐわかる
+### 4. マットで見た目がきれい。だからおすすめ
+
+PETG Matte は、名前のとおり表面が**マット（つや消し）**に仕上がるフィラメントです。テカりが少なく落ち着いた見た目になるので、**飾る物や小物を作るならマットがおすすめ**です。
+
+### 5. 箱のラベルで中身がすぐわかる
 
 箱のラベルに、素材・色・印刷温度・乾燥条件がまとめて書いてあります。**箱のまま積んでおいても、どれが何色かすぐわかる**ので管理がラクです。
 
@@ -74,6 +78,6 @@ rakuten_url: "https://search.rakuten.co.jp/search/mall/Bambu+Lab+PETG+Matte/"
 
 ## まとめ：迷ったら純正。AMS ユーザーほど満足度が高い
 
-AMS に入れるだけで自動で認識され、設定の手間なし。純正ならではの安心感があり、スプール付きですぐ使える。**Bambu Lab のプリンターを使っているなら、Bambu Lab PETG Matte は安心して選べるフィラメント**です。
+AMS に入れるだけで自動で認識され、設定の手間なし。純正ならではの安心感があり、マットで見た目もきれい。スプール付きですぐ使える。**Bambu Lab のプリンターを使っているなら、Bambu Lab PETG Matte は安心して選べるフィラメント**です。
 
 価格はセールなどで変わるので、最新の価格は販売ページで確認してください。
