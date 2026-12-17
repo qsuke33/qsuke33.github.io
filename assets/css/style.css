@@ -311,3 +311,38 @@ a.tag { color: var(--muted); text-decoration: none; }
   .site-nav { gap: 4px 8px; }
   .site-nav a { font-size: .8rem; }
 }
+
+/* 読みもの：Claude Duet 使い分けガイド（サイトの色に合わせた版） */
+.dguide { --dg-in: var(--accent); --dg-out: #b4473c; --dg-in-bg: #edf6f2; --dg-out-bg: #fff3f1; }
+.dguide .lead { color: var(--muted); }
+.dguide .cap { color: var(--muted); margin: 0 0 10px; font-size: .9rem; }
+.dguide .scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.dguide figure { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px; }
+.dguide svg { display: block; width: 100%; min-width: 600px; height: auto; color: var(--fg); font-family: inherit; }
+.dguide .st { fill: var(--fg); } .dguide .stt { fill: var(--card); font-weight: 700; font-size: 18px; }
+.dguide .dm { fill: var(--card); stroke: var(--fg); stroke-width: 2; }
+.dguide .dt { font-size: 17px; font-weight: 700; fill: var(--fg); }
+.dguide .bt { fill: var(--dg-in-bg); stroke: var(--dg-in); stroke-width: 2.5; }
+.dguide .bc { fill: var(--dg-out-bg); stroke: var(--dg-out); stroke-width: 2.5; }
+.dguide .bn { fill: var(--bg); stroke: var(--muted); stroke-width: 2; stroke-dasharray: 6 4; }
+.dguide .big { font-size: 20px; font-weight: 800; fill: var(--fg); } .dguide .sm { font-size: 14px; fill: var(--muted); }
+.dguide .ln { fill: none; stroke: currentColor; stroke-width: 2; }
+.dguide .yes { font-size: 15px; font-weight: 800; fill: var(--dg-in); } .dguide .no { font-size: 15px; font-weight: 800; fill: var(--dg-out); }
+.dguide .roles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 12px; }
+.dguide .role { background: var(--card); border: 1px solid var(--line); border-top: 5px solid var(--dg-in); border-radius: 10px; padding: 12px 14px; line-height: 1.7; }
+.dguide .role.out { border-top-color: var(--dg-out); }
+.dguide .role b { font-size: 1.05rem; display: block; }
+.dguide .role i { font-style: normal; color: var(--dg-in); font-weight: 700; font-size: .85rem; }
+.dguide .role.out i { color: var(--dg-out); }
+.post-body .dguide table { background: var(--card); border: 1px solid var(--line); }
+.post-body .dguide th, .post-body .dguide td { text-align: left; vertical-align: top; padding: 8px 10px; }
+.post-body .dguide th { background: var(--accent); color: #fff; }
+.post-body .dguide td:first-child { font-weight: 700; white-space: nowrap; }
+.dguide td ul { margin: 0; padding-left: 1.2em; }
+.dguide .tip { background: var(--dg-in-bg); border-left: 6px solid var(--accent); border-radius: 10px; padding: 12px 14px; font-weight: 700; margin-top: 22px; }
+@media (max-width: 600px) {
+  .dguide .stack thead { display: none; }
+  .dguide .stack tr { display: grid; padding-block: 8px; border-bottom: 1px solid var(--line); }
+  .post-body .dguide .stack td { display: flow-root; border: 0; padding: 3px 10px 3px 6.5em; white-space: normal; }
+  .dguide .stack td::before { content: attr(data-l); float: left; width: 6em; margin-left: -6em; font-weight: 700; color: var(--accent); }
+}
