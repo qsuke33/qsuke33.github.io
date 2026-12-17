@@ -3,7 +3,7 @@ layout: page
 title: "Claude 完全活用マニュアル（2026年12月版）"
 description: "AIのClaude（クロード）を、はじめての人から上級者まで使いこなすための非公式マニュアル。プランと料金、頼み方のコツ、ファイル作成、プロジェクト、メモリ、コネクタ、スキル、タスクの自動化、Claude Code、Claude Duet、API まで、2026年12月時点の公式情報をもとに33章でまとめました。"
 permalink: /claude-manual/
-date: 2026-12-03
+date: 2026-12-17 17:00:00 +0900
 updated: 2026-12-17
 image: /assets/images/thumbs/claude-manual.png
 thumb: /assets/images/thumbs/claude-manual-sq.png
