@@ -35,6 +35,8 @@ thumb: /assets/images/thumbs/furusato-nenmatsu-sq.png
 
 <p class="cta-inline"><a class="btn" href="{{ '/tools/furusato/' | relative_url }}">今年の上限額を計算する（無料・2026年の税制対応）</a></p>
 
+<p class="cta-inline"><a class="btn btn-rakuten" href="{{ rakuten_link }}" target="_blank" rel="sponsored noopener">楽天ふるさと納税で返礼品を探す</a></p>
+
 ## チェック1：今年の上限額を計算し直す
 
 ふるさと納税は、**上限額を超えた分は自己負担**になります。去年と同じ金額を寄付するつもりの人も、一度計算し直しておきましょう。

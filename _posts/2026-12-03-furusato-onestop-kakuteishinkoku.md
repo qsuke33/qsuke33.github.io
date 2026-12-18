@@ -33,6 +33,10 @@ thumb: /assets/images/thumbs/furusato-onestop-kakuteishinkoku-sq.png
 
 この記事では、2026年（1〜12月）に寄付した分について、期限と選び方をまとめます。
 
+<p class="note">まだ今年の寄付が残っている人は、12月31日の決済分までが2026年分です。</p>
+
+<p class="cta-inline"><a class="btn btn-rakuten" href="{{ rakuten_link }}" target="_blank" rel="sponsored noopener">楽天ふるさと納税で返礼品を探す</a></p>
+
 ## 結論：こう選べばOK
 
 | あなたの状況 | 手続き |
