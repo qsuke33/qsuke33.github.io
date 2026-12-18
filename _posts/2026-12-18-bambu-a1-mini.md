@@ -1,6 +1,7 @@
 ---
 title: "Bambu Lab A1 mini レビュー｜全自動キャリブレーションで初めてでも始めやすい3Dプリンター"
 date: 2026-12-18 20:15:00 +0900
+last_modified_at: 2026-12-18
 product: "Bambu Lab A1 mini（3Dプリンター）"
 category: "3Dプリンター"
 image: /assets/images/posts/bambu-a1-mini/1.jpg
@@ -22,6 +23,7 @@ description: "Bambu Lab（バンブーラボ）の3Dプリンター A1 mini を�
 - **ベッドの水平出し・流量・振動の調整を全部自動**でやってくれる
 - 造形サイズは **180×180×180mm**。小物やフィギュア、部品作りに十分
 - 最高 **500mm/s** の速さで、待ち時間が短い
+- CADが使えなくても、**MakerWorld のモデルをスマホから印刷**できる
 - 多色印刷をしたいなら、**AMS lite 付きのコンボ**で最大4色
 
 {% include buy-buttons.html %}
@@ -32,6 +34,8 @@ description: "Bambu Lab（バンブーラボ）の3Dプリンター A1 mini を�
 
 - **初めて3Dプリンターを買う**人
 - 調整に時間をかけず、**すぐに印刷したい**人
+- **CADが使えない**けど、3Dプリントを楽しみたい人
+- パソコンを使わず、**スマホだけで印刷したい**人
 - 机や棚に置ける、**家庭用のサイズ**がいい人
 - いずれは**多色印刷**もしてみたい人
 
@@ -79,9 +83,22 @@ A1 mini で多色印刷をするには、フィラメントを自動で切り替
 
 <p class="cta-inline"><a class="btn btn-amazon" href="https://www.amazon.co.jp/dp/B0CRYZWJLG/{% if site.affiliate.amazon_tag != "" %}?tag={{ site.affiliate.amazon_tag }}{% endif %}" target="_blank" rel="sponsored noopener">A1 mini コンボ（AMS lite付き）をAmazonで見る</a></p>
 
-### 5. スマホやパソコンから操作・確認できる
+### 5. CADが使えなくても、MakerWorld のモデルを印刷できる
 
-パソコンのソフト **Bambu Studio** や、スマホアプリ **Bambu Handy** とつながり、離れた場所から印刷を始めたり、進み具合を確かめたりできます。カメラも付いていて、タイムラプス動画も撮れます。
+「3Dのデータを作れないと使えないのでは？」と心配な人も大丈夫です。Bambu Lab が運営する **MakerWorld（メーカーワールド）** には、ほかの人が作って公開した3Dモデルがたくさん並んでいます。**CADでデータを作れなくても、好きなモデルを選んで印刷できます**。
+
+MakerWorld のモデルには、プリンターごとの設定（印刷プロファイル）がいっしょに公開されています。自分のプリンターに合うプロファイルを選べば、データの切り分け（スライス）は**クラウドで自動**。難しい設定を覚えなくても、まずは印刷を楽しめます。
+
+### 6. アプリを入れれば、スマホだけで印刷できる
+
+スマホアプリ **Bambu Handy** を入れれば、**パソコンを使わずにスマホだけで印刷**できます。流れはシンプルです。
+
+1. Bambu Handy で MakerWorld のモデルを探して開く
+2. **「Prepare to Print（印刷の準備）」**をタップ
+3. プリンターの種類とプロファイルを選ぶ
+4. **「Print（印刷）」**をタップ。進み具合はそのままアプリで確かめられる
+
+部品がいくつかのプレートに分かれているモデルは、1枚終わるごとに次のプレートを印刷します。もちろん、パソコンのソフト **Bambu Studio** から印刷することもできます。本体にはカメラも付いていて、タイムラプス動画も撮れます。
 
 ## 防振対策のすすめ：御影石の板と防振ゴム
 
@@ -106,10 +123,10 @@ A1 mini で多色印刷をするには、フィラメントを自動で切り替
 
 ## まとめ：最初の1台に Bambu Lab A1 mini
 
-Bambu Lab A1 mini は、**調整を自動でやってくれる**ので、3Dプリンターが初めての人でも始めやすい1台です。家庭に置きやすいサイズで、造形サイズは180mm角。多色印刷をしたくなったら AMS lite 付きのコンボ、置き場所には防振対策もあわせて考えると、気持ちよく使えます。
+Bambu Lab A1 mini は、**調整を自動でやってくれる**うえ、**MakerWorld のモデルをスマホから印刷できる**ので、3Dプリンターが初めての人でも始めやすい1台です。家庭に置きやすいサイズで、造形サイズは180mm角。多色印刷をしたくなったら AMS lite 付きのコンボ、置き場所には防振対策もあわせて考えると、気持ちよく使えます。
 
 最新の価格やセール情報は、販売ページで確認してください。
 
 {% include buy-buttons.html %}
 
-<p class="note">参考（公式の情報）：<a href="https://jp.store.bambulab.com/en/products/a1-mini" target="_blank" rel="noopener">Bambu Lab A1 mini 製品ページ（Bambu Lab 公式ストア）</a></p>
+<p class="note">参考（公式の情報）：<a href="https://jp.store.bambulab.com/en/products/a1-mini" target="_blank" rel="noopener">Bambu Lab A1 mini 製品ページ（Bambu Lab 公式ストア）</a>／<a href="https://wiki.bambulab.com/en/makerworld/tutorials/printing-tutorial-on-bambu-handy" target="_blank" rel="noopener">Bambu Handy での印刷手順（Bambu Lab Wiki）</a>／<a href="https://blog.bambulab.com/makerworld-one-step-printing" target="_blank" rel="noopener">MakerWorld のワンステップ印刷（Bambu Lab 公式ブログ）</a></p>
