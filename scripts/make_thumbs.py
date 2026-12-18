@@ -137,6 +137,16 @@ def icon(d, kind, x, y, size, bg):
         d.ellipse(R(58, 52, 100, 94), fill=ACCENT, outline=white, width=lw)
         f = font(int(size * 0.2), "Black") if False else font(int(size * 0.2))
         d.text(P(79, 73), "1%", font=f, fill=dark, anchor="mm")
+    elif kind == "card":
+        # クレジットカード2枚と、ポイントのコイン
+        d.rounded_rectangle(R(4, 30, 78, 78), radius=size * 0.06, fill="#cfd8e0")
+        d.rounded_rectangle(R(14, 18, 88, 66), radius=size * 0.06, fill=white)
+        d.rectangle(R(14, 28, 88, 36), fill=dark)
+        d.rounded_rectangle(R(22, 42, 38, 54), radius=size * 0.02, fill=ACCENT)
+        d.line([P(22, 60), P(60, 60)], fill="#b8c4cf", width=lw)
+        d.ellipse(R(60, 56, 98, 94), fill=ACCENT, outline=white, width=lw)
+        f = font(int(size * 0.2))
+        d.text(P(79, 75), "P", font=f, fill=bg, anchor="mm")
     elif kind == "coins":
         for i in range(4):
             yy = 78 - i * 12

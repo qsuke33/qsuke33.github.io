@@ -24,3 +24,9 @@ loan:
     pixel: "https://www11.a8.net/0.gif?a8mat=4BGV5Z+8P60Z6+3SUE+601S2"
 tedori: []
 nenshu-kabe: []
+# --- NAINS AFFILIATE（旧バリューコマース）。2026-12-18 申請、承認待ち。承認されたらここに入れると記事に自動で出る ---
+# 年会費無料カードの記事（/posts/2026/12/18/nenkaihi-muryo-card/）用。エポスカード（SNS掲載禁止・バナー加工禁止）、
+# JCB（「最大13,500円」の表記禁止・SNSは事前確認）、リクルートカード（記事の上部に「#アフィリエイト広告」が必要・モデル画像禁止）
+card_free: []
+# 株主優待の記事（/posts/2026/12/18/kabunushi-yutai-moraikata/）用。GMOクリック証券
+yutai: []
