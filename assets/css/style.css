@@ -365,3 +365,9 @@ a.tag { color: var(--muted); text-decoration: none; }
 .manual summary { cursor: pointer; font-weight: 700; }
 .manual details[open] summary { margin-bottom: 6px; }
 .manual code { overflow-wrap: anywhere; }
+
+/* スマホアプリの画面写真（縦長）を小さめに並べる */
+.app-shots { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin: 1em 0; }
+.app-shots figure { margin: 0; flex: 1 1 0; min-width: 140px; max-width: 260px; }
+.app-shots img { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
+.app-shots figcaption { font-size: .85rem; color: #666; text-align: center; margin-top: 4px; }

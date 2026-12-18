@@ -89,14 +89,18 @@ A1 mini で多色印刷をするには、フィラメントを自動で切り替
 
 MakerWorld のモデルには、プリンターごとの設定（印刷プロファイル）がいっしょに公開されています。自分のプリンターに合うプロファイルを選べば、データの切り分け（スライス）は**クラウドで自動**。難しい設定を覚えなくても、まずは印刷を楽しめます。
 
+<div class="app-shots"><figure><img src="/assets/images/posts/bambu-a1-mini/5.jpg" alt="Bambu HandyアプリでMakerWorldのおすすめモデルが並んだ画面" loading="lazy"><figcaption>アプリでMakerWorldのモデルを探せる</figcaption></figure><figure><img src="/assets/images/posts/bambu-a1-mini/7.jpg" alt="MakerWorldのモデルの詳細画面と「造形準備」ボタン" loading="lazy"><figcaption>モデルを開いて「造形準備」を押す</figcaption></figure></div>
+
 ### 6. アプリを入れれば、スマホだけで印刷できる
 
 スマホアプリ **Bambu Handy** を入れれば、**パソコンを使わずにスマホだけで印刷**できます。流れはシンプルです。
 
 1. Bambu Handy で MakerWorld のモデルを探して開く
-2. **「Prepare to Print（印刷の準備）」**をタップ
+2. **「造形準備」**（英語表示では Prepare to Print）をタップ
 3. プリンターの種類とプロファイルを選ぶ
-4. **「Print（印刷）」**をタップ。進み具合はそのままアプリで確かめられる
+4. **印刷**をタップ。進み具合はそのままアプリで確かめられる
+
+<div class="app-shots"><figure><img src="/assets/images/posts/bambu-a1-mini/6.jpg" alt="Bambu HandyのデバイスのページでA1 miniがオンライン・待機中と表示された画面" loading="lazy"><figcaption>A1 miniの状態もスマホで確認できる</figcaption></figure></div>
 
 部品がいくつかのプレートに分かれているモデルは、1枚終わるごとに次のプレートを印刷します。もちろん、パソコンのソフト **Bambu Studio** から印刷することもできます。本体にはカメラも付いていて、タイムラプス動画も撮れます。
 
