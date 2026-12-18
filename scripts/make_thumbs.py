@@ -6,6 +6,8 @@
   thumb_sub: "2026年分の確定申告"          # 上に小さく出す文字（任意）
   thumb_color: "#1d5b8f"                   # 背景色（任意。なければカテゴリの色）
   thumb_icon: "medical"                    # イラスト（任意）：medical / gift / chart / phone / coins / chat / doc / house
+  #   / cart / card / piggy / wallet / megaphone / calendar / bars_up / bars_down
+  thumb_layout: "split"                    # 柄（任意）。なければ記事の順番で自動（LAYOUTS を参照）
 
 出力（記事のファイル名からスラッグを取る）：
   assets/images/thumbs/<slug>-sq.png  … 一覧カード用（正方形）→ front matter の thumb
@@ -154,9 +156,63 @@ def icon(d, kind, x, y, size, bg):
         d.ellipse(R(44, 18, 96, 70), fill=ACCENT, outline=white, width=lw * 2)
         f = font(int(size * 0.34))
         d.text(P(70, 44), "¥", font=f, fill=bg, anchor="mm")
+    elif kind == "piggy":
+        # 豚の貯金箱とコイン
+        d.ellipse(R(10, 30, 86, 88), fill="#f4a7b9")
+        d.polygon([P(26, 36), P(30, 16), P(42, 32)], fill="#f4a7b9")
+        d.ellipse(R(78, 48, 98, 70), fill="#f4a7b9", outline="#e07f98", width=lw)
+        d.ellipse(R(84, 55, 87, 60), fill="#c45a78")
+        d.ellipse(R(89, 55, 92, 60), fill="#c45a78")
+        d.ellipse(R(62, 44, 68, 50), fill=dark)
+        d.rectangle(R(22, 80, 32, 96), fill="#f4a7b9")
+        d.rectangle(R(62, 80, 72, 96), fill="#f4a7b9")
+        d.rounded_rectangle(R(38, 32, 58, 37), radius=size * 0.02, fill="#c45a78")
+        d.ellipse(R(36, 0, 60, 24), fill=ACCENT, outline=white, width=lw)
+        f = font(int(size * 0.16))
+        d.text(P(48, 12), "¥", font=f, fill=dark, anchor="mm")
+    elif kind == "wallet":
+        # さいふと、はみ出したお札とコイン
+        d.rounded_rectangle(R(18, 10, 78, 44), radius=size * 0.03, fill="#a8e0b5")
+        d.ellipse(R(40, 18, 56, 36), outline="#5aa46b", width=lw)
+        d.rounded_rectangle(R(6, 28, 90, 92), radius=size * 0.08, fill=white)
+        d.rounded_rectangle(R(60, 48, 98, 72), radius=size * 0.06, fill=ACCENT)
+        d.ellipse(R(68, 54, 80, 66), fill=white)
+        d.line([P(6, 40), P(90, 40)], fill="#cfd8e0", width=lw)
+    elif kind == "megaphone":
+        # メガホン（お知らせ・ニュース）
+        d.polygon([P(18, 38), P(70, 10), P(70, 86), P(18, 62)], fill=white)
+        d.rounded_rectangle(R(6, 36, 24, 64), radius=size * 0.03, fill=ACCENT)
+        d.ellipse(R(64, 10, 78, 86), fill=ACCENT)
+        d.polygon([P(24, 62), P(40, 68), P(44, 92), P(30, 92)], fill=white)
+        d.arc(R(74, 28, 96, 68), -60, 60, fill=white, width=lw * 2)
+        d.arc(R(80, 18, 104, 78), -55, 55, fill=ACCENT, width=lw * 2)
+    elif kind in ("bars_up", "bars_down"):
+        # 棒グラフと太い矢印（株価の上下の別の描き方）
+        hs = [30, 48, 64, 84] if kind == "bars_up" else [84, 64, 48, 30]
+        for i, hgt in enumerate(hs):
+            x0 = 6 + i * 20
+            d.rounded_rectangle(R(x0, 96 - hgt, x0 + 14, 96), radius=size * 0.02, fill=white)
+        if kind == "bars_up":
+            d.line([P(10, 70), P(80, 14)], fill=ACCENT, width=lw * 3)
+            d.polygon([P(94, 2), P(70, 8), P(86, 26)], fill=ACCENT)
+        else:
+            d.line([P(10, 20), P(80, 76)], fill=ACCENT, width=lw * 3)
+            d.polygon([P(94, 88), P(70, 82), P(86, 64)], fill=ACCENT)
+    elif kind == "calendar":
+        # カレンダー（期限・日付の話）
+        d.rounded_rectangle(R(8, 14, 88, 92), radius=size * 0.06, fill=white)
+        d.rounded_rectangle(R(8, 14, 88, 34), radius=size * 0.06, fill="#e0473f")
+        d.rectangle(R(8, 26, 88, 34), fill="#e0473f")
+        for xx in (26, 70):
+            d.rounded_rectangle(R(xx - 3, 6, xx + 3, 22), radius=size * 0.02, fill=dark)
+        for r_ in range(3):
+            for c_ in range(4):
+                d.rectangle(R(16 + c_ * 18, 42 + r_ * 16, 26 + c_ * 18, 50 + r_ * 16), fill="#cfd8e0")
+        d.ellipse(R(56, 56, 98, 98), fill=ACCENT, outline=white, width=lw)
+        d.line([P(77, 64), P(77, 78), P(88, 84)], fill=dark, width=lw * 2)
 
 
-def render(w, h, lines, sub, color, kind):
+def render_classic(w, h, lines, sub, color, kind):
     W, H = w * SS, h * SS
     img = Image.new("RGB", (W, H), color)
     d = ImageDraw.Draw(img)
@@ -202,6 +258,267 @@ def render(w, h, lines, sub, color, kind):
     return img.resize((w, h), Image.LANCZOS)
 
 
+# ---------------------------------------------------------------------------
+# 柄（レイアウト）のバリエーション（オーナー 2026-12-18「毎回パターンを変えるなり増やすなりして」）
+# render() に layout を渡すとその柄で描く。渡さなければ classic（今までの柄）。
+# sns_card.py は毎回ちがう柄を自動で選び、make_thumbs.py は記事ごとに順番に割り当てる。
+# ---------------------------------------------------------------------------
+LAYOUTS = ["classic", "split", "center", "badge", "mirror", "marker", "circle", "emphasis", "stripe", "ticket"]
+CREAM = "#fbf7ee"
+
+
+def _rgb(c):
+    c = c.lstrip("#")
+    return tuple(int(c[i:i + 2], 16) for i in (0, 2, 4))
+
+
+def mix(a, b, t):
+    """色 a と b を t（0〜1）で混ぜる"""
+    ra, rb = _rgb(a), _rgb(b)
+    return "#%02x%02x%02x" % tuple(int(ra[i] + (rb[i] - ra[i]) * t) for i in range(3))
+
+
+def dark(c, t=0.35):
+    return mix(c, "#000000", t)
+
+
+def light(c, t=0.85):
+    return mix(c, "#ffffff", t)
+
+
+def text_block(d, lines, sub, box, H, fill, sub_bg, sub_fg, align="left", big=0.26,
+               band=None, last_fill=None, last_scale=1.0):
+    """box=(x0,y0,x1,y1) の中に、上に小見出し（任意）と大きい文字を、縦の真ん中にそろえて描く"""
+    x0, y0, x1, y1 = box
+    max_w = x1 - x0
+    pad_band = int(H * 0.025) if band else 0
+    start = int(H * (big if len(lines) <= 2 else big * 0.77))
+    while True:
+        sub_f = fit(d, sub, max_w - pad_band * 2, int(start * 0.3), 700) if sub else None
+        fonts = [fit(d, ln, max_w - pad_band * 2, int(start * (last_scale if i == len(lines) - 1 else 1)))
+                 for i, ln in enumerate(lines)]
+        if last_scale != 1.0 and len(lines) > 1:
+            base = min(f.size for f in fonts[:-1])
+            sizes = [base] * (len(lines) - 1) + [fonts[-1].size]
+        else:
+            sizes = [min(f.size for f in fonts)] * len(lines)
+        hs = [int(s * (1.32 if band else 1.22)) for s in sizes]
+        sub_h = int(sub_f.size * 1.9) if sub_f else 0
+        block_h = sum(hs) + sub_h
+        if block_h <= (y1 - y0) or start < 24:
+            break
+        start = int(start * 0.92)
+    y = y0 + ((y1 - y0) - block_h) // 2
+
+    def xpos(tw):
+        if align == "center":
+            return x0 + (max_w - tw) / 2
+        if align == "right":
+            return x1 - tw
+        return x0
+
+    if sub_f:
+        tw = d.textlength(sub, font=sub_f)
+        bh = int(sub_f.size * 1.45)
+        bx = xpos(tw + sub_f.size)
+        d.rounded_rectangle([bx, y, bx + tw + sub_f.size, y + bh], radius=bh // 2, fill=sub_bg)
+        d.text((bx + sub_f.size / 2, y + bh / 2), sub, font=sub_f, fill=sub_fg, anchor="lm")
+        y += sub_h
+    for i, ln in enumerate(lines):
+        f = font(sizes[i])
+        tw = d.textlength(ln, font=f)
+        tx = xpos(tw + pad_band * 2)
+        col = last_fill if (last_fill and i == len(lines) - 1) else fill
+        if band:
+            d.rectangle([tx, y + hs[i] * 0.06, tx + tw + pad_band * 2, y + hs[i] * 0.94], fill=band)
+        d.text((tx + pad_band, y + hs[i] / 2), ln, font=f, fill=col, anchor="lm")
+        y += hs[i]
+
+
+def plate(d, kind, box, color, shape="circle", ring=None):
+    """色つきの台（丸・角丸）の上にイラストを描く。白いイラストが明るい背景でも見えるように"""
+    x0, y0, x1, y1 = box
+    s = min(x1 - x0, y1 - y0)
+    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+    r = s / 2
+    if shape == "circle":
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=color, outline=ring, width=int(s * 0.03) if ring else 0)
+    elif shape == "round":
+        d.rounded_rectangle([cx - r, cy - r, cx + r, cy + r], radius=s * 0.18, fill=color,
+                            outline=ring, width=int(s * 0.03) if ring else 0)
+    isz = int(s * (0.62 if shape else 1.0))
+    if kind:
+        icon(d, kind, cx - isz / 2, cy - isz / 2, isz, color)
+
+
+def render(w, h, lines, sub, color, kind, layout=None):
+    layout = layout or "classic"
+    if layout not in LAYOUTS or layout == "classic":
+        return render_classic(w, h, lines, sub, color, kind)
+    W, H = w * SS, h * SS
+    sq = w == h
+    pad = int(W * 0.07)
+    dk = dark(color)
+    if layout == "split":
+        # 片側が色の帯でイラスト、反対側はクリーム色に濃い文字
+        img = Image.new("RGB", (W, H), CREAM)
+        d = ImageDraw.Draw(img)
+        if sq:
+            d.rectangle([0, 0, W, int(H * 0.48)], fill=color)
+            plate(d, kind, (pad, int(H * 0.06), W - pad, int(H * 0.44)), color, shape=None)
+            d.rectangle([0, int(H * 0.48), W, int(H * 0.5)], fill=ACCENT)
+            text_block(d, lines, "", (pad, int(H * 0.53), W - pad, H - int(H * 0.06)), H, dk, color, "#ffffff")
+        else:
+            pw = int(W * 0.38)
+            d.rectangle([0, 0, pw, H], fill=color)
+            d.rectangle([pw, 0, pw + int(W * 0.012), H], fill=ACCENT)
+            isz = int(min(pw * 0.78, H * 0.62))
+            plate(d, kind, ((pw - isz) / 2, (H - isz) / 2, (pw + isz) / 2, (H + isz) / 2), color, shape=None)
+            text_block(d, lines, sub, (pw + pad, pad, W - pad, H - pad), H, dk, color, "#ffffff", big=0.22)
+    elif layout == "center":
+        # 斜めのしま模様の上に、イラストを上、文字を真ん中そろえで下
+        img = Image.new("RGB", (W, H), color)
+        d = ImageDraw.Draw(img)
+        st = mix(color, "#ffffff", 0.07)
+        step = int(W * 0.06)
+        for x in range(-H, W + H, step):
+            d.line([(x, 0), (x + H, H)], fill=st, width=int(step * 0.35))
+        isz = int(H * (0.4 if sq else 0.36))
+        plate(d, kind, ((W - isz) / 2, int(H * 0.06), (W + isz) / 2, int(H * 0.06) + isz), dk, shape="circle", ring=ACCENT)
+        text_block(d, lines, "" if sq else sub, (pad, int(H * 0.06) + isz + int(H * 0.03), W - pad, H - int(H * 0.07)),
+                   H, "#ffffff", ACCENT, dk, align="center", big=0.2)
+        d.rectangle([0, H - int(H * 0.03), W, H], fill=ACCENT)
+    elif layout == "badge":
+        # 明るい地に色の枠。イラストは丸いバッジの中
+        img = Image.new("RGB", (W, H), light(color, 0.9))
+        d = ImageDraw.Draw(img)
+        bw = int(W * 0.018)
+        d.rounded_rectangle([bw, bw, W - bw, H - bw], radius=int(H * 0.06), outline=color, width=bw)
+        if sq:
+            isz = int(W * 0.42)
+            plate(d, kind, (W - pad - isz, pad, W - pad, pad + isz), color, ring=ACCENT)
+            text_block(d, lines, "", (pad, pad + isz + int(H * 0.02), W - pad, H - pad), H, dk, color, "#ffffff")
+        else:
+            isz = int(H * 0.62)
+            plate(d, kind, (W - pad - isz, (H - isz) / 2, W - pad, (H + isz) / 2), color, ring=ACCENT)
+            text_block(d, lines, sub, (pad + bw, pad, W - pad * 2 - isz, H - pad), H, dk, color, "#ffffff", big=0.23)
+    elif layout == "mirror":
+        # 2色にななめに分けて、イラストは左、文字は右
+        img = Image.new("RGB", (W, H), color)
+        d = ImageDraw.Draw(img)
+        if sq:
+            d.polygon([(0, H * 0.55), (W, H * 0.38), (W, H), (0, H)], fill=dk)
+            isz = int(W * 0.42)
+            plate(d, kind, (pad, int(H * 0.06), pad + isz, int(H * 0.06) + isz), color, shape=None)
+            text_block(d, lines, "", (pad, int(H * 0.56), W - pad, H - int(H * 0.07)), H, "#ffffff", ACCENT, dk, align="right")
+        else:
+            d.polygon([(W * 0.42, 0), (W, 0), (W, H), (W * 0.32, H)], fill=dk)
+            isz = int(H * 0.58)
+            plate(d, kind, (pad, (H - isz) / 2, pad + isz, (H + isz) / 2), color, shape=None)
+            text_block(d, lines, sub, (int(W * 0.42) + pad // 2, pad, W - pad, H - pad), H, "#ffffff", ACCENT, dk, big=0.22)
+        d.rectangle([0, H - int(H * 0.03), W, H], fill=ACCENT)
+    elif layout == "marker":
+        # 濃い地に水玉。文字は1行ずつ色の帯（マーカー）の上
+        bg = dark(color, 0.55)
+        img = Image.new("RGB", (W, H), bg)
+        d = ImageDraw.Draw(img)
+        dot = mix(bg, "#ffffff", 0.08)
+        step = int(W * 0.05)
+        for yy in range(0, H + step, step):
+            for xx in range(0, W + step, step):
+                ox = step // 2 if (yy // step) % 2 else 0
+                r = step * 0.12
+                d.ellipse([xx + ox - r, yy - r, xx + ox + r, yy + r], fill=dot)
+        if sq:
+            isz = int(W * 0.4)
+            plate(d, kind, (W - pad - isz, pad, W - pad, pad + isz), color, ring="#ffffff")
+            text_block(d, lines, "", (pad, pad + isz + int(H * 0.03), W - pad, H - pad), H, "#ffffff", ACCENT, bg, band=color)
+        else:
+            isz = int(H * 0.5)
+            plate(d, kind, (W - pad - isz, (H - isz) / 2, W - pad, (H + isz) / 2), color, ring="#ffffff")
+            text_block(d, lines, sub, (pad, pad, W - pad * 2 - isz, H - pad), H, "#ffffff", ACCENT, bg, band=color, big=0.2)
+    elif layout == "circle":
+        # 上から下へのグラデーションに、大きな円（はみ出す）とイラスト
+        img = Image.new("RGB", (W, H), color)
+        d = ImageDraw.Draw(img)
+        bot = dark(color, 0.4)
+        for y in range(H):
+            d.line([(0, y), (W, y)], fill=mix(color, bot, y / H))
+        cc = mix(color, "#ffffff", 0.18)
+        if sq:
+            r = W * 0.36
+            d.ellipse([W * 0.5 - r, -r * 0.55, W * 0.5 + r, r * 1.45], fill=cc)
+            isz = int(W * 0.4)
+            plate(d, kind, ((W - isz) / 2, int(H * 0.05), (W + isz) / 2, int(H * 0.05) + isz), cc, shape=None)
+            text_block(d, lines, "", (pad, int(H * 0.55), W - pad, H - int(H * 0.07)), H, "#ffffff", ACCENT, dk, align="center")
+        else:
+            r = H * 0.62
+            d.ellipse([-r * 0.45, H / 2 - r, r * 1.55, H / 2 + r], fill=cc)
+            d.arc([-r * 0.45, H / 2 - r, r * 1.55, H / 2 + r], 270, 90, fill=ACCENT, width=int(H * 0.02))
+            isz = int(H * 0.56)
+            plate(d, kind, (r * 0.55 - isz / 2, (H - isz) / 2, r * 0.55 + isz / 2, (H + isz) / 2), cc, shape=None)
+            text_block(d, lines, sub, (int(r * 1.55) + pad // 2, pad, W - pad, H - pad), H, "#ffffff", ACCENT, dk, big=0.22)
+    elif layout == "emphasis":
+        # 最後の行（数字など）をいちばん大きく黄色で。イラストは小さく角に
+        img = Image.new("RGB", (W, H), dk)
+        d = ImageDraw.Draw(img)
+        d.rectangle([0, 0, int(W * 0.025), H], fill=ACCENT)
+        isz = int(min(W, H) * (0.3 if sq else 0.34))
+        plate(d, kind, (W - pad - isz, pad * 0.7, W - pad, pad * 0.7 + isz), color, shape="round")
+        top = pad * 0.7 + isz + int(H * 0.02) if sq else pad
+        right = W - pad if sq else W - pad * 2 - isz
+        text_block(d, lines, "" if sq else sub, (pad, top, right, H - pad), H, "#ffffff", color, "#ffffff",
+                   big=0.2, last_fill=ACCENT, last_scale=1.45)
+    elif layout == "stripe":
+        # 上下に太い色帯、まん中が白地。文字は真ん中、イラストは帯の上に重ねる
+        img = Image.new("RGB", (W, H), "#ffffff")
+        d = ImageDraw.Draw(img)
+        bh = int(H * 0.16)
+        d.rectangle([0, 0, W, bh], fill=color)
+        d.rectangle([0, H - bh, W, H], fill=color)
+        d.rectangle([0, H - bh, W, H - bh + int(H * 0.02)], fill=ACCENT)
+        isz = int(H * (0.34 if sq else 0.42))
+        plate(d, kind, (W - pad - isz, bh * 0.4, W - pad, bh * 0.4 + isz), dk, ring="#ffffff")
+        if sq:
+            text_block(d, lines, "", (pad, bh * 0.4 + isz + int(H * 0.02), W - pad, H - bh - int(H * 0.03)), H, dk, color, "#ffffff")
+        else:
+            text_block(d, lines, sub, (pad, bh + int(H * 0.04), W - pad * 2 - isz, H - bh - int(H * 0.04)), H, dk, color,
+                       "#ffffff", big=0.22)
+    elif layout == "ticket":
+        # 地の上に白いカード（チケット風）を置き、左の色の欄にイラスト
+        img = Image.new("RGB", (W, H), color)
+        d = ImageDraw.Draw(img)
+        for i in range(0, W + H, int(W * 0.03)):
+            d.line([(i, 0), (i - H, H)], fill=mix(color, "#000000", 0.08), width=2)
+        m = int(min(W, H) * 0.07)
+        d.rounded_rectangle([m, m, W - m, H - m], radius=int(H * 0.05), fill="#ffffff")
+        if sq:
+            sh = int(H * 0.42)
+            d.rounded_rectangle([m, m, W - m, sh], radius=int(H * 0.05), fill=dk)
+            d.rectangle([m, sh - int(H * 0.05), W - m, sh], fill=dk)
+            isz = int((sh - m) * 0.85)
+            plate(d, kind, ((W - isz) / 2, m + (sh - m - isz) / 2, (W + isz) / 2, m + (sh - m + isz) / 2), dk, shape=None)
+            for xx in range(m + 10, W - m, int(W * 0.04)):
+                d.line([(xx, sh + 8), (xx + int(W * 0.02), sh + 8)], fill="#c8d0d8", width=4)
+            text_block(d, lines, "", (m * 2, sh + int(H * 0.04), W - m * 2, H - m * 2), H, dk, color, "#ffffff")
+        else:
+            sw = int(W * 0.34)
+            d.rounded_rectangle([m, m, sw, H - m], radius=int(H * 0.05), fill=dk)
+            d.rectangle([sw - int(H * 0.05), m, sw, H - m], fill=dk)
+            for yy in range(m + 10, H - m, int(H * 0.06)):
+                d.line([(sw + 10, yy), (sw + 10, yy + int(H * 0.03))], fill="#c8d0d8", width=5)
+            isz = int(min(sw - m, H - m * 2) * 0.8)
+            plate(d, kind, ((m + sw - isz) / 2, (H - isz) / 2, (m + sw + isz) / 2, (H + isz) / 2), dk, shape=None)
+            text_block(d, lines, sub, (sw + m, m * 2, W - m * 2, H - m * 2), H, dk, color, "#ffffff", big=0.22)
+    return img.resize((w, h), Image.LANCZOS)
+
+
+def layout_for_index(i):
+    """記事の順番から柄を決める（隣どうしが同じ柄にならないよう、順番を混ぜて回す）"""
+    order = ["split", "badge", "emphasis", "mirror", "ticket", "center", "marker", "stripe", "circle", "classic"]
+    return order[i % len(order)]
+
+
 def front_matter(path):
     with open(path, encoding="utf-8") as f:
         text = f.read()
@@ -231,9 +548,11 @@ def main():
         lines = fm["thumb_text"].split("|")
         sub = fm.get("thumb_sub", "")
         color = fm.get("thumb_color") or COLORS.get(fm.get("category", ""), DEFAULT_COLOR)
-        render(480, 480, lines, sub, color, fm.get("thumb_icon", "")).save(os.path.join(OUT, slug + "-sq.png"), optimize=True)
-        render(1200, 630, lines, sub, color, fm.get("thumb_icon", "")).save(os.path.join(OUT, slug + ".png"), optimize=True)
-        print("作成:", slug)
+        # 柄：front matter の thumb_layout があればそれ、なければ記事の順番で回す（隣の記事と同じ柄にならない）
+        layout = fm.get("thumb_layout") or layout_for_index(n)
+        render(480, 480, lines, sub, color, fm.get("thumb_icon", ""), layout).save(os.path.join(OUT, slug + "-sq.png"), optimize=True)
+        render(1200, 630, lines, sub, color, fm.get("thumb_icon", ""), layout).save(os.path.join(OUT, slug + ".png"), optimize=True)
+        print("作成:", slug, layout)
         n += 1
     print(n, "件")
 

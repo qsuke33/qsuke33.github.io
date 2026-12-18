@@ -11,10 +11,17 @@
   → push して公開されたあと、https://qsuke33.com/assets/images/sns/<名前>.png を
     Buffer の createPost の assets（[{image: {url: ..., metadata: {altText: ...}}}]）に入れる。
 イラスト（--icon）：up（上がった）/ down（下がった）/ flat（横ばい）/ news（ニュース）
-  と、make_thumbs.py のもの（medical / gift / chart / phone / coins / chat / doc / house）。
+  と、make_thumbs.py のもの（medical / gift / chart / phone / coins / chat / doc / house / cart / card
+  / piggy / wallet / megaphone / calendar / bars_up / bars_down）。
+柄（レイアウト）は毎回自動で変わる（オーナー 2026-12-18「毎回パターンを変えるなり増やすなりして」）。
+  直近の画像で使った柄を避けて選ぶ（柄は PNG の中に記録している）。--layout で固定もできる。
+  同じ意味のイラストも何種類かから選ぶ（coins → coins / piggy / wallet、news → news / megaphone、
+  up → up / bars_up、down → down / bars_down）。crash / surge と、その他のイラストはそのまま。
+写真のとき（--photo）は、左に文字／下に文字の2つの柄から選ぶ。
 """
 import argparse
 import os
+import random
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -118,6 +125,57 @@ def photo_card(photo, lines, sub):
     return img.resize((1200, 675), Image.LANCZOS)
 
 
+def photo_card_bottom(photo, lines, sub):
+    """写真を背景にして、下を暗くして文字を下にまん中そろえでのせる"""
+    from PIL import Image, ImageDraw
+    W, H = 1200 * mt.SS, 675 * mt.SS
+    src = Image.open(photo).convert("RGB")
+    r = max(W / src.width, H / src.height)
+    src = src.resize((int(src.width * r) + 1, int(src.height * r) + 1), Image.LANCZOS)
+    left, top = (src.width - W) // 2, (src.height - H) // 2
+    img = src.crop((left, top, left + W, top + H)).convert("RGBA")
+    shade = Image.new("RGBA", (W, H))
+    sd = ImageDraw.Draw(shade)
+    for y in range(H):  # 下ほど暗いグラデーション
+        a = int(235 * max(0.0, (y - H * 0.25) / (H * 0.75)))
+        sd.line([(0, y), (W, y)], fill=(10, 20, 30, min(a, 230)))
+    img = Image.alpha_composite(img, shade).convert("RGB")
+    d = ImageDraw.Draw(img)
+    pad = int(W * 0.06)
+    d.rectangle([0, 0, W, int(H * 0.03)], fill=mt.ACCENT)
+    mt.text_block(d, lines, sub, (pad, int(H * 0.4), W - pad, H - int(H * 0.06)), H, "#ffffff", mt.ACCENT, "#22303c",
+                  align="center", big=0.2)
+    return img.resize((1200, 675), Image.LANCZOS)
+
+
+# 同じ意味で描き方のちがうイラスト（毎回同じ絵にならないように）
+ICON_VARIANTS = {
+    "coins": ["coins", "piggy", "wallet"],
+    "news": ["news", "megaphone"],
+    "up": ["up", "bars_up"],
+    "down": ["down", "bars_down"],
+}
+
+
+def recent_layouts(n=4):
+    """直近の画像（ファイル名の日付順で最後の n 枚）に記録した柄"""
+    from PIL import Image
+    names = sorted(f for f in os.listdir(OUT) if f.endswith(".png")) if os.path.isdir(OUT) else []
+    used = []
+    for f in names[-n:]:
+        try:
+            used.append(Image.open(os.path.join(OUT, f)).info.get("layout", "classic"))
+        except Exception:
+            pass
+    return used
+
+
+def pick_layout():
+    used = recent_layouts()
+    choices = [l for l in mt.LAYOUTS if l not in used] or list(mt.LAYOUTS)
+    return random.choice(choices)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("name")
@@ -126,6 +184,7 @@ def main():
     ap.add_argument("--icon", default="news")
     ap.add_argument("--color", default="")
     ap.add_argument("--photo", default="", help="背景に使う写真（free_photo.py で取ったもの）")
+    ap.add_argument("--layout", default="", help="柄を固定するとき（" + " / ".join(mt.LAYOUTS) + "）。なければ自動")
     a = ap.parse_args()
     if not os.path.exists(mt.FONT):
         os.makedirs(mt.FONT_DIR, exist_ok=True)
@@ -134,13 +193,20 @@ def main():
     color = a.color or COLORS.get(a.icon, mt.DEFAULT_COLOR)
     os.makedirs(OUT, exist_ok=True)
     if a.photo:
-        img = photo_card(a.photo, a.text.split("|"), a.sub)
+        maker = {"left": photo_card, "bottom": photo_card_bottom}.get(a.layout) or random.choice([photo_card, photo_card_bottom])
+        img = maker(a.photo, a.text.split("|"), a.sub)
         path = os.path.join(OUT, a.name + ".jpg")
         img.save(path, quality=85, optimize=True)
     else:
-        img = mt.render(1200, 675, a.text.split("|"), a.sub, color, a.icon)
+        from PIL import PngImagePlugin
+        layout = a.layout if a.layout in mt.LAYOUTS else pick_layout()
+        kind = random.choice(ICON_VARIANTS.get(a.icon, [a.icon]))
+        img = mt.render(1200, 675, a.text.split("|"), a.sub, color, kind, layout)
         path = os.path.join(OUT, a.name + ".png")
-        img.save(path, optimize=True)
+        info = PngImagePlugin.PngInfo()
+        info.add_text("layout", layout)
+        img.save(path, optimize=True, pnginfo=info)
+        print("柄:", layout, "／イラスト:", kind)
     print(path)
     print("https://qsuke33.com/assets/images/sns/" + os.path.basename(path))
 
