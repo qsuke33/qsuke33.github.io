@@ -3,7 +3,6 @@ title: "2027年度税制改正大綱のポイント｜家事支援・ベビー�
 category: 税金・制度
 section: money
 topic: zeikin
-pr: false
 description: "2026年12月18日に自民党・日本維新の会が決定した令和9年度（2027年度）税制改正大綱のうち、会社員の家計に関係する変更点を原文で確認してまとめました。家事支援・ベビーシッター利用料の20%税額控除（年最大10万円）、NISAつみたて投資枠へのETF追加、住宅取得等資金贈与の非課税3年延長、EVの自動車税、ふるさと納税の手数料上限など。"
 thumb_text: "2027年度|税制改正大綱"
 thumb_icon: "doc"
@@ -31,6 +30,8 @@ thumb: /assets/images/thumbs/zeisei-kaisei-taiko-2027-sq.png
 今の制度で手取りがいくらになるかは、シミュレーターで確かめられます。
 
 <p class="cta-inline"><a class="btn" href="{{ '/tools/tedori/' | relative_url }}">手取りと税金を計算する（無料・2026年の税制対応）</a></p>
+
+{% include offers.html key="ideco" title="今の制度で税金を減らすなら（iDeCo）" %}
 
 ## そもそも税制改正大綱とは
 
@@ -76,9 +77,15 @@ NISAは、商品のラインナップに関わる見直しです。
 
 <p class="cta-inline"><a class="btn" href="{{ '/tools/fire/' | relative_url }}">積み立てでいくらになるか計算する</a></p>
 
+これからNISAの口座を作る人は、証券会社選びで手数料やポイントが変わります（→[新NISAはSBI証券と楽天証券どっち？]({{ '/posts/2026/12/07/nisa-sbi-rakuten/' | relative_url }})）。
+
 **iDeCo（個人型確定拠出年金）**については、大綱の本文に変更の記述は見当たりませんでした。
 
+今の制度のままでも、iDeCoの掛金は全額が所得から引かれるので、所得税と住民税が減ります。掛金の上限は2026年12月から上がっています（→[iDeCoの掛金上限が月6.2万円に]({{ '/posts/2026/12/05/ideco-jogen-hikiage/' | relative_url }})）。
+
 <p class="cta-inline"><a class="btn" href="{{ '/tools/ideco/' | relative_url }}">iDeCoの節税額を計算する</a></p>
+
+{% include offers.html key="ideco" title="これからiDeCoを始めるなら" %}
 
 ## 住宅：親からの住宅資金の贈与は非課税が3年延長
 
@@ -132,6 +139,6 @@ NISAは、商品のラインナップに関わる見直しです。
 
 今回の大綱は、会社員の手取りが大きく変わる内容ではありませんでした。新しい減税の多くは**2028年から**です。
 
-だからこそ2027年は、すでにある制度を使い切るのが近道です。NISAとiDeCoの積み立て、ふるさと納税、医療費控除など、**知っている人だけが得をする制度**から順に確かめていきましょう。
+だからこそ2027年は、すでにある制度を使い切るのが近道です。[NISA]({{ '/posts/2026/12/07/nisa-sbi-rakuten/' | relative_url }})と[iDeCo]({{ '/tools/ideco/' | relative_url }})の積み立て、[ふるさと納税]({{ '/posts/2026/12/05/furusato-nenmatsu/' | relative_url }})、[医療費控除]({{ '/posts/2026/12/03/iryohi-kojo-yarikata/' | relative_url }})など、**知っている人だけが得をする制度**から順に確かめていきましょう。
 
-<p class="note">参考（公式の情報）：<a href="https://www.jimin.jp/news/policy/214884.html" target="_blank" rel="noopener">自由民主党「令和9年度税制改正大綱」</a>（大綱本文PDF：令和8年12月18日 自由民主党・日本維新の会）。閣議決定後に財務省の資料が公表されたら、内容を確かめて更新します。</p>
+<p class="note">参考（公式の情報）：<a href="https://www.jimin.jp/news/policy/214884.html" target="_blank" rel="noopener">自由民主党「令和9年度税制改正大綱」</a>（大綱本文PDF：令和8年12月18日 自由民主党・日本維新の会）、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1135.htm" target="_blank" rel="noopener">国税庁 No.1135 小規模企業共済等掛金控除</a>。閣議決定後に財務省の資料が公表されたら、内容を確かめて更新します。</p>

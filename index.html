@@ -11,6 +11,22 @@ layout: default
   </ul>
 </section>
 
+{%- assign build_day = site.time | date: "%Y%m%d" | plus: 0 -%}
+{%- if build_day <= 20261231 %}
+{%- assign furu = site.posts | where: "slug", "furusato-nenmatsu" | first -%}
+{%- assign onestop = site.posts | where: "slug", "furusato-onestop-kakuteishinkoku" | first -%}
+<div class="deadline-notice" id="deadline-furusato" data-until="2027-01-01T00:00:00+09:00">
+  <p class="deadline-ttl">ふるさと納税の2026年分は12月31日の決済まで</p>
+  <p class="deadline-txt">申し込んだ日ではなく、支払いが終わった日で決まります。上限額を確かめてから寄付すると、払いすぎを防げます。</p>
+  <div class="deadline-links">
+    {%- if furu %}<a class="btn" href="{{ furu.url | relative_url }}">締切前の5つのチェック</a>{% endif -%}
+    <a class="btn btn-sub" href="{{ '/tools/furusato/' | relative_url }}">今年の上限額を計算する</a>
+    {%- if onestop %}<a class="deadline-more" href="{{ onestop.url | relative_url }}">ワンストップ特例と確定申告、どっち？ ›</a>{% endif -%}
+  </div>
+</div>
+<script>(function(){var e=document.getElementById("deadline-furusato");if(e&&Date.now()>=Date.parse(e.getAttribute("data-until")))e.style.display="none";})();</script>
+{%- endif %}
+
 {%- assign story = site.posts | where: "section", "money" | last -%}
 {%- if story %}
 <a class="owner" href="{{ story.url | relative_url }}">

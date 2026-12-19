@@ -371,3 +371,11 @@ a.tag { color: var(--muted); text-decoration: none; }
 .app-shots figure { margin: 0; flex: 1 1 0; min-width: 140px; max-width: 260px; }
 .app-shots img { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
 .app-shots figcaption { font-size: .85rem; color: #666; text-align: center; margin-top: 4px; }
+/* トップの期間限定の締切案内（ふるさと納税など） */
+.deadline-notice { margin: 16px 0 8px; padding: 14px 16px; background: #fffaf0; border: 2px solid #f0c75e; border-radius: 12px; }
+.deadline-ttl { margin: 0 0 4px; font-weight: 800; color: #7a5200; font-size: 1rem; line-height: 1.5; }
+.deadline-txt { margin: 0 0 10px; font-size: .9rem; line-height: 1.7; }
+.deadline-links { display: grid; gap: 8px; }
+.deadline-links .btn { display: block; text-align: center; border-radius: 999px; }
+.deadline-links .btn-sub { background: var(--card); color: var(--accent); border: 1px solid var(--accent); }
+.deadline-more { font-size: .88rem; text-align: center; }

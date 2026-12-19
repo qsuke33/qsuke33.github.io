@@ -10,6 +10,7 @@ thumb_icon: "coins"
 thumb_sub: "確定申告いる？いらない？"
 image: /assets/images/thumbs/fukugyo-20man-rule.png
 thumb: /assets/images/thumbs/fukugyo-20man-rule-sq.png
+last_modified_at: 2026-12-20
 ---
 
 **「副業の収入が少しあるけど、確定申告っているの？」と迷っていませんか？**
@@ -27,6 +28,8 @@ thumb: /assets/images/thumbs/fukugyo-20man-rule-sq.png
 ただし、**住民税には20万円ルールがない**ので、市区町村への申告は別に必要です。ここを知らずに何もしない人が多いので、順番に整理します。
 
 <p class="cta-inline"><a class="btn" href="{{ '/tools/fukugyo/' | relative_url }}">副業の税金と申告の要・不要を判定する（無料）</a></p>
+
+{% include offers.html key="ideco" title="副業で増えた税金をiDeCoで減らすなら" %}
 
 ## 20万円は「売上」ではなく「所得」
 
@@ -94,6 +97,22 @@ thumb: /assets/images/thumbs/fukugyo-20man-rule-sq.png
 
 2026年分の確定申告は、**2027年2月16日（火）〜3月15日（月）**です。国税庁の「[確定申告書等作成コーナー](https://www.keisan.nta.go.jp/){:target="_blank" rel="noopener"}」を使えば、スマホでも作れます。
 
+## 副業で増えた税金は、iDeCoで減らせる
+
+副業の所得が増えると、その分だけ所得税と住民税も増えます。会社員が自分で使える節税の方法のひとつが、**iDeCo（個人型確定拠出年金）**です。
+
+- 掛金は**全額が所得から引かれる**（小規模企業共済等掛金控除）ので、所得税と住民税が減ります
+- 会社員は**年末調整**で控除できます。副業で確定申告をする人は、**確定申告書に書いても**控除できます
+- 例：掛金が月1万円（年12万円）で、所得税の税率が10%の人なら、住民税の10%と合わせて**年およそ2.4万円**税金が減ります
+
+<div class="point"><p><span class="point-ttl">ポイント</span>iDeCoのお金は、原則60歳から受け取る老後のための資金です。生活費とは分けて、<strong>無理なく続けられる掛金</strong>で始めましょう。</p></div>
+
+<p class="cta-inline"><a class="btn" href="{{ '/tools/ideco/' | relative_url }}">iDeCoで税金がいくら減るか計算する（無料）</a></p>
+
+掛金の上限は2026年12月から上がっています（→[iDeCoの掛金上限が月6.2万円に]({{ '/posts/2026/12/05/ideco-jogen-hikiage/' | relative_url }})）。
+
+{% include offers.html key="ideco" title="これからiDeCoを始めるなら" %}
+
 ## まとめ：まずは自分が申告するべきか判定しよう
 
 - 会社員の副業は、**所得（売上−経費）が年20万円以下なら**所得税の確定申告は不要
@@ -107,4 +126,4 @@ thumb: /assets/images/thumbs/fukugyo-20man-rule-sq.png
 - [手取り計算シミュレーター]({{ '/tools/tedori/' | relative_url }})
 - [年収の壁シミュレーター]({{ '/tools/nenshu-kabe/' | relative_url }})（家族の扶養に入っている人の副業）
 
-<p class="note">※2026年12月時点の制度にもとづく一般的な説明です。詳細は国税庁のタックスアンサー（<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1900.htm" target="_blank" rel="noopener">No.1900 給与所得者で確定申告が必要な人</a>）や、お住まいの市区町村の案内で確認してください。</p>
+<p class="note">※2026年12月時点の制度にもとづく一般的な説明です。詳細は国税庁のタックスアンサー（<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1900.htm" target="_blank" rel="noopener">No.1900 給与所得者で確定申告が必要な人</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1135.htm" target="_blank" rel="noopener">No.1135 小規模企業共済等掛金控除</a>）や、お住まいの市区町村の案内で確認してください。</p>
