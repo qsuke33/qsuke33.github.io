@@ -24,3 +24,13 @@
 /pika-games/press/*      https://preload-games.com/play/press/    301
 /pika-games              https://preload-games.com/play/          301
 /pika-games/*            https://preload-games.com/play/          301
+
+# 読みもの一覧とAI解説ページは、オーナーの指示で削除した（2026-12-20）。404 にならないようトップへ転送する。
+/yomimono          /    301
+/yomimono/*        /    301
+/claude-manual     /    301
+/claude-manual/*   /    301
+/chatgpt-manual    /    301
+/chatgpt-manual/*  /    301
+/claude-duet-guide    /    301
+/claude-duet-guide/*  /    301
