@@ -210,6 +210,17 @@ def icon(d, kind, x, y, size, bg):
                 d.rectangle(R(16 + c_ * 18, 42 + r_ * 16, 26 + c_ * 18, 50 + r_ * 16), fill="#cfd8e0")
         d.ellipse(R(56, 56, 98, 98), fill=ACCENT, outline=white, width=lw)
         d.line([P(77, 64), P(77, 78), P(88, 84)], fill=dark, width=lw * 2)
+    elif kind == "plug":
+        # パソコンの画面とコンセントのプラグ、稲妻（電気代の話）
+        d.rounded_rectangle(R(4, 8, 74, 58), radius=size * 0.04, fill=white)
+        d.rounded_rectangle(R(10, 14, 68, 52), radius=size * 0.02, fill="#9fd3f0")
+        d.rectangle(R(34, 58, 44, 70), fill=white)
+        d.rounded_rectangle(R(20, 68, 58, 74), radius=size * 0.02, fill=white)
+        d.polygon([P(42, 18), P(28, 36), P(38, 36), P(32, 50), P(50, 30), P(40, 30)], fill=ACCENT)
+        d.rounded_rectangle(R(64, 58, 96, 86), radius=size * 0.05, fill=ACCENT, outline=white, width=lw)
+        d.rectangle(R(71, 46, 76, 58), fill=white)
+        d.rectangle(R(84, 46, 89, 58), fill=white)
+        d.line([P(80, 86), P(80, 98)], fill=white, width=lw * 2)
 
 
 def render_classic(w, h, lines, sub, color, kind):

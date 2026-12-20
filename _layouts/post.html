@@ -21,13 +21,13 @@ layout: default
   <p class="product-name">紹介する商品：<strong>{{ page.product }}</strong></p>
   {% endif %}
 
-  {% include buy-buttons.html %}
+  {% unless page.section == "money" %}{% include buy-buttons.html %}{% endunless %}
 
   <div class="post-body">
     {{ content }}
   </div>
 
-  {% include buy-buttons.html %}
+  {% unless page.section == "money" %}{% include buy-buttons.html %}{% endunless %}
 
   {% include share-x.html %}
   {% include follow-x.html %}
