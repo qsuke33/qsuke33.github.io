@@ -1,6 +1,7 @@
 ---
 layout: page
 title: プライバシーポリシー
+description: 広告（アフィリエイト）、アクセス解析、お問い合わせで取得する情報など、当サイトの個人情報の取り扱いについて定めています。
 permalink: /privacy/
 ---
 

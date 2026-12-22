@@ -1,6 +1,7 @@
 ---
 layout: page
 title: お問い合わせ
+description: 当サイトへのお問い合わせはこちらのフォームからお願いします。
 permalink: /contact/
 ---
 

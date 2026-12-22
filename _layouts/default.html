@@ -4,7 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  {%- comment -%} 記事・ツールなどは <title> を記事名だけにする（長いサイト名が付くと検索結果で途中で切れるため）。トップだけサイト名つき {%- endcomment -%}
+  {%- if page.title and page.url != "/" %}
+  <title>{{ page.title | escape_once }}</title>
+  {% seo title=false %}
+  {%- else %}
   {% seo %}
+  {%- endif %}
   <meta name="google-site-verification" content="pJcn_YIa20-zCRCse1PiOUXfebgoDL8W5MZMF-TLFuc" />
   {% feed_meta %}
 </head>

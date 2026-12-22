@@ -54,6 +54,7 @@ include:
   - _redirects
 
 exclude:
+  - assets/images/sns/CREDITS.md
   - inbox/
   - scripts/
   - README.md

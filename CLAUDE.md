@@ -2,6 +2,7 @@
 
 サイト：https://qsuke33.com（Cloudflare Pages / Jekyll。2026-12-09 に GitHub Pages の qsuke33.github.io から移転。旧アドレスは GitHub Pages の独自ドメイン設定（CNAME ファイル）で新アドレスへ転送）。main に push すると Cloudflare Pages（プロジェクト qsuke33）が自動でビルドして公開する。運用手順は README.md を参照。
 - Cloudflare Pages のビルド設定：`bundle exec jekyll build` → `_site`、環境変数 RUBY_VERSION=3.3.6・LANG/LC_ALL=C.UTF-8（ないとテーマの scss で US-ASCII エラー）・JEKYLL_ENV=production。DNS（qsuke33.com）と Pages は環境の Cloudflare トークン（Pages Edit、qsuke33.com の DNS Edit）で API から操作できる。www.qsuke33.com も同じ中身を返す（canonical は qsuke33.com）。
+- **アクセス数は「日本から」の数字で見る**（2026-12-22）。`scripts/analytics.py` は国別に出る。全体の数字には海外の巡回ボットが大量に混ざる（12/22 は1日334のうち303がアメリカ）。報告・判断には「★日本から」を使う。
 - **push 後の公開確認**：main に push すると Cloudflare が自動でビルドする（2026-12-10 オーナーが Cloudflare の GitHub アプリにこのリポジトリを追加）。数分後に `curl -s https://api.cloudflare.com/client/v4/accounts/8b19b467294c18b11eb0f49049925887/pages/projects/qsuke33/deployments?per_page=3` で最新が main の最新コミットで success になったか確かめる。自動ビルドが出ないときは `curl -s -X POST .../pages/projects/qsuke33/deployments -F branch=main` で起動する。
 - Search Console のアドレス変更（qsuke33.github.io → qsuke33.com）を 2026-12-09 に開始済み。旧アドレスからの 301 転送（リポジトリの `CNAME` ファイルと GitHub Pages の設定）は、少なくとも 180 日は外さない。
 - 2026-12-09 以前に X・Threads に投稿した記事URLは旧アドレス（qsuke33.github.io）。送信済みの確認ではどちらのアドレスも同じ記事として扱う。
@@ -54,12 +55,13 @@
 |---|---|---|
 | Amazonアソシエイト | 2026-12-07 登録・仮承認（180日以内に3件の売上で本審査）。2026-12-09 初の売上1件（紹介料305円。あと2件）。受け取りはギフト券。ゲームサイト preload-games.com も同じタグで使う | `_config.yml` amazon_tag = qsuke33-22 |
 | 楽天アフィリエイト | 設定済み（2026-11-26） | `_config.yml` rakuten_id |
+| 楽天アフィリエイト：楽天カード | **未使用（2026-12-22 発見）**。登録済みの楽天アフィリエイトでそのまま紹介できる（発行1件 1,500円分の楽天キャッシュ。公式 affiliate.rakuten.co.jp/group/card/ と2026年10月のFAQで確認）。専用の「リンク作成」で作ったリンクだけが成果になるので、オーナーがログインして作ったリンクをもらってから、楽天経済圏・年会費無料カードなどの記事に置く | — |
 | A8：松井証券 iDeCo | 承認・掲載中 | `_data/offers.yml` ideco |
 | A8：モゲチェック（借り入れ・借り換え） | 承認・掲載中（2026-12-07） | `_data/offers.yml` loan |
 | A8：All About 家計相談 | 申請中（返事なし） | — |
 | A8：SBI証券こども口座 | 申請中（2026-12-07） | — |
 | タウンライフアフィリエイト（家づくり） | 登録・審査待ち（2026-12-07）。12-08 事務局の指摘で問い合わせフォーム（Googleフォーム、qsuke99 で作成、`_config.yml` contact_form_url）を設置して返信済み。12-09 メディア承認。プログラム「タウンライフ家づくり（注文住宅）」に提携申請中 | — |
-| バリューコマース（2026-11-25 から NAINS AFFILIATE に名称変更） | 2026-12-18 サイト（qsuke33.com、サイトID 3793302）審査通過。イオンカード本体・三井住友・マネックス証券の広告はない。12-18 オーナー指示「全部申請して、広告は記事に合うものをチョイスして」で5件に提携申請（すべて提携待ち）：コスモ・ザ・カード・オーパス 2175554（WAON POINT が貯まる。承認後ウエル活の記事へ）／エポスカード 2137436／JCB 2137100／リクルートカード 2143285／GMOクリック証券 2163260。12-18 受け皿の記事を用意：エポスカード・JCB（JCB カード W）・リクルートカードは「年会費無料のクレジットカードの選び方」（/posts/2026/12/18/nenkaihi-muryo-card/、`_data/offers.yml` の card_free）、GMOクリック証券は「株主優待のもらい方」（/posts/2026/12/18/kabunushi-yutai-moraikata/、offers.yml の yutai）。承認されたら offers.yml の該当キーにリンクを入れるだけで、記事の前半と最後に自動で出る。承認メールは Duet かオーナーが知らせる | — |
+| バリューコマース（2026-11-25 から NAINS AFFILIATE に名称変更） | 2026-12-18 サイト（qsuke33.com、サイトID 3793302）審査通過。イオンカード本体・三井住友・マネックス証券の広告はない。12-18 オーナー指示「全部申請して、広告は記事に合うものをチョイスして」で5件に提携申請（エポスカードは12-22 見送りの通知。残りは提携待ち）：コスモ・ザ・カード・オーパス 2175554（WAON POINT が貯まる。承認後ウエル活の記事へ）／エポスカード 2137436／JCB 2137100／リクルートカード 2143285／GMOクリック証券 2163260。12-18 受け皿の記事を用意：エポスカード・JCB（JCB カード W）・リクルートカードは「年会費無料のクレジットカードの選び方」（/posts/2026/12/18/nenkaihi-muryo-card/、`_data/offers.yml` の card_free）、GMOクリック証券は「株主優待のもらい方」（/posts/2026/12/18/kabunushi-yutai-moraikata/、offers.yml の yutai）。承認されたら offers.yml の該当キーにリンクを入れるだけで、記事の前半と最後に自動で出る。承認メールは Duet かオーナーが知らせる | — |
 | 楽天モバイル紹介 | オーナーの紹介リンクを掲載中 | トップのバナー、/rakuten-mobile/ |
 | SBI証券・楽天証券の口座開設 | A8に案件なし。楽天証券は TG アフィリエイト、SBI はアクセストレードの情報あり。アクセスが出てから登録（オーナーと合意） | — |
 
