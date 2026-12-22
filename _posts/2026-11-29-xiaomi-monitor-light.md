@@ -1,5 +1,5 @@
 ---
-title: "Xiaomi（シャオミ）モニターライト レビュー｜掛けるだけで手元が明るい、リモコンで調光できる"
+title: "Xiaomi（シャオミ）モニターライト レビュー｜掛けるだけで手元が明るい"
 date: 2026-11-29 18:39:09 +0900
 product: "Xiaomi モニター掛け式ライト（Mi Computer Monitor Light Bar）"
 category: "デスク周り"

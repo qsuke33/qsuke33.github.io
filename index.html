@@ -49,7 +49,8 @@ layout: default
 {%- endif -%}
 {%- if reviews.size > 0 %}
 <h2 class="section-title"><a href="{{ '/reviews/' | relative_url }}">買ってよかったもの</a></h2>
-{% include post-list.html posts=reviews %}
+{% include post-list.html posts=reviews limit=4 %}
+<p class="more"><a href="{{ '/reviews/' | relative_url }}">買ってよかったものをすべて見る（{{ reviews.size }}本）›</a></p>
 {%- endif -%}
 
 <a class="rm-banner rm-banner-bottom" href="{{ '/rakuten-mobile/' | relative_url }}"><span class="rm-pr">PR</span><strong>楽天モバイルに乗り換えるといくら得？</strong><span>スマホ代を入れるだけで計算・紹介で13,000ポイント</span></a>

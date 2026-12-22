@@ -1,5 +1,5 @@
 ---
-title: "Bambu Lab PETG Matte レビュー｜純正フィラメントはAMSが自動で認識。スプール付きセットで安心"
+title: "Bambu Lab PETG Matte レビュー｜AMSが自動認識する純正フィラメント"
 date: 2026-12-15 21:35:18 +0900
 product: "Bambu Lab PETG Matte（純正フィラメント）"
 category: "3Dプリンター"
