@@ -35,8 +35,9 @@ permalink: /tools/furusato/
       <label>19〜22歳（大学生など） <span class="field"><input id="dep_special" type="number" min="0" step="1" value="0"> 人</span></label>
       <label>70歳以上（同居の親・祖父母） <span class="field"><input id="dep_old_live" type="number" min="0" step="1" value="0"> 人</span></label>
       <label>70歳以上（上記以外） <span class="field"><input id="dep_old" type="number" min="0" step="1" value="0"> 人</span></label>
-      <small>15歳以下の子どもは扶養控除がないため、上限額に影響しません。</small>
+      <small>15歳以下の子どもは扶養控除がないため、人数に入れません（年収850万円超の人は下のチェックを）。</small>
     </fieldset>
+    <label class="check"><input id="child23" type="checkbox"> 年収850万円を超えていて、23歳未満の扶養家族がいる（15歳以下の子も含む）</label>
 
     <label>その他の所得控除（年間）
       <span class="field"><input id="other" type="number" inputmode="numeric" min="0" step="0.1" value="0"> 万円</span>
@@ -67,10 +68,10 @@ permalink: /tools/furusato/
     <div class="table-scroll">
     <table class="kabe-table hayami">
       <thead><tr><th>年収</th><th>独身・共働き</th><th>夫婦（配偶者控除あり）</th><th>夫婦＋大学生の子1人</th><th>夫婦＋高校生の子1人</th></tr></thead>
-      <tbody><tr><td>200万円</td><td><strong>約14,000円</strong></td><td>約6,000円</td><td>—</td><td>—</td></tr><tr><td>250万円</td><td><strong>約21,000円</strong></td><td>約12,000円</td><td>—</td><td>約4,000円</td></tr><tr><td>300万円</td><td><strong>約28,000円</strong></td><td>約19,000円</td><td>約6,000円</td><td>約11,000円</td></tr><tr><td>350万円</td><td><strong>約34,000円</strong></td><td>約26,000円</td><td>約13,000円</td><td>約18,000円</td></tr><tr><td>400万円</td><td><strong>約42,000円</strong></td><td>約33,000円</td><td>約21,000円</td><td>約25,000円</td></tr><tr><td>450万円</td><td><strong>約49,000円</strong></td><td>約41,000円</td><td>約28,000円</td><td>約33,000円</td></tr><tr><td>500万円</td><td><strong>約57,000円</strong></td><td>約49,000円</td><td>約36,000円</td><td>約40,000円</td></tr><tr><td>550万円</td><td><strong>約69,000円</strong></td><td>約57,000円</td><td>約44,000円</td><td>約48,000円</td></tr><tr><td>600万円</td><td><strong>約77,000円</strong></td><td>約69,000円</td><td>約54,000円</td><td>約57,000円</td></tr><tr><td>650万円</td><td><strong>約85,000円</strong></td><td>約77,000円</td><td>約62,000円</td><td>約68,000円</td></tr><tr><td>700万円</td><td><strong>約108,000円</strong></td><td>約86,000円</td><td>約75,000円</td><td>約78,000円</td></tr><tr><td>750万円</td><td><strong>約118,000円</strong></td><td>約109,000円</td><td>約84,000円</td><td>約87,000円</td></tr><tr><td>800万円</td><td><strong>約129,000円</strong></td><td>約120,000円</td><td>約93,000円</td><td>約110,000円</td></tr><tr><td>900万円</td><td><strong>約152,000円</strong></td><td>約143,000円</td><td>約130,000円</td><td>約133,000円</td></tr><tr><td>1000万円</td><td><strong>約177,000円</strong></td><td>約167,000円</td><td>約154,000円</td><td>約158,000円</td></tr><tr><td>1200万円</td><td><strong>約236,000円</strong></td><td>約236,000円</td><td>約222,000円</td><td>約226,000円</td></tr><tr><td>1500万円</td><td><strong>約369,000円</strong></td><td>約369,000円</td><td>約353,000円</td><td>約357,000円</td></tr></tbody>
+      <tbody><tr><td>200万円</td><td><strong>約13,000円</strong></td><td>約5,000円</td><td>—</td><td>—</td></tr><tr><td>250万円</td><td><strong>約21,000円</strong></td><td>約12,000円</td><td>—</td><td>約4,000円</td></tr><tr><td>300万円</td><td><strong>約28,000円</strong></td><td>約19,000円</td><td>約6,000円</td><td>約11,000円</td></tr><tr><td>350万円</td><td><strong>約34,000円</strong></td><td>約26,000円</td><td>約13,000円</td><td>約18,000円</td></tr><tr><td>400万円</td><td><strong>約42,000円</strong></td><td>約33,000円</td><td>約21,000円</td><td>約25,000円</td></tr><tr><td>450万円</td><td><strong>約49,000円</strong></td><td>約41,000円</td><td>約28,000円</td><td>約33,000円</td></tr><tr><td>500万円</td><td><strong>約57,000円</strong></td><td>約49,000円</td><td>約36,000円</td><td>約40,000円</td></tr><tr><td>550万円</td><td><strong>約69,000円</strong></td><td>約57,000円</td><td>約44,000円</td><td>約48,000円</td></tr><tr><td>600万円</td><td><strong>約77,000円</strong></td><td>約69,000円</td><td>約54,000円</td><td>約57,000円</td></tr><tr><td>650万円</td><td><strong>約85,000円</strong></td><td>約77,000円</td><td>約62,000円</td><td>約68,000円</td></tr><tr><td>700万円</td><td><strong>約108,000円</strong></td><td>約86,000円</td><td>約75,000円</td><td>約78,000円</td></tr><tr><td>750万円</td><td><strong>約118,000円</strong></td><td>約109,000円</td><td>約84,000円</td><td>約87,000円</td></tr><tr><td>800万円</td><td><strong>約129,000円</strong></td><td>約120,000円</td><td>約93,000円</td><td>約110,000円</td></tr><tr><td>900万円</td><td><strong>約152,000円</strong></td><td>約143,000円</td><td>約128,000円</td><td>約132,000円</td></tr><tr><td>1000万円</td><td><strong>約177,000円</strong></td><td>約167,000円</td><td>約150,000円</td><td>約153,000円</td></tr><tr><td>1200万円</td><td><strong>約236,000円</strong></td><td>約236,000円</td><td>約205,000円</td><td>約218,000円</td></tr><tr><td>1500万円</td><td><strong>約369,000円</strong></td><td>約369,000円</td><td>約348,000円</td><td>約352,000円</td></tr></tbody>
     </table>
     </div>
-    <p class="note-s">※「—」は、住民税の所得割がほぼかからず、ふるさと納税による節税効果がほとんどない年収です。中学生以下の子どもは扶養控除がないため、上限額は「夫婦」と同じになります。</p>
+    <p class="note-s">※「—」は、住民税の所得割がほぼかからず、ふるさと納税による節税効果がほとんどない年収です。中学生以下の子どもは扶養控除がないため、年収850万円以下なら上限額は「夫婦」と同じです。年収850万円を超える人は、23歳未満の扶養家族がいると上限が少し下がります（所得金額調整控除）。</p>
 
     <h2>使い方と注意点</h2>
     <ul>
@@ -107,6 +108,7 @@ permalink: /tools/furusato/
     var shaho = $('shaho').value === '' ? salary * 0.15 : num('shaho') * MAN;
     var t = Tax2026.taxes({
       salary: salary, shaho: shaho, other: num('other') * MAN, spouse: $('spouse').checked,
+      child23: $('child23').checked,
       dg: cnt('dep_general'), ds: cnt('dep_special'), dol: cnt('dep_old_live'), dot: cnt('dep_old')
     });
     var shown = Math.floor(Tax2026.furusatoLimit(t) / 1000) * 1000;

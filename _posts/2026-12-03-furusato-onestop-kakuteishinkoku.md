@@ -10,6 +10,7 @@ thumb_icon: "gift"
 thumb_sub: "期限は1月10日"
 image: /assets/images/thumbs/furusato-onestop-kakuteishinkoku.png
 thumb: /assets/images/thumbs/furusato-onestop-kakuteishinkoku-sq.png
+last_modified_at: 2026-12-22
 ---
 {%- assign aff = site.affiliate -%}
 {%- assign rakuten_furusato = "https://event.rakuten.co.jp/furusato/" -%}
@@ -45,6 +46,7 @@ thumb: /assets/images/thumbs/furusato-onestop-kakuteishinkoku-sq.png
 | 寄付先が**6自治体以上** | 確定申告 |
 | **医療費控除**や**住宅ローン控除の1年目**などで、どのみち確定申告をする | 確定申告（ふるさと納税もまとめて書く） |
 | **副業**の所得が20万円を超えるなど、確定申告が必要 | 確定申告 |
+| **副業の所得が20万円以下**で、住民税の申告をする | ワンストップ特例は使えない。**住民税の申告か確定申告**で寄付の分も書く |
 | 自営業・フリーランス | 確定申告 |
 
 <div class="point"><p><span class="point-ttl">ポイント</span>同じ自治体に何回寄付しても、数えるのは<strong>「1自治体」</strong>です。</p></div>

@@ -1,13 +1,13 @@
 ---
 title: "Bambu Lab A1 mini レビュー｜全自動キャリブレーションで初めてでも始めやすい3Dプリンター"
 date: 2026-12-18 20:15:00 +0900
-last_modified_at: 2026-12-18
 product: "Bambu Lab A1 mini（3Dプリンター）"
 category: "3Dプリンター"
 image: /assets/images/posts/bambu-a1-mini/1.jpg
 amazon_asin: B0CRYJBKQQ
 rakuten_url: "https://search.rakuten.co.jp/search/mall/Bambu+Lab+A1+mini/"
 description: "Bambu Lab（バンブーラボ）の3Dプリンター A1 mini を実際の写真でレビュー。造形サイズ180×180×180mm、最高500mm/s、ベッドの水平出し・流量補正・振動補正を自動で行う家庭向けモデル。多色印刷ができるAMS lite付きコンボ、御影石の板と防振ゴムを使った防振対策もまとめました。"
+last_modified_at: 2026-12-22
 ---
 
 **「3Dプリンターを始めてみたいけど、設定や調整が難しそう」と迷っていませんか？**
@@ -79,7 +79,7 @@ A1 mini で印刷した戦車の模型です。車体の**リベットや転輪�
 
 ### 4. 多色印刷はコンボで最大4色
 
-A1 mini で多色印刷をするには、フィラメントを自動で切り替える **AMS lite** が必要です。公式では、**AMS lite 付きのコンボで最大4色**の印刷ができます。最初から多色印刷をしてみたいなら、あとから買い足すよりコンボを選ぶほうが手間がありません。
+A1 mini で多色印刷をするには、フィラメントを自動で切り替える **AMS lite** などの装置が必要です（別売の AMS HUB を付ければ、AMS や AMS HT もつなげます）。公式では、**AMS lite 付きのコンボで最大4色**の印刷ができます。最初から多色印刷をしてみたいなら、あとから買い足すよりコンボを選ぶほうが手間がありません。
 
 <p class="cta-inline"><a class="btn btn-amazon" href="https://www.amazon.co.jp/dp/B0CRYZWJLG/{% if site.affiliate.amazon_tag != "" %}?tag={{ site.affiliate.amazon_tag }}{% endif %}" target="_blank" rel="sponsored noopener">A1 mini コンボ（AMS lite付き）をAmazonで見る</a></p>
 
@@ -122,7 +122,7 @@ MakerWorld のモデルには、プリンターごとの設定（印刷プロフ
 
 - **置き場所の広さ**：本体は347×315×365mmです。ヘッドとベッドが前後左右に動くので、まわりに少し余裕を持たせて置きましょう。
 - **向いている素材**：公式で推奨されているのは PLA・PETG・TPU・PVA です。家庭で使う素材なら、まずは PLA から始めると安心です。
-- **多色印刷をするなら**：AMS lite が必要です。最初から使うつもりなら、コンボを選びましょう。
+- **多色印刷をするなら**：AMS lite などが必要です。最初から使うつもりなら、コンボを選びましょう。
 - **電源のオンオフ**：A1 mini の主電源スイッチは本体の後ろにあります。私はスマートプラグをはさんで、スマホからオンオフしています（[Tapo P110M のレビュー]({{ '/posts/2026/12/20/tapo-p110m/' | relative_url }})）。
 - **フィラメントの保管**：フィラメントは湿気を嫌うので、ふた付きのケースにしまっておくと安心です（私は [YOOPAI のフィラメント収納ボックス]({{ '/posts/2026/11/28/filament-case/' | relative_url }}) を使っています）。純正フィラメントについては [Bambu Lab PETG Matte のレビュー]({{ '/posts/2026/12/15/bambu-petg-matte/' | relative_url }}) にまとめています。
 

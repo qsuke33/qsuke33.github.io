@@ -10,6 +10,7 @@ thumb_icon: "gift"
 thumb_sub: "年末の駆け込みチェック"
 image: /assets/images/thumbs/furusato-nenmatsu.png
 thumb: /assets/images/thumbs/furusato-nenmatsu-sq.png
+last_modified_at: 2026-12-22
 ---
 {%- assign aff = site.affiliate -%}
 {%- assign rakuten_furusato = "https://event.rakuten.co.jp/furusato/" -%}
@@ -31,7 +32,7 @@ thumb: /assets/images/thumbs/furusato-nenmatsu-sq.png
 - 年末に寄付先が**6自治体以上**になると、確定申告が必要
 </div>
 
-年末は混み合うので、上限額を確かめたら**12月の中旬までに済ませる**のが安心です。
+残りわずかなので、上限額を確かめたら、**クレジットカードなどすぐに決済が終わる方法**で早めに済ませるのが安心です。
 
 <p class="cta-inline"><a class="btn" href="{{ '/tools/furusato/' | relative_url }}">今年の上限額を計算する（無料・2026年の税制対応）</a></p>
 
@@ -66,7 +67,7 @@ thumb: /assets/images/thumbs/furusato-nenmatsu-sq.png
 - 申請の期限は、**2027年1月10日に寄付先の自治体に届くこと**。オンライン申請なら早く終わります
 - 年末に寄付先が6つ以上になると、**確定申告が必要**になります。駆け込みで寄付先を増やすときは数えておきましょう
 
-医療費控除などで確定申告をする人は、ワンストップ特例は使えません。詳しくは「[ワンストップ特例と確定申告どっち？]({{ '/posts/2026/12/03/furusato-onestop-kakuteishinkoku/' | relative_url }})」にまとめています。
+医療費控除などで確定申告をする人や、副業などで**住民税の申告をする人**は、ワンストップ特例は使えません。詳しくは「[ワンストップ特例と確定申告どっち？]({{ '/posts/2026/12/03/furusato-onestop-kakuteishinkoku/' | relative_url }})」にまとめています。
 
 ## チェック4：寄付するのは「税金を払っている本人」
 
@@ -88,7 +89,7 @@ thumb: /assets/images/thumbs/furusato-nenmatsu-sq.png
 
 <p class="cta-inline"><a class="btn btn-rakuten" href="{{ rakuten_link }}" target="_blank" rel="sponsored noopener">楽天ふるさと納税で返礼品を探す</a></p>
 
-## まとめ：上限を確かめて、12月中旬までに
+## まとめ：上限を確かめて、12月31日までにカードで決済
 
 - 2026年分は**12月31日までに決済が終わった寄付**が対象
 - 2026年は税制改正で**上限が少し下がる人も**。去年と同じ額の人も計算し直す

@@ -9,6 +9,7 @@ thumb_icon: "phone"
 thumb_sub: "モバイル・ひかり・株主優待"
 image: /assets/images/thumbs/rakuten-tsushinhi.png
 thumb: /assets/images/thumbs/rakuten-tsushinhi-sq.png
+last_modified_at: 2026-12-22
 ---
 
 年収400万円台で[資産4,000万円になった]({{ '/posts/2026/11/27/shisan-4000man/' | relative_url }})会社員です。
@@ -86,8 +87,8 @@ thumb: /assets/images/thumbs/rakuten-tsushinhi-sq.png
 
 **そのほかの注意点**
 - 株価は上がり下がりします。優待のために買った株が値下がりすれば、無料になる通信費より大きく損をすることもあります。
-- 優待の内容は毎年発表されます。ここに書いたのは2025年12月末の株主向け（第29期）の内容です。
-- 12月末の株主になるには、**権利付最終日**までに株を買って持っている必要があります。日付は証券会社のサイトで確認してください。
+- 優待の内容は毎年発表されます。ここに書いたのは2026年12月末の株主向け（第30期）の内容です。
+- 2026年12月末の株主になるには、**12月28日（権利付最終日）の取引終了時点**で株を持っている必要があります。申し込みは2027年3月中旬〜5月中旬の予定です。
 
 詳しい条件：[楽天グループ 株主優待制度（公式）](https://corp.rakuten.co.jp/investors/stock/preferential.html)
 

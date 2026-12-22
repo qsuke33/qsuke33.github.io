@@ -55,7 +55,7 @@ thumb: /assets/images/thumbs/jutaku-loan-full-loan-toushi-sq.png
 <p class="bars-note">2020年7月入居。変動金利0.75%、団体信用生命保険の上乗せ0.2%を含めると0.95%</p>
 </div>
 
-<div class="point"><p><span class="point-ttl">ポイント</span>ここでのポイントは、<strong>金利0.75%のローンに対して、控除は残高の1%</strong>だということです。団信の上乗せを入れても0.95%なので、計算上は、<strong>払う利息より控除のほうが大きい</strong>ことになります。</p></div>
+<div class="point"><p><span class="point-ttl">ポイント</span>ここでのポイントは、<strong>金利0.75%のローンに対して、控除は残高の1%</strong>だということです。団信の上乗せを入れても0.95%なので、<strong>率だけで見れば、払う利息より控除のほうが大きい</strong>ことになります。</p></div>
 
 <div class="caution"><p><span class="point-ttl">注意</span>ただし、控除で戻るのは<strong>その年に払った所得税と住民税（上限あり）の範囲まで</strong>です。年収によっては、控除の全部は使いきれません。</p></div>
 
@@ -104,4 +104,4 @@ thumb: /assets/images/thumbs/jutaku-loan-full-loan-toushi-sq.png
 
 <p class="note">※筆者の住宅ローンと住宅ローン控除の書類にもとづく実例です。控除の条件（控除率・期間・残高の上限）は、住み始めた年や住宅の種類で変わります。投資には元本割れのリスクがあります。</p>
 
-<p class="note">参考（公式の情報）：<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1212.htm" target="_blank" rel="noopener">国税庁「No.1212 住宅の新築等をし、令和3年までに居住の用に供した場合」（控除1%・13年の特例）</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1211-1.htm" target="_blank" rel="noopener">国税庁「No.1211-1 住宅の新築等をし、令和4年以降に居住の用に供した場合」（控除0.7%）</a></p>
+<p class="note">参考（公式の情報）：<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1212.htm" target="_blank" rel="noopener">国税庁「No.1212 住宅の新築等をし、令和3年までに居住の用に供した場合」（控除1%・13年の特例）</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1213.htm" target="_blank" rel="noopener">国税庁「No.1213 認定住宅の新築等をし、令和3年までに居住の用に供した場合」（残高の上限5,000万円）</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1211-1.htm" target="_blank" rel="noopener">国税庁「No.1211-1 住宅の新築等をし、令和4年以降に居住の用に供した場合」（控除0.7%）</a></p>

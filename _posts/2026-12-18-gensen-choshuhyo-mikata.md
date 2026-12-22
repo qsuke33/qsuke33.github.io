@@ -9,6 +9,7 @@ thumb_icon: "doc"
 thumb_sub: "2026年分・年末調整のあと"
 image: /assets/images/thumbs/gensen-choshuhyo-mikata.png
 thumb: /assets/images/thumbs/gensen-choshuhyo-mikata-sq.png
+last_modified_at: 2026-12-22
 ---
 
 **「年末調整のあとに源泉徴収票をもらったけど、数字が多すぎてどこを見ればいいかわからない」ということはありませんか？**
@@ -28,7 +29,7 @@ thumb: /assets/images/thumbs/gensen-choshuhyo-mikata-sq.png
 
 <p class="cta-inline"><a class="btn" href="{{ '/tools/tedori/' | relative_url }}">手取りと税金を計算する（無料・2026年の税制対応）</a></p>
 
-{% include offers.html key="ideco" title="来年の所得税を減らすなら" %}
+{% include offers.html key="ideco" title="2027年の所得税を減らすなら" %}
 
 ## 源泉徴収票はいつもらえる？
 
@@ -60,7 +61,7 @@ thumb: /assets/images/thumbs/gensen-choshuhyo-mikata-sq.png
 - 障害者控除・寡婦控除・ひとり親控除・勤労学生控除
 - 基礎控除
 
-医療費控除・寄附金控除（ふるさと納税）・雑損控除は年末調整では引けないので、**この合計には入りません**。これらを使う人は確定申告が必要です。
+医療費控除・寄附金控除（ふるさと納税）・雑損控除は年末調整では引けないので、**この合計には入りません**。これらを使う人は確定申告が必要です（ふるさと納税はワンストップ特例を使えば不要）。
 
 ## 下の段で確かめたいところ
 
@@ -132,7 +133,7 @@ thumb: /assets/images/thumbs/gensen-choshuhyo-mikata-sq.png
 
 源泉徴収票は、まず**支払金額 → 給与所得控除後の金額 → 所得控除の額の合計額 → 源泉徴収税額**の順に見れば、1年分の所得税がどう決まったかがわかります。
 
-所得税を減らせるのは「所得控除の額の合計額」を増やすことだけです。iDeCoの掛金は全額がこの合計に入るので、来年の源泉徴収票の数字を変えたい人は、掛金でどれだけ税金が減るかを一度計算してみてください。
+会社員が自分で所得税を減らす代表的な方法は、「所得控除の額の合計額」を増やすことです。iDeCoの掛金は全額がこの合計に入るので、来年の源泉徴収票の数字を変えたい人は、掛金でどれだけ税金が減るかを一度計算してみてください。
 
 <p class="cta-inline"><a class="btn" href="{{ '/tools/ideco/' | relative_url }}">iDeCoでいくら節税できるか計算する</a></p>
 

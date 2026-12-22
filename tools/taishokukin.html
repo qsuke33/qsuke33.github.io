@@ -83,7 +83,7 @@ permalink: /tools/taishokukin/
     taxable = Math.floor(taxable / 1000) * 1000;
 
     var b = BRACKETS.filter(function (x) { return taxable <= x[0]; })[0];
-    var incomeTax = taxable > 0 ? Math.floor((taxable * b[1] - b[2]) * 1.021) : 0;
+    var incomeTax = taxable > 0 ? Math.floor((taxable * b[1] - b[2]) * 1.021 + 1e-6) : 0;
     var jumin = Math.floor(taxable * 0.10 / 100) * 100;
     var net = amount - incomeTax - jumin;
     var noForm = Math.floor(amount * 0.2042);

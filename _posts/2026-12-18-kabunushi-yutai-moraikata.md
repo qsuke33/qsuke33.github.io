@@ -10,6 +10,7 @@ thumb_icon: "gift"
 thumb_sub: "いつまでに買う？"
 image: /assets/images/thumbs/kabunushi-yutai-moraikata.png
 thumb: /assets/images/thumbs/kabunushi-yutai-moraikata-sq.png
+last_modified_at: 2026-12-22
 ---
 
 **「株主優待がほしいけど、いつ株を買えばもらえるのかわからない」と思っていませんか？**
@@ -58,7 +59,7 @@ thumb: /assets/images/thumbs/kabunushi-yutai-moraikata-sq.png
 
 優待の株は、1社あたりの金額が数万円〜数十万円になることが多いので、**売買手数料がかかると優待の得が減ります**。
 
-たとえばGMOクリック証券は、株式・投資信託・NISAの取引が**約定代金に関係なく取引手数料0円**です（2026年11月30日時点の公式サイトの比較表）。ジャンルや権利確定月から優待の株を探せる検索もあります。
+たとえばGMOクリック証券は、株式・投資信託・NISAの取引が**約定代金に関係なく取引手数料0円**です（2026年11月30日時点の公式サイトの比較表）。ジャンルや権利確定月から優待の株を探せる検索もあります。同じ比較表では、**SBI証券・楽天証券・三菱UFJ eスマート証券も、条件を満たせば0円**です（コースの選択や電子交付など）。
 
 <div class="bars">
 <p class="bars-ttl">1日の約定代金100万円までの売買手数料（GMOクリック証券の比較表、2026年11月30日時点）</p>

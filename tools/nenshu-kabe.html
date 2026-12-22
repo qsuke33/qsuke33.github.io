@@ -20,6 +20,7 @@ permalink: /tools/nenshu-kabe/
         <option value="child">子ども（16〜18歳）・その他の家族</option>
       </select>
     </label>
+    <label class="check"><input id="age60" type="checkbox"> 働く人が60歳以上</label>
     <label class="check"><input id="ten20" type="checkbox"> 週20時間以上働いている（勤務先の社会保険に加入する可能性あり）</label>
     <button type="submit" class="btn btn-run">判定する</button>
   </form>
@@ -41,7 +42,7 @@ permalink: /tools/nenshu-kabe/
       <tbody>
         <tr><td>自治体により<br>約100〜120万円</td><td>働く本人に<strong>住民税</strong>がかかり始める（金額は自治体と扶養の状況で異なる）</td><td>本人</td></tr>
         <tr><td>週20時間以上</td><td>勤務先の<strong>社会保険（厚生年金・健康保険）に加入</strong>。「月8.8万円（年106万円）以上」という賃金の条件は、2026年10月1日になくなりました。今は従業員51人以上の会社などが対象で（学生は対象外）、この人数の条件も段階的に縮小されます</td><td>本人</td></tr>
-        <tr><td><strong>130万円</strong></td><td>家族の<strong>社会保険の扶養から外れる</strong>（自分で国民年金・国民健康保険などに加入）。19〜22歳は150万円</td><td>本人</td></tr>
+        <tr><td><strong>130万円</strong></td><td>家族の<strong>社会保険の扶養から外れる</strong>（自分で国民年金・国民健康保険などに加入）。19〜22歳（配偶者を除く）は150万円、60歳以上は180万円</td><td>本人</td></tr>
         <tr><td><strong>136万円</strong></td><td>家族が<strong>配偶者控除・扶養控除</strong>を受けられなくなる（配偶者は配偶者特別控除に切り替わる）。2025年は123万円</td><td>家族</td></tr>
         <tr><td>159万円</td><td>19〜22歳の子の<strong>特定親族特別控除</strong>が満額（63万円）でなくなり、段階的に減る</td><td>家族</td></tr>
         <tr><td>169万円</td><td>配偶者特別控除が満額（38万円）でなくなり、段階的に減る</td><td>家族</td></tr>
@@ -55,8 +56,9 @@ permalink: /tools/nenshu-kabe/
     <h2>どの壁を気にすればいい？</h2>
     <ul>
       <li><strong>一番影響が大きいのは社会保険（130万円・週20時間）</strong>です。超えると年20万円前後の保険料がかかり、手取りが一時的に減ります。ただし勤務先の厚生年金に入ると、将来の年金が増え、病気やけがのときの傷病手当金も受けられます。</li>
-      <li><strong>税金の壁（136万・178万円）は、超えても手取りが逆転しにくい</strong>仕組みです。配偶者特別控除で家族の控除は段階的に減り、本人の所得税も超えた分にかかるだけです。</li>
+      <li><strong>税金の壁（136万・178万円）は、超えても手取りが逆転しにくい</strong>仕組みです。配偶者特別控除で家族の控除は段階的に減り、本人の所得税も超えた分にかかるだけです。ただし、<strong>16〜18歳の子や23歳以上の家族（配偶者以外）は例外</strong>で、136万円を超えると扶養控除（38万円）が一度になくなり、家族の税金が増えます。</li>
       <li>家族手当（配偶者手当）の支給条件を「103万円」「130万円」などにしている会社もあります。勤務先の規定を確認しましょう。</li>
+      <li>2026年4月からは、社会保険の扶養（130万円など）を<strong>労働条件通知書などに書かれた賃金</strong>で判定する方法が始まりました。契約上の年収が基準より少なく、ほかの収入がなければ、残業などで一時的に超えても原則は扶養に入れます。</li>
     </ul>
 
     <h2>注意点</h2>
@@ -66,6 +68,7 @@ permalink: /tools/nenshu-kabe/
       <li>税制は毎年のように改正されます。最終的には勤務先や税務署・お住まいの自治体で確認してください。</li>
     </ul>
     <p class="updated">最終更新：2026年12月22日</p>
+    <p class="note">参考（公式の情報）：<a href="https://www.nenkin.go.jp/oshirase/taisetu/jigyosho/2026/202610/100104.html" target="_blank" rel="noopener">日本年金機構「短時間労働者に係る賃金要件が撤廃されました」</a>、<a href="https://www.nenkin.go.jp/oshirase/taisetu/jigyosho/2026/202605/0501.html" target="_blank" rel="noopener">日本年金機構「労働契約内容による年間収入での被扶養者の認定」</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1191.htm" target="_blank" rel="noopener">国税庁 No.1191 配偶者控除</a></p>
   </div>
   {% include related-tools.html %}
 </article>
@@ -82,7 +85,7 @@ permalink: /tools/nenshu-kabe/
     var out = [];
 
     if (ten20) out.push(item('warn', '週20時間以上なので、勤務先の社会保険に加入する可能性があります（会社の規模などの条件あり）。'));
-    var shaho = who === 'student' ? 150 : 130;
+    var shaho = $('age60').checked && who !== 'student' ? 180 : who === 'student' ? 150 : 130;
     out.push(v >= shaho
       ? item('over', '社会保険の扶養（' + shaho + '万円）を超えています。自分で社会保険に加入する必要があります。')
       : item('ok', '社会保険の扶養（' + shaho + '万円）の範囲内です' + (shaho - v <= 10 ? '（あと' + Math.round((shaho - v) * 10) / 10 + '万円）' : '') + '。'));

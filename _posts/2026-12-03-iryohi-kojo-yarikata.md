@@ -9,6 +9,7 @@ thumb_icon: "medical"
 thumb_sub: "2026年分の確定申告"
 image: /assets/images/thumbs/iryohi-kojo-yarikata.png
 thumb: /assets/images/thumbs/iryohi-kojo-yarikata-sq.png
+last_modified_at: 2026-12-22
 ---
 {%- assign aff = site.affiliate -%}
 {%- assign rakuten_search = "https://search.rakuten.co.jp/search/mall/%E3%82%BB%E3%83%AB%E3%83%95%E3%83%A1%E3%83%87%E3%82%A3%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E7%A8%8E%E5%88%B6%E5%AF%BE%E8%B1%A1/" -%}
@@ -18,7 +19,7 @@ thumb: /assets/images/thumbs/iryohi-kojo-yarikata-sq.png
   {%- assign rakuten_link = rakuten_search -%}
 {%- endif -%}
 
-**「今年は病院代がかさんだけど、医療費控除って自分も使えるの？」と迷っていませんか？**
+**「2026年は病院代がかさんだけど、医療費控除って自分も使えるの？」と迷っていませんか？**
 
 結論から書くと、**家族全員の医療費の合計が10万円を超えた人**は、確定申告をすると税金が戻ってきます。所得が200万円未満の人は、10万円を超えていなくても対象になることがあります。
 
@@ -107,7 +108,7 @@ thumb: /assets/images/thumbs/iryohi-kojo-yarikata-sq.png
 ### いつまでに出す？
 2026年分の確定申告の期間は、**2027年2月16日（火）〜3月15日（月）**です。税金が戻ってくるだけの申告（還付申告）なら、**2027年1月から**出せます。
 
-出し忘れても、**5年前の分まではさかのぼって申告**できます。
+出し忘れても、還付申告は**翌年の1月1日から5年間**出せます。2021年分は**2026年12月31日まで**です。
 
 ## ふるさと納税をしている人は注意
 
@@ -121,7 +122,7 @@ thumb: /assets/images/thumbs/iryohi-kojo-yarikata-sq.png
 - 市販薬が多い年は、**セルフメディケーション税制**と比べる
 - 還付申告は**2027年1月から**出せる。マイナポータル連携を使えば入力もかんたん
 
-年が明けて医療費のお知らせが届く前に、今年の領収書を1つの袋にまとめておくだけでも、申告がぐっと楽になります。
+年が明けて医療費のお知らせが届く前に、2026年の領収書を1つの袋にまとめておくだけでも、申告がぐっと楽になります。
 
 <p class="cta-inline"><a class="btn" href="{{ '/tools/iryohi/' | relative_url }}">医療費控除シミュレーターで計算する</a></p>
 

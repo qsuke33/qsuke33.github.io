@@ -4,7 +4,7 @@
  *
  * 前提・出典（2026年11月時点）
  *  - 所得税：令和8年度税制改正（基礎控除 最大104万円、給与所得控除の最低保障74万円＝本則69万円＋令和8・9年分の特例5万円）
- *  - 住民税：基礎控除43万円。給与所得控除の最低保障は本則69万円で概算
+ *  - 住民税（令和9年度＝2026年分の所得）：基礎控除43万円。給与所得控除の最低保障74万円（令和9・10年度分の特例5万円を含む）
  *  - 社会保険（令和8年度・本人負担）：協会けんぽ平均 健康保険9.90%の半分、介護1.62%の半分（40〜64歳）、
  *    子ども・子育て支援金0.23%の半分、厚生年金18.3%の半分、雇用保険（一般の事業）0.50%
  */
@@ -76,14 +76,17 @@
   /*
    * o: { salary, shaho, other, spouse(bool), dg, ds, dol, dot }
    *   dg: 一般扶養 ds: 特定扶養(19〜22歳) dol: 同居老親等 dot: その他の老人扶養
+   *   child23: 23歳未満の扶養親族がいる（年収850万円超のとき所得金額調整控除。国税庁No.1411）
    *   extra: 給与以外の所得（副業の雑所得・事業所得など。売上−経費の額）
    */
   function taxes(o) {
     var salary = o.salary, shaho = o.shaho, other = o.other || 0;
     var dg = o.dg || 0, ds = o.ds || 0, dol = o.dol || 0, dot = o.dot || 0;
     var extra = o.extra || 0;
-    var gT = Math.max(0, salary - kyuyoKojo(salary, 740000)) + extra;
-    var gJ = Math.max(0, salary - kyuyoKojo(salary, 690000)) + extra;
+    var chosei = (o.child23 || ds > 0) && salary > 8500000
+      ? Math.ceil((Math.min(salary, 10000000) - 8500000) * 0.1) : 0;
+    var gT = Math.max(0, salary - kyuyoKojo(salary, 740000) - chosei) + extra;
+    var gJ = Math.max(0, salary - kyuyoKojo(salary, 740000) - chosei) + extra;
     var sp = o.spouse ? haigusha(gJ) : [0, 0, 0];
     var depT = dg * 380000 + ds * 630000 + dol * 580000 + dot * 480000;
     var depJ = dg * 330000 + ds * 450000 + dol * 450000 + dot * 380000;
