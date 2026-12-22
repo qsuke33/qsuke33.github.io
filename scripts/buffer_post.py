@@ -75,11 +75,11 @@ def main():
         sys.exit("280 を超えています。短くしてください")
     if len(re.findall(r"#\S+", tt)) > 1:
         sys.exit("Threads 用の本文はハッシュタグを1つにしてください（--threads で別の本文を渡す）")
-    if a.image and not wait_live(a.image):
-        sys.exit("画像が公開されていません: " + a.image)
     if a.dry:
         print("確認のみ（投稿していません）")
         return
+    if a.image and not wait_live(a.image):
+        sys.exit("画像が公開されていません: " + a.image)
     print("X:", post(X_CH, xt, a.image, a.alt, a.at))
     print("Threads:", post(THREADS_CH, tt, a.image, a.alt, a.at))
 
