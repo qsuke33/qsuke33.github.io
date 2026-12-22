@@ -3,7 +3,7 @@
 - url: /tools/tedori/
   icon: wallet
   name: 手取り計算シミュレーター
-  summary: 年収（額面）から手取りを計算。年収200万〜1500万円の早見表つき
+  summary: 年収（額面）から手取りを計算。年収200万〜2000万円の早見表つき
 - url: /tools/fukugyo/
   icon: laptop
   name: 副業の税金シミュレーター
