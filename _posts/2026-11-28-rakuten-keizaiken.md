@@ -57,6 +57,8 @@ description: "年収400万円台で資産4,000万円を貯めた会社員の楽�
 
 <div class="point"><p><span class="point-ttl">ポイント</span>スマホと光回線は、どうせ毎月払う固定費です（<a href="{{ '/rakuten-mobile/' | relative_url }}">楽天モバイルにするといくら安くなるか計算する</a>）。それを楽天にまとめるだけで、<strong>SPUの大きな部分（+6倍）が埋まります</strong>。</p></div>
 
+{% include offers.html key="rakuten_card" title="楽天市場で+2倍になる楽天カード" %}
+
 逆に、旅行・ファッション・美容など、**ふだん使わないサービスをSPUのためだけに使うことはしていません**。
 
 ## 大きな買い物は「お買い物マラソン」と「5と0のつく日」にまとめる
@@ -131,6 +133,8 @@ description: "年収400万円台で資産4,000万円を貯めた会社員の楽�
 - **ポイントのために無理な買い物をしない**。これが一番大事です。
 
 <p class="cta-inline"><a class="btn btn-rakuten" href="{{ '/rakuten-mobile/' | relative_url }}">楽天モバイルでいくら安くなるか計算する（紹介で13,000ポイント）</a></p>
+
+{% include offers.html key="rakuten_card" title="楽天経済圏を始めるなら、まず楽天カード" %}
 
 浮いたお金を投資に回すなら、まず自分の手取りと、いくら回せるかを把握するところからです。
 

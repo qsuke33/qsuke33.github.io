@@ -10,25 +10,29 @@ thumb_icon: "card"
 thumb_sub: "還元率で比べる"
 image: /assets/images/thumbs/nenkaihi-muryo-card.png
 thumb: /assets/images/thumbs/nenkaihi-muryo-card-sq.png
+last_modified_at: 2026-12-22
 ---
 
 <p class="note">#アフィリエイト広告</p>
 
 **「年会費がかからないカードを1枚持ちたいけど、種類が多すぎて選べない」と思っていませんか？**
 
-結論から書くと、選び方は**「ふだんの買い物でいちばん多い使い方」**で決めるのが簡単です。どこでも同じように得をしたいなら**リクルートカード**、39歳以下でAmazonやコンビニをよく使うなら**JCB カード W**、マルイや優待店・旅行で使うなら**エポスカード**が合います。
+結論から書くと、選び方は**「ふだんの買い物でいちばん多い使い方」**で決めるのが簡単です。どこでも同じように得をしたいなら**リクルートカード**、39歳以下でAmazonやコンビニをよく使うなら**JCB カード W**、マルイや優待店・旅行で使うなら**エポスカード**が合います。楽天市場でよく買い物をする人は、私もふだん使っている**楽天カード**が有力です。
 
 <div class="summary" markdown="1">
 <p class="summary-ttl">この記事のポイント</p>
 
-- 3枚とも**年会費は永年無料**（各社の公式サイトで確認）
+- 下の表で比べる3枚は、どれも**年会費が永年無料**（各社の公式サイトで確認）
 - 基本の還元率は**リクルートカード1.2%**、**JCB カード W 1.0%**、**エポスカード0.5%**（200円で1ポイント）
 - JCB カード Wは**18〜39歳**しか申し込めないが、**40歳以降も年会費は無料のまま**
 - エポスカードは**優待店と海外旅行保険**（旅行代金などをカードで払うと付く）が強み
+- **楽天カード**も年会費は永年無料。楽天市場の買い物で**ポイントが+2倍**（SPU）
 </div>
 
 {% include offers.html key="card_free" title="年会費無料のカードを申し込むなら" %}
 <!-- 広告の場所（前半）：NAINS のエポスカード・JCB・リクルートカードが承認されたら、_data/offers.yml の card_free に入れる -->
+
+{% include offers.html key="rakuten_card" title="楽天市場でよく買うなら、楽天カード" %}
 
 ## 3枚の違いを表で比べる
 
@@ -90,6 +94,7 @@ JCB カード Wは、**18〜39歳の人だけが申し込めるカード**です
 1. **どこで使っても得をしたい・固定費をまとめたい**：リクルートカード（1.2%）
 2. **39歳以下で、Amazonやコンビニ・スタバをよく使う**：JCB カード W
 3. **マルイや優待店で買い物する・海外旅行にも使いたい**：エポスカード
+4. **楽天市場でよく買い物をする**：楽天カード（楽天市場でカード払いにすると+2倍。通常分+1倍、特典分+1倍で、特典分は月1,000ポイントまで）
 
 迷ったら、**いちばん支払いが多いところ**で比べてください。年会費がかからないので、**使い方の違う2枚を持って、店によって使い分ける**のもありです。
 
@@ -98,7 +103,7 @@ JCB カード Wは、**18〜39歳の人だけが申し込めるカード**です
 ## まとめ：年会費無料なら、使い方に合う1枚を
 
 - 3枚とも**年会費永年無料**。持っているだけでお金がかかることはない
-- 還元率なら**リクルートカード**、39歳以下なら**JCB カード W**、優待と旅行なら**エポスカード**
+- 還元率なら**リクルートカード**、39歳以下なら**JCB カード W**、優待と旅行なら**エポスカード**、楽天市場なら**楽天カード**
 - ポイントの**使い道**まで考えると、ためたポイントを無駄にしない
 
 カードを替えるだけで、**同じ買い物でもらえるポイントが増えます**。まずは、ふだんいちばんお金を使っている店に合う1枚から始めてみてください。
@@ -106,6 +111,8 @@ JCB カード Wは、**18〜39歳の人だけが申し込めるカード**です
 {% include offers.html key="card_free" title="年会費無料のカードを申し込むなら" %}
 <!-- 広告の場所（最後）：上と同じ card_free -->
 
+{% include offers.html key="rakuten_card" title="楽天市場でよく買うなら、楽天カード" %}
+
 <p class="note">※ 年会費・還元率・申込条件は2026年12月18日に各社の公式サイトで確かめたものです。キャンペーンの内容は含めていません。最新の条件は、各社の公式サイトでご確認ください。</p>
 
-<p class="note">参考（公式の情報）：<a href="https://recruit-card.jp/" target="_blank" rel="noopener">リクルートカード</a>・<a href="https://recruit-card.jp/point/" target="_blank" rel="noopener">リクルートカード ポイントを貯める・使う</a>／<a href="https://www.jcb.co.jp/promotion/ordercard/w/index.html" target="_blank" rel="noopener">JCB カード W（JCB公式）</a>／<a href="https://www.eposcard.co.jp/index.html" target="_blank" rel="noopener">エポスカード</a>・<a href="https://www.eposcard.co.jp/epospoint/index.html" target="_blank" rel="noopener">エポスポイントについて</a>・<a href="https://faq.eposcard.co.jp/faq/show/4277?category_id=57&site_domain=default" target="_blank" rel="noopener">エポスカード FAQ（海外旅行傷害保険）</a></p>
+<p class="note">参考（公式の情報）：<a href="https://recruit-card.jp/" target="_blank" rel="noopener">リクルートカード</a>・<a href="https://recruit-card.jp/point/" target="_blank" rel="noopener">リクルートカード ポイントを貯める・使う</a>／<a href="https://www.jcb.co.jp/promotion/ordercard/w/index.html" target="_blank" rel="noopener">JCB カード W（JCB公式）</a>／<a href="https://www.eposcard.co.jp/index.html" target="_blank" rel="noopener">エポスカード</a>・<a href="https://www.eposcard.co.jp/epospoint/index.html" target="_blank" rel="noopener">エポスポイントについて</a>・<a href="https://faq.eposcard.co.jp/faq/show/4277?category_id=57&site_domain=default" target="_blank" rel="noopener">エポスカード FAQ（海外旅行傷害保険）</a>／<a href="https://event.rakuten.co.jp/campaign/point-up/everyday/point/" target="_blank" rel="noopener">楽天市場 SPU（楽天カードの+2倍）</a></p>

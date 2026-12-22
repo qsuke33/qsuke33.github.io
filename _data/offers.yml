@@ -6,6 +6,7 @@
 #  url:   A8.net の「広告リンク作成」で取得したリンクの href の URL
 #  pixel: 同じく広告リンクに含まれる 1x1 の計測用画像の src（あれば）
 #  note:  ボタンの下に出す一言（任意）
+#  banner / banner_w / banner_h / banner_alt: 公式のバナー画像（任意。画像は加工しない）
 # =============================================================
 ideco:
   - name: "松井証券ではじめるiDeCo"
@@ -22,6 +23,17 @@ loan:
     badge: "無料"
     url: "https://px.a8.net/svt/ejp?a8mat=4BGV5Z+8P60Z6+3SUE+601S2"
     pixel: "https://www11.a8.net/0.gif?a8mat=4BGV5Z+8P60Z6+3SUE+601S2"
+# 楽天カード（楽天アフィリエイト。2026-12-22 オーナーが専用ページで作ったリンク。発行1件 1,500円分の楽天キャッシュ）
+# 成果になるのはこのリンクだけ。入会特典のポイント数は変わるので、文章には書かず公式バナーに任せる
+rakuten_card:
+  - name: "楽天カードを公式サイトで見る"
+    badge: "年会費永年無料"
+    url: "https://hb.afl.rakuten.co.jp/hsc/5b523b4b.1fefda17.5b5236cb.33694431/?link_type=pict&ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJwaWN0IiwiY29sIjoxLCJjYXQiOiIxIiwiYmFuIjozNzM0MjcsImFtcCI6ZmFsc2V9"
+    banner: "https://hbb.afl.rakuten.co.jp/hsb/5b523b4b.1fefda17.5b5236cb.33694431/?me_id=2101008&me_adv_id=373427&t=pict"
+    banner_w: 300
+    banner_h: 250
+    banner_alt: "楽天カードの新規入会特典の案内（条件あり）"
+    note: "入会特典には条件があります。最新の内容は、リンク先の公式サイトで確認してください"
 tedori: []
 nenshu-kabe: []
 # --- NAINS AFFILIATE（旧バリューコマース）。2026-12-18 申請、承認待ち。承認されたらここに入れると記事に自動で出る ---
