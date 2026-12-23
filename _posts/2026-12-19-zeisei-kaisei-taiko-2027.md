@@ -86,8 +86,6 @@ NISAは、商品のラインナップに関わる見直しです。
 
 <p class="cta-inline"><a class="btn" href="{{ '/tools/ideco/' | relative_url }}">iDeCoの節税額を計算する</a></p>
 
-{% include offers.html key="ideco" title="これからiDeCoを始めるなら" %}
-
 ## 住宅：親からの住宅資金の贈与は非課税が3年延長
 
 親や祖父母から家を買うお金をもらったときに贈与税がかからない特例は、**適用期限が3年延長**されます。大綱には、**子育て世帯・若い夫婦**の非課税の上限が、次のように書かれています。
@@ -167,5 +165,7 @@ NISAは、商品のラインナップに関わる見直しです。
 今回の大綱は、会社員の手取りが大きく変わる内容ではありませんでした。新しい減税の多くは**2028年から**です。
 
 だからこそ2027年は、すでにある制度を使い切るのが近道です。[NISA]({{ '/posts/2026/12/07/nisa-sbi-rakuten/' | relative_url }})と[iDeCo]({{ '/tools/ideco/' | relative_url }})の積み立て、[ふるさと納税]({{ '/posts/2026/12/05/furusato-nenmatsu/' | relative_url }})、[医療費控除]({{ '/posts/2026/12/03/iryohi-kojo-yarikata/' | relative_url }})など、**知っている人だけが得をする制度**から順に確かめていきましょう。
+
+{% include offers.html key="ideco" title="これからiDeCoを始めるなら" %}
 
 <p class="note">参考（公式の情報）：<a href="https://www.jimin.jp/news/policy/214884.html" target="_blank" rel="noopener">自由民主党「令和9年度税制改正大綱」</a>（大綱本文PDF：令和8年12月18日 自由民主党・日本維新の会）、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1135.htm" target="_blank" rel="noopener">国税庁 No.1135 小規模企業共済等掛金控除</a>。閣議決定後に財務省の資料が公表されたら、内容を確かめて更新します。</p>

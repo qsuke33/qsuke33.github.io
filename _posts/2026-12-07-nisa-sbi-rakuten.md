@@ -183,6 +183,8 @@ iDeCoも、**どちらも運営管理手数料は0円**です（国民年金基�
 
 <p class="cta-inline"><a class="btn" href="{{ '/tools/fire/' | relative_url }}">FIREシミュレーターで計算する</a></p>
 
+{% include offers.html key="rakuten_card" title="楽天経済圏で楽天証券を使うなら、楽天カード" %}
+
 - [年収400万円台の会社員が、資産4,000万円になるまでにやったこと]({{ '/posts/2026/11/27/shisan-4000man/' | relative_url }})
 - [住宅ローンは繰上返済より投資？フルローンで積み立てを続けた実例]({{ '/posts/2026/12/07/jutaku-loan-full-loan-toushi/' | relative_url }})
 
