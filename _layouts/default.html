@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
-  {%- comment -%} 記事・ツールなどは <title> を記事名だけにする（長いサイト名が付くと検索結果で途中で切れるため）。トップだけサイト名つき {%- endcomment -%}
+  {%- comment -%} 記事・ツールなどは <title> を記事名だけにする（長いサイト名が付くと検索結果で途中で切れるため）。トップだけサイト名つき。seo_title があれば <title> だけそれにする（見出しやメニューは短いまま、検索結果には探される言葉を出す） {%- endcomment -%}
   {%- if page.title and page.url != "/" %}
-  <title>{{ page.title | escape_once }}</title>
+  <title>{{ page.seo_title | default: page.title | escape_once }}</title>
   {% seo title=false %}
   {%- else %}
   {% seo %}

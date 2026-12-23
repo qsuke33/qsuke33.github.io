@@ -1,0 +1,35 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+{%- comment -%}
+  AI検索・AIアシスタント向けのサイト案内（llms.txt の書式）。記事・ツールの追加は自動で反映される。
+  2026-12-23 追加（オーナー方針「AI検索対策も随時検討・試行錯誤」）。
+{%- endcomment -%}
+# {{ site.title }}
+
+> {{ site.description }}。運営者は qsuke33（就職氷河期世代、地方の零細企業に勤める年収400万円台の会社員。S&P500中心のインデックス投資で資産約4,000万円。FPなどの資格はありません）。制度・数字は国税庁・金融庁などの公式情報で確かめて書いています。
+
+- 運営者のプロフィール: {{ '/profile/' | absolute_url }}
+- 計算はすべてブラウザの中で行い、入力内容は送信しません。
+
+## 計算ツール（2026年・令和8年の制度に対応、無料）
+{% for t in site.data.tools %}
+- [{{ t.name }}]({{ t.url | absolute_url }}): {{ t.summary }}
+{%- endfor %}
+- [楽天モバイル 料金シミュレーター]({{ '/rakuten-mobile/' | absolute_url }}): 今のスマホ代から、乗り換えた場合に年間いくら安くなるかを計算
+
+## お金の記事
+{% for tp in site.data.topics %}
+{%- assign posts = site.posts | where: "topic", tp.key %}
+### {{ tp.name }}
+{% for p in posts %}
+- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description | strip_newlines | truncate: 120 }}
+{%- endfor %}
+{% endfor %}
+## 買ってよかったもの（実際に買った商品のレビュー。写真は自分で撮影）
+{% assign reviews = site.posts | where_exp: "p", "p.section != 'money'" %}
+{%- for p in reviews %}
+- [{{ p.title }}]({{ p.url | absolute_url }})
+{%- endfor %}
