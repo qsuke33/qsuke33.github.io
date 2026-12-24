@@ -62,10 +62,10 @@ NISAの枠は1年ごとです。2027年は、新しく**つみたて投資枠120
 <div class="bars">
 <p class="bars-ttl">2027年に使えるつみたて投資枠（年120万円まで）</p>
 <div class="bar"><span>月10万円</span><span class="bar-track"><span class="bar-fill" style="width:100%">120万円</span></span></div>
-<div class="bar"><span>2月に増額</span><span class="bar-track"><span class="bar-fill alt" style="width:96%">115万円</span></span></div>
-<div class="bar"><span>2月に開始</span><span class="bar-track"><span class="bar-fill alt" style="width:92%">110万円</span></span></div>
+<div class="bar"><span>2月増額</span><span class="bar-track"><span class="bar-fill alt" style="width:96%">115万円</span></span></div>
+<div class="bar"><span>2月開始</span><span class="bar-track"><span class="bar-fill alt" style="width:92%">110万円</span></span></div>
 <div class="bar"><span>月5万円</span><span class="bar-track"><span class="bar-fill alt" style="width:50%">60万円</span></span></div>
-<p class="bars-note">毎月1回、12月分まで積み立てた合計。「2月に増額」は1月5万円・2月から月10万円、「2月に開始」は2月から月10万円の場合です</p>
+<p class="bars-note">毎月1回、12月分まで積み立てた合計。「2月増額」は1月5万円・2月から月10万円、「2月開始」は2月から月10万円の場合です</p>
 </div>
 
 もちろん、枠を全部使う必要はありません。生活費や、数年以内に使う予定のお金は預金に残し、**続けられる金額**にしておきましょう。
@@ -98,12 +98,13 @@ SBI証券も楽天証券も、投資信託の積立を**月10万円まで**ク�
 
 S&P500や全世界株式のような、低コストのファンドを積み立てたときの率です。
 
-| カード | ポイントの率 | 条件 | 月10万円なら |
-|---|---|---|---|
-| 楽天カード | 0.5% | 年間利用額の条件なし | 月500ポイント |
-| 楽天ゴールドカード | 0.75% | 同上 | 月750ポイント |
-| 三井住友カード（NL） | 0.5% | 年間10万円以上の利用 | 月500ポイント |
-| 三井住友カード ゴールド（NL） | 0.75%／1% | 年間10万円以上／100万円以上の利用 | 月750／1,000ポイント |
+| カード | 率（月10万円なら） | 年間の利用額の条件 |
+|---|---|---|
+| 楽天カード | 0.5%（月500pt） | なし |
+| 楽天ゴールドカード | 0.75%（月750pt） | なし |
+| 三井住友カード（NL） | 0.5%（月500pt） | 10万円以上 |
+| 三井住友カード ゴールド（NL） | 0.75%（月750pt） | 10万円以上 |
+| 同上 | 1%（月1,000pt） | 100万円以上 |
 
 - 楽天カードの0.5%は、代行手数料が年0.4%（税込）未満のファンドの率です。0.4%以上のファンドは1%になります
 - 三井住友カードの2枚は、年間の利用額が10万円に届かないと**0%**です。**積立の額は、この利用額に入りません**（入会した最初の年は別の扱いがあります）
