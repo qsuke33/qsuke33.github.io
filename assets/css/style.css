@@ -15,25 +15,27 @@ img { max-width: 100%; height: auto; }
 .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px; }
 
 /* ヘッダー：ゲームサイト PRELOAD と同じ見せ方（スマホはアイコンの下に文字で横1段）。スクロールしても上に残る。スマホは計算ツールの入力欄が狭くならないよう、メニューの段だけ残す */
-html { scroll-padding-top: 90px; }
+html { scroll-padding-top: 84px; }
 .site-header { position: sticky; top: 0; z-index: 20; background: var(--bg); border-bottom: 1px solid var(--line); }
-.site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 16px; padding-top: 10px; }
+.site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 16px; padding-top: 8px; }
 .site-title { font-weight: 800; font-size: 1.1rem; line-height: 1.4; color: var(--fg); text-decoration: none; }
-.site-pr { display: flex; align-items: center; gap: 6px; margin: 0; font-size: .72rem; line-height: 1.4; color: var(--muted); white-space: nowrap; }
-.site-pr span { padding: 0 5px; border: 1px solid currentColor; border-radius: 3px; font-size: .65rem; font-weight: 700; }
-.site-nav { display: flex; flex-basis: 100%; gap: 24px; margin-top: 4px; }
+/* 広告の案内：線のすぐ下の右端に小さく（本文の上の余白に置くので高さは増えない） */
+.site-pr { height: 0; }
+.site-pr p { display: flex; justify-content: flex-end; align-items: center; gap: 4px; margin: 0; padding-top: 4px; font-size: 10px; line-height: 14px; color: var(--muted); white-space: nowrap; }
+.site-pr span { padding: 0 3px; border: 1px solid currentColor; border-radius: 2px; font-size: 8px; line-height: 10px; font-weight: 700; }
+.site-nav { display: flex; flex-basis: 100%; gap: 24px; margin-top: 0; }
 .site-nav a { display: flex; align-items: center; gap: 5px; padding: 6px 0 8px; border-bottom: 2px solid transparent; font-size: .9rem; line-height: 1.4; color: var(--muted); text-decoration: none; white-space: nowrap; }
 .site-nav a:hover { color: var(--fg); }
 .site-nav a.on { color: var(--fg); font-weight: 700; border-bottom-color: var(--accent); }
 .nav-ic { width: 1.15em; height: 1.15em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 @media (max-width: 600px) {
-  html { scroll-padding-top: 66px; }
-  .site-header { top: -48px; }
-  .site-header .wrap { padding-top: 8px; }
-  .site-title { flex-basis: 100%; font-size: clamp(.9rem, 4.4vw, 1.1rem); white-space: nowrap; }
-  .site-nav { justify-content: space-between; gap: 4px; margin-top: 2px; }
-  .site-nav a { flex: 1 1 auto; flex-direction: column; gap: 1px; padding: 5px 0 6px; font-size: .72rem; }
-  .nav-ic { width: 20px; height: 20px; stroke-width: 1.6; }
+  html { scroll-padding-top: 62px; }
+  .site-header { top: -28px; }
+  .site-header .wrap { padding-top: 6px; }
+  .site-title { flex-basis: 100%; font-size: clamp(.88rem, 4vw, 1rem); white-space: nowrap; }
+  .site-nav { justify-content: space-between; gap: 4px; }
+  .site-nav a { flex: 1 1 auto; flex-direction: column; gap: 0; padding: 3px 0 4px; font-size: .69rem; }
+  .nav-ic { width: 19px; height: 19px; stroke-width: 1.6; }
 }
 @media (max-width: 350px) {
   .site-nav a { font-size: .66rem; }
