@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="844" height="900"><foreignObject width="844" height="900"><div xmlns="http://www.w3.org/1999/xhtml" class="g"><style>@scope (.p0){:scope {
+<svg xmlns="http://www.w3.org/2000/svg" width="844" height="930"><foreignObject width="844" height="930"><div xmlns="http://www.w3.org/1999/xhtml" class="g"><style>@scope (.p0){:scope {
   --bg: #fafaf7; --fg: #222; --muted: #6b6b6b; --line: #e4e2dc;
   --card: #fff; --accent: #2f6f5e; --pr-bg: #fff4d6; --pr-fg: #7a5200;
   --amazon: #ff9900; --rakuten: #bf0000;
@@ -397,7 +397,7 @@ img { max-width: 100%; height: auto; }
 .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px; }
 
 
-:scope { scroll-padding-top: 104px; }
+:scope { scroll-padding-top: 90px; }
 .site-header { position: sticky; top: 0; z-index: 20; background: rgba(250,250,247,.96); border-bottom: 1px solid var(--line); }
 .site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 16px; padding-top: 10px; }
 .site-title { font-weight: 800; font-size: 1.1rem; line-height: 1.4; color: var(--fg); text-decoration: none; }
@@ -409,11 +409,14 @@ img { max-width: 100%; height: auto; }
 .site-nav a.on { color: var(--fg); font-weight: 700; border-bottom-color: var(--accent); }
 .nav-ic { width: 1.15em; height: 1.15em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
+  html { scroll-padding-top: 66px; }
+  .site-header { top: -48px; }
   .site-header .wrap { padding-top: 8px; }
   .site-title { flex-basis: 100%; font-size: clamp(.9rem, 17.688px, 1.1rem); white-space: nowrap; }
   .site-nav { justify-content: space-between; gap: 4px; margin-top: 2px; }
   .site-nav a { flex: 1 1 auto; flex-direction: column; gap: 1px; padding: 5px 0 6px; font-size: .72rem; }
   .nav-ic { width: 20px; height: 20px; stroke-width: 1.6; }
+
 
 
 main.wrap { padding-top: 20px; padding-bottom: 40px; }
@@ -766,7 +769,396 @@ a.tag { color: var(--muted); text-decoration: none; }
 .deadline-links .btn-sub { background: var(--card); color: var(--accent); border: 1px solid var(--accent); }
 .deadline-more { font-size: .88rem; text-align: center; }
 }
-.g{display:flex;flex-wrap:wrap;align-content:flex-start;gap:18px 24px;padding:20px;height:100%;box-sizing:border-box;background:#dfe3e6;font-family:"Noto Sans JP",sans-serif}.l{margin:0 0 8px;font-size:22px;font-weight:700;color:#222;line-height:1.3}.f{overflow:hidden;border-radius:8px;box-shadow:0 1px 8px rgba(0,0,0,.2)}</style><div class="b"><p class="l">今（iPhoneの幅）</p><div class="f" style="width:804px;height:300px"><div style="width:402px;height:150px;overflow:hidden;transform:scale(2);transform-origin:0 0"><div class="p0" style="min-height:100%"><header class="site-header">
+@scope (.p2){:scope {
+  --bg: #fafaf7; --fg: #222; --muted: #6b6b6b; --line: #e4e2dc;
+  --card: #fff; --accent: #2f6f5e; --pr-bg: #fff4d6; --pr-fg: #7a5200;
+  --amazon: #ff9900; --rakuten: #bf0000;
+}
+* { box-sizing: border-box; }
+:scope { -webkit-text-size-adjust: 100%; }
+:scope {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+  font-size: 16px; line-height: 1.85; word-wrap: break-word;
+}
+a { color: var(--accent); }
+img { max-width: 100%; height: auto; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+
+
+:scope { scroll-padding-top: 90px; }
+.site-header { position: sticky; top: 0; z-index: 20; background: rgba(250,250,247,.96); border-bottom: 1px solid var(--line); }
+.site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 16px; padding-top: 10px; }
+.site-title { font-weight: 800; font-size: 1.1rem; line-height: 1.4; color: var(--fg); text-decoration: none; }
+.site-pr { display: flex; align-items: center; gap: 6px; margin: 0; font-size: .72rem; line-height: 1.4; color: var(--muted); white-space: nowrap; }
+.site-pr span { padding: 0 5px; border: 1px solid currentColor; border-radius: 3px; font-size: .65rem; font-weight: 700; }
+.site-nav { display: flex; flex-basis: 100%; gap: 24px; margin-top: 4px; }
+.site-nav a { display: flex; align-items: center; gap: 5px; padding: 6px 0 8px; border-bottom: 2px solid transparent; font-size: .9rem; line-height: 1.4; color: var(--muted); text-decoration: none; white-space: nowrap; }
+.site-nav a:hover { color: var(--fg); }
+.site-nav a.on { color: var(--fg); font-weight: 700; border-bottom-color: var(--accent); }
+.nav-ic { width: 1.15em; height: 1.15em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+  html { scroll-padding-top: 66px; }
+  .site-header { top: -48px; }
+  .site-header .wrap { padding-top: 8px; }
+  .site-title { flex-basis: 100%; font-size: clamp(.9rem, 17.688px, 1.1rem); white-space: nowrap; }
+  .site-nav { justify-content: space-between; gap: 4px; margin-top: 2px; }
+  .site-nav a { flex: 1 1 auto; flex-direction: column; gap: 1px; padding: 5px 0 6px; font-size: .72rem; }
+  .nav-ic { width: 20px; height: 20px; stroke-width: 1.6; }
+
+
+
+main.wrap { padding-top: 20px; padding-bottom: 40px; }
+.intro { color: var(--muted); font-size: .95rem; }
+
+.post-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.post-card a { display: flex; gap: 12px; padding: 12px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; color: var(--fg); text-decoration: none; }
+.post-card a:hover { border-color: var(--accent); }
+.post-card img, .post-card .noimage { flex: 0 0 96px; width: 96px; height: 96px; object-fit: cover; border-radius: 6px; background: #eee; }
+.post-card .noimage { display: flex; align-items: center; justify-content: center; font-size: .7rem; color: var(--muted); }
+.card-text { min-width: 0; flex: 1; display: flex; flex-direction: column; }
+.card-text .post-meta { margin-top: auto; display: flex; align-items: center; gap: 8px; }
+.card-text .post-meta .card-pr { margin-left: auto; flex: none; }
+.card-text .post-meta > span:first-child { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card-text h2 { font-size: 1rem; line-height: 1.5; margin: 2px 0 4px; }
+.card-pr { font-size: .65rem; color: var(--muted); border: 1px solid var(--line); padding: 0 5px; border-radius: 3px; }
+.post-meta { margin: 0; font-size: .8rem; color: var(--muted); }
+.post-meta .updated { margin-left: 4px; }
+.byline { margin: 2px 0 10px; font-size: .8rem; color: var(--muted); line-height: 1.6; }
+.byline a { font-weight: 700; }
+.tag { margin-left: 8px; padding: 0 8px; border: 1px solid var(--line); border-radius: 999px; }
+.empty { color: var(--muted); }
+
+
+.pr-label { margin: 0 0 10px; color: var(--muted); font-size: .8rem; line-height: 1.6; }
+.pr-label span { display: inline-block; margin-right: 6px; padding: 0 6px; border: 1px solid var(--muted); border-radius: 3px; font-size: .7rem; font-weight: 700; line-height: 1.5; }
+.post-title { font-size: 1.4rem; line-height: 1.5; margin: 0 0 6px; }
+.product-name { font-size: .95rem; }
+.post-body h2 { font-size: 1.15rem; margin-top: 2em; padding-bottom: 4px; border-bottom: 2px solid var(--line); }
+.post-body h3 { font-size: 1.05rem; margin-top: 1.6em; }
+.post-body img { display: block; margin: 16px auto; border-radius: 8px; }
+
+.buy-buttons { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0; }
+.btn { display: inline-block; flex: 1 1 140px; text-align: center; padding: 12px 16px; border-radius: 8px; background: var(--accent); color: #fff; font-weight: 700; text-decoration: none; }
+.btn-amazon { background: var(--amazon); color: #111; }
+.btn-rakuten { background: var(--rakuten); }
+
+.site-footer { border-top: 1px solid var(--line); background: var(--card); padding: 20px 0; font-size: .8rem; color: var(--muted); }
+.disclosure { margin: 0 0 12px; }
+.footer-nav a { margin-right: 12px; color: var(--muted); }
+.copyright { margin: 12px 0 0; }
+.tool-banner a { display: block; padding: 10px 12px; background: var(--card); border: 1px solid var(--accent); border-radius: 8px; font-weight: 700; text-decoration: none; }
+
+
+.tool-lead { font-size: .95rem; }
+.tool-form { display: grid; gap: 14px; margin: 20px 0; padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+.tool-form label { display: grid; gap: 4px; font-weight: 700; font-size: .95rem; }
+.tool-form label.check { display: flex; gap: 8px; align-items: flex-start; font-weight: 400; }
+.tool-form label.check input { margin-top: .45em; }
+.tool-form fieldset { border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px 12px; display: grid; gap: 8px; }
+.tool-form legend { font-weight: 700; font-size: .95rem; padding: 0 4px; }
+.tool-form fieldset label { font-weight: 400; grid-template-columns: 1fr auto; align-items: center; }
+.tool-form .field { display: inline-flex; align-items: center; gap: 6px; font-weight: 400; }
+.tool-form input[type=number] { width: 9em; max-width: 100%; padding: 8px 10px; font-size: 1rem; border: 1px solid var(--line); border-radius: 6px; background: #fff; color: var(--fg); }
+.tool-form fieldset input[type=number] { width: 4.5em; }
+.tool-form small { font-weight: 400; color: var(--muted); font-size: .8rem; line-height: 1.6; }
+.tool-result { margin: 20px 0; padding: 20px 16px; background: var(--card); border: 2px solid var(--accent); border-radius: 10px; text-align: center; }
+.result-label { margin: 0; color: var(--muted); font-size: .9rem; }
+.result-value { margin: 0; font-size: 2.2rem; font-weight: 700; color: var(--accent); line-height: 1.4; }
+.result-value .unit { font-size: 1rem; margin-left: 4px; }
+.result-note { font-size: .85rem; color: var(--muted); margin: 4px 0 16px; }
+.tool-result .btn { display: block; max-width: 360px; margin: 0 auto; }
+.breakdown { text-align: left; margin-top: 16px; font-size: .85rem; }
+.breakdown summary { cursor: pointer; color: var(--accent); }
+.breakdown table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+.breakdown td { padding: 4px 0; border-bottom: 1px solid var(--line); }
+.breakdown td:last-child { text-align: right; white-space: nowrap; padding-left: 8px; }
+.formula { padding: 10px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; font-size: .9rem; }
+.updated { color: var(--muted); font-size: .8rem; }
+.result-table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: .88rem; text-align: left; }
+.result-table td { padding: 6px 0; border-bottom: 1px solid var(--line); }
+.result-table td:last-child { text-align: right; white-space: nowrap; padding-left: 8px; }
+.result-table tr:last-child td { font-weight: 700; border-bottom: 0; }
+.tool-list { list-style: none; padding: 0; display: grid; gap: 12px; }
+.tool-list a { display: block; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; color: var(--fg); text-decoration: none; }
+.tool-list a:hover { border-color: var(--accent); }
+.tool-list strong { display: block; color: var(--accent); }
+.tool-list span { font-size: .85rem; color: var(--muted); }
+.tool-form select { width: 100%; max-width: 360px; padding: 8px 10px; font-size: 1rem; border: 1px solid var(--line); border-radius: 6px; background: #fff; color: var(--fg); font-weight: 400; }
+.verdicts { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; text-align: left; }
+.verdicts li { padding: 10px 12px; border-radius: 8px; font-size: .9rem; line-height: 1.6; background: #eef6f2; }
+.verdicts li.v-over { background: #fdecea; }
+.verdicts li.v-warn { background: var(--pr-bg); }
+.v-mark { display: inline-block; margin-right: 8px; padding: 0 8px; border-radius: 999px; font-size: .75rem; font-weight: 700; background: var(--accent); color: #fff; }
+.v-over .v-mark { background: #b3261e; }
+.v-warn .v-mark { background: var(--pr-fg); }
+.table-scroll { overflow-x: auto; }
+.kabe-table { width: 100%; border-collapse: collapse; font-size: .88rem; line-height: 1.6; }
+.kabe-table th, .kabe-table td { padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: top; text-align: left; }
+.kabe-table th { background: var(--card); }
+.kabe-table td:first-child { white-space: nowrap; }
+.kabe-table td:last-child { white-space: nowrap; color: var(--muted); }
+.crumbs { font-size: .8rem; color: var(--muted); margin-bottom: 8px; }
+.crumbs a { color: var(--muted); }
+.related-tools, .related-posts { margin-top: 32px; }
+.related-tools h2, .related-posts h2 { font-size: 1.1rem; }
+.offers { margin: 20px 0; }
+.offers h2 { font-size: 1.05rem; margin: 0 0 8px; }
+.offer { margin-bottom: 12px; text-align: center; }
+.offer .btn { display: block; max-width: 360px; margin: 0 auto; }
+.offer-note { margin: 4px 0 0; font-size: .8rem; color: var(--muted); }
+.section-title { font-size: 1.1rem; margin: 24px 0 12px; }
+
+.hero { margin: 4px 0 8px; padding: 22px 18px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+.hero h1 { margin: 0 0 8px; font-size: 1.45rem; line-height: 1.45; letter-spacing: .01em; }
+.hero p { margin: 0 0 14px; color: var(--muted); font-size: .95rem; }
+.trust { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: .85rem; }
+.trust li { display: flex; align-items: center; gap: 8px; }
+.trust .icon { width: 20px; height: 20px; color: var(--accent); flex: 0 0 auto; }
+.tool-list a { display: flex; gap: 14px; align-items: center; }
+.tool-list .tool-icon { flex: 0 0 44px; width: 44px; height: 44px; border-radius: 10px; background: #eef6f2; color: var(--accent); display: flex; align-items: center; justify-content: center; }
+.tool-list .tool-text { font-size: 1rem; color: var(--fg); min-width: 0; display: block; }
+.owner { display: block; margin: 12px 0 0; padding: 16px 18px; background: #eef6f2; border: 1px solid #cfe3da; border-radius: 14px; color: var(--fg); text-decoration: none; }
+.owner strong { display: block; font-size: 1rem; line-height: 1.6; margin: 2px 0 6px; }
+.owner-label { font-size: .75rem; font-weight: 700; color: var(--accent); }
+.owner-more { font-size: .85rem; color: var(--accent); font-weight: 700; }
+.caption { margin: -8px 0 16px; font-size: .8rem; color: var(--muted); text-align: center; }
+.note { font-size: .8rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 12px; margin-top: 32px; }
+.post-body table { width: 100%; border-collapse: collapse; font-size: .9rem; margin: 12px 0; }
+.post-body th, .post-body td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: left; }
+.post-body td:nth-child(n+2), .post-body th:nth-child(n+2) { text-align: right; }
+
+.lp-hero { margin: 8px 0 20px; padding: 24px 18px; border-radius: 16px; background: linear-gradient(160deg, #fff 0%, #fff5f5 100%); border: 1px solid #f1d4d4; text-align: center; }
+.lp-kicker { margin: 0 0 6px; font-size: .8rem; color: var(--muted); }
+.lp-hero h1 { margin: 0 0 14px; font-size: 1.45rem; line-height: 1.45; }
+.lp-points { display: inline-flex; flex-direction: column; align-items: center; padding: 10px 22px; margin-bottom: 14px; background: var(--rakuten); color: #fff; border-radius: 14px; }
+.lp-points-label { font-size: .8rem; font-weight: 700; }
+.lp-points-num { font-size: 2.3rem; font-weight: 800; line-height: 1.2; letter-spacing: .02em; }
+.lp-points-num small { font-size: .9rem; margin-left: 4px; }
+.lp-merits { list-style: none; padding: 0; margin: 0 auto 16px; max-width: 420px; text-align: left; display: grid; gap: 6px; font-size: .92rem; }
+.lp-merits li { padding-left: 1.4em; position: relative; }
+.lp-merits li::before { content: "✓"; position: absolute; left: 0; color: var(--rakuten); font-weight: 800; }
+.btn-cta { display: block; max-width: 380px; margin: 0 auto; padding: 15px 16px; font-size: 1.05rem; border-radius: 999px; box-shadow: 0 3px 0 #8f0000; }
+.cta-note { font-size: .8rem; color: var(--muted); text-align: center; margin: 8px auto 20px; max-width: 420px; line-height: 1.6; }
+.lp .tool-result .btn-cta { margin-top: 16px; }
+.faq details { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 8px; }
+.faq summary { cursor: pointer; font-weight: 700; }
+.faq p { margin: 8px 0 0; font-size: .92rem; }
+.lp-final { margin: 28px 0 8px; padding: 20px 16px; background: var(--card); border: 2px solid var(--rakuten); border-radius: 14px; text-align: center; }
+.lp-final p { margin: 0 0 14px; }
+.lp .kabe-table td:first-child { white-space: normal; }
+.cta-inline { margin: 20px 0; text-align: center; }
+.cta-inline .btn { display: block; max-width: 420px; margin: 0 auto; border-radius: 999px; }
+.rm-banner { display: block; margin: 12px 0 0; padding: 14px 16px; border-radius: 14px; background: #fff5f5; border: 1px solid #f1d4d4; color: var(--fg); text-decoration: none; position: relative; }
+.rm-banner strong { display: block; color: var(--rakuten); font-size: 1rem; }
+.rm-banner span:last-child { font-size: .85rem; color: var(--muted); }
+.rm-pr { position: absolute; top: 8px; right: 10px; font-size: .65rem; color: var(--muted); border: 1px solid var(--line); padding: 0 5px; border-radius: 3px; }
+.post-body .card-text h2 { font-size: 1rem; line-height: 1.5; margin: 2px 0 4px; padding: 0; border: 0; }
+
+.fire-chart { margin: 16px 0 8px; text-align: left; }
+.fire-chart figcaption { font-size: .8rem; color: var(--muted); margin-bottom: 4px; }
+.chart-wrap { position: relative; }
+.chart-wrap svg { width: 100%; height: auto; display: block; }
+.chart-wrap .g { stroke: var(--line); stroke-width: 1; }
+.chart-wrap .t { font-size: 11px; fill: var(--muted); }
+.chart-wrap .band { fill: #2f6f5e; fill-opacity: .16; stroke: none; }
+.chart-wrap .med { fill: none; stroke: #2f6f5e; stroke-width: 2; }
+.chart-wrap .bad { fill: none; stroke: #b3261e; stroke-width: 2; stroke-dasharray: 5 4; }
+.chart-wrap .cross { stroke: var(--muted); stroke-width: 1; }
+.chart-wrap .hit { fill: transparent; cursor: crosshair; }
+.chart-wrap .tip { position: absolute; top: 8px; width: 140px; padding: 6px 8px; background: #fff; border: 1px solid var(--line); border-radius: 8px; font-size: .75rem; line-height: 1.5; box-shadow: 0 2px 8px rgba(0,0,0,.08); pointer-events: none; }
+.chart-legend { font-size: .75rem; color: var(--muted); margin: 6px 0 0; line-height: 1.8; }
+.lg { display: inline-block; width: 18px; height: 10px; vertical-align: middle; margin: 0 4px 0 8px; border-radius: 2px; }
+.lg-band { background: rgba(47,111,94,.16); }
+.lg-med { height: 2px; background: #2f6f5e; }
+.lg-bad { height: 0; border-top: 2px dashed #b3261e; }
+.tool-form .phase { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+.tool-form .phase input[type=number] { width: 4.2em; }
+.tool-form .phase { flex-wrap: nowrap; font-size: .95rem; }
+.chart-wrap .ln-a { fill: none; stroke: #1f8a6d; stroke-width: 2.5; }
+.chart-wrap .ln-b { fill: none; stroke: #c2611b; stroke-width: 2.5; stroke-dasharray: 7 4; }
+.chart-wrap .lb { fill: var(--fg); font-size: 11px; }
+.lg-a { height: 0; border-top: 3px solid #1f8a6d; }
+.lg-b { height: 0; border-top: 3px dashed #c2611b; }
+.sw { display: inline-block; width: 16px; height: 0; vertical-align: middle; margin-right: 6px; }
+.sw-a { border-top: 3px solid #1f8a6d; }
+.sw-b { border-top: 3px dashed #c2611b; }
+.fire-chart .chart-legend span[id] { color: var(--fg); }
+.tool-form fieldset label.ret { display: flex; align-items: center; gap: 8px; justify-content: flex-start; }
+.tool-form fieldset label.ret .field { margin-left: 4px; }
+.lg-row { display: block; }
+.lg-row .lg { margin-left: 0; }
+.btn-run { display: block; width: 100%; max-width: 360px; margin: 4px auto 0; padding: 14px 16px; font-size: 1.05rem; border: 0; border-radius: 999px; cursor: pointer; font-family: inherit; }
+
+.fire-stats { display: grid; gap: 10px; text-align: left; }
+.fs { padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; background: #fafaf7; }
+.fs-label { margin: 0; font-size: .85rem; color: var(--muted); display: flex; align-items: center; gap: 8px; }
+.fs-big { margin: 2px 0 0; font-size: 1.9rem; font-weight: 800; line-height: 1.3; color: var(--fg); }
+.fs-sub { margin: 0; font-size: .85rem; color: var(--muted); }
+.fs-sw { display: inline-block; width: 22px; height: 0; }
+.fire-chart .chart-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .85rem; color: var(--fg); margin: 6px 0 4px; }
+.lg-item { display: inline-flex; align-items: center; gap: 6px; }
+.chart-wrap svg { width: 100%; height: auto; }
+.chart-wrap .tip { width: 170px; font-size: .8rem; }
+
+.tool-form small { font-size: .85rem; }
+.result-label { font-size: 1rem; }
+.result-note { font-size: .92rem; }
+.result-table { font-size: .95rem; }
+.verdicts li { font-size: .95rem; }
+.v-mark { font-size: .8rem; }
+.breakdown { font-size: .92rem; }
+.kabe-table { font-size: .92rem; }
+.tool-lead { font-size: 1rem; }
+.btn-run { margin-top: 8px; }
+
+.rm-banner { background: var(--card); border: 1px solid var(--line); }
+.rm-banner:hover { border-color: var(--accent); }
+.rm-banner strong { color: var(--accent); }
+
+.fs-big, .fs-sub, .result-value { overflow-wrap: anywhere; }
+.result-table td:last-child { white-space: normal; word-break: keep-all; overflow-wrap: break-word; }
+.share-x { margin: 24px 0 0; text-align: center; }
+.btn-x { display: inline-block; flex: none; padding: 8px 20px; background: transparent; color: var(--fg); border: 1px solid var(--line); font-size: .85rem; font-weight: 700; }
+.buy-buttons .btn { padding: 12px 8px; font-size: .9rem; white-space: nowrap; }
+.footer-nav a { display: inline-block; white-space: nowrap; }
+.rm-banner { padding-bottom: 22px; }
+.rm-banner-bottom { margin-top: 28px; }
+.rm-pr { top: auto; bottom: 8px; right: 10px; }
+.post-list { grid-template-columns: minmax(0, 1fr); }
+.post-card, .post-card a { min-width: 0; max-width: 100%; }
+.card-text h2 { overflow-wrap: anywhere; }
+.hayami td, .hayami th { text-align: right; white-space: nowrap; }
+.hayami td:first-child, .hayami th:first-child { text-align: left; }
+.note-s { font-size: .82rem; color: var(--muted); }
+.hayami .hy-sub { font-size: .76rem; color: var(--muted); }
+.blogmura { margin: 28px 0 8px; padding: 14px 16px; text-align: center; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+.blogmura-lead { margin: 0 0 8px; font-size: .88rem; color: var(--muted); }
+.blogmura img { display: inline-block; vertical-align: middle; }
+.blogmura-text { display: block; font-size: .8rem; margin-top: 4px; }
+
+
+.manual-toc { margin: 16px 0 24px; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+.manual-toc p { margin: 0 0 6px; }
+.manual-toc ol { margin: 0; padding-left: 1.6em; line-height: 1.9; }
+.post-body h2[id^="ch"] { scroll-margin-top: 12px; }
+.manual-toc ~ table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.post-body .manual-toc ~ table th, .post-body .manual-toc ~ table td { text-align: left; vertical-align: top; min-width: 6.5em; padding: 8px 8px; border-bottom: 1px solid var(--line); }
+.manual-toc ~ table th { background: var(--card); white-space: nowrap; }
+.post-body pre { overflow-x: auto; max-width: 100%; }
+
+
+.trust { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.trust li { gap: 5px; white-space: nowrap; }
+ .trust { gap: 4px 8px; font-size: .72rem; letter-spacing: -.02em; } .trust li { gap: 3px; } .trust .icon { width: 14px; height: 14px; } 
+
+.summary { margin: 18px 0; padding: 14px 16px; background: #fffaf0; border: 2px solid #f0c75e; border-radius: 12px; }
+.summary-ttl { margin: 0 0 6px; font-weight: 800; color: #7a5200; }
+.summary ul { margin: 0; padding-left: 1.2em; }
+.summary li { margin: 2px 0; }
+.point, .caution { margin: 18px 0; padding: 12px 14px 12px 14px; border-radius: 10px; }
+.point { background: #edf6f2; border-left: 6px solid var(--accent); }
+.caution { background: #fff3f1; border-left: 6px solid #d0574b; }
+.point p, .caution p { margin: 0; }
+.point-ttl { display: block; font-weight: 800; color: var(--accent); }
+.caution .point-ttl { color: #b23a2e; }
+.bars { margin: 18px 0; padding: 14px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+.bars-ttl { margin: 0 0 10px; font-weight: 800; font-size: .95rem; }
+.bar { display: grid; grid-template-columns: 4.6em 1fr; align-items: center; gap: 8px; margin: 8px 0; font-size: .85rem; }
+.bar-track { background: #f0eee8; border-radius: 6px; overflow: hidden; }
+.bar-fill { display: block; padding: 4px 8px; background: var(--accent); color: #fff; font-weight: 700; white-space: nowrap; border-radius: 6px; }
+.bar-fill.alt { background: #e3a23b; }
+.bars-note { margin: 6px 0 0; font-size: .78rem; color: var(--muted); }
+.offers { padding: 16px; background: var(--card); border: 2px solid var(--accent); border-radius: 14px; box-shadow: 0 4px 14px rgba(0,0,0,.06); }
+.offers h2 { margin: 6px 0 10px; text-align: center; }
+.offer .btn { padding: 14px 16px; border-radius: 999px; box-shadow: 0 3px 0 #1d4a3e; }
+.offer .btn::after { content: " ›"; }
+.offer-banner { display: block; width: fit-content; max-width: 100%; margin: 4px auto 12px; }
+.offer-banner img { display: block; max-width: 100%; height: auto; margin: 0; border-radius: 0; box-shadow: none; }
+.offer-free { display: inline-block; margin-bottom: 4px; padding: 0 10px; background: #e3a23b; color: #fff; font-size: .75rem; font-weight: 800; border-radius: 999px; }
+
+.topic-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 12px 0 18px; }
+.topic-nav a { display: flex; align-items: center; gap: 6px; padding: 10px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; color: var(--fg); font-weight: 700; font-size: .9rem; text-decoration: none; line-height: 1.4; }
+.topic-nav a span { font-size: 1.15rem; }
+.topic-nav a small { margin-left: auto; padding: 0 7px; background: #f0eee8; border-radius: 999px; color: var(--muted); font-size: .75rem; font-weight: 700; }
+.topic-nav a.on, .topic-nav a:hover { border-color: var(--accent); background: #edf6f2; }
+.more { margin: 8px 0 20px; text-align: right; font-size: .9rem; }
+a.tag { color: var(--muted); text-decoration: none; }
+.eyecatch { display: block; width: 100%; margin: 8px 0 16px; border-radius: 12px; }
+.follow-x { margin: 20px 0; padding: 16px; background: #f3f6f8; border-radius: 12px; text-align: center; font-size: .92rem; }
+.follow-x p { margin: 0 0 10px; }
+.follow-x .btn { display: block; max-width: 360px; margin: 0 auto; background: #111; border-radius: 999px; }
+
+
+.dguide { --dg-in: var(--accent); --dg-out: #b4473c; --dg-in-bg: #edf6f2; --dg-out-bg: #fff3f1; }
+.dguide .lead { color: var(--muted); }
+.dguide .cap { color: var(--muted); margin: 0 0 10px; font-size: .9rem; }
+.dguide .scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.dguide figure { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px; }
+.dguide svg { display: block; width: 100%; min-width: 600px; height: auto; color: var(--fg); font-family: inherit; }
+.dguide .st { fill: var(--fg); } .dguide .stt { fill: var(--card); font-weight: 700; font-size: 18px; }
+.dguide .dm { fill: var(--card); stroke: var(--fg); stroke-width: 2; }
+.dguide .dt { font-size: 17px; font-weight: 700; fill: var(--fg); }
+.dguide .bt { fill: var(--dg-in-bg); stroke: var(--dg-in); stroke-width: 2.5; }
+.dguide .bc { fill: var(--dg-out-bg); stroke: var(--dg-out); stroke-width: 2.5; }
+.dguide .bn { fill: var(--bg); stroke: var(--muted); stroke-width: 2; stroke-dasharray: 6 4; }
+.dguide .big { font-size: 20px; font-weight: 800; fill: var(--fg); } .dguide .sm { font-size: 14px; fill: var(--muted); }
+.dguide .ln { fill: none; stroke: currentColor; stroke-width: 2; }
+.dguide .yes { font-size: 15px; font-weight: 800; fill: var(--dg-in); } .dguide .no { font-size: 15px; font-weight: 800; fill: var(--dg-out); }
+.dguide .roles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 12px; }
+.dguide .role { background: var(--card); border: 1px solid var(--line); border-top: 5px solid var(--dg-in); border-radius: 10px; padding: 12px 14px; line-height: 1.7; }
+.dguide .role.out { border-top-color: var(--dg-out); }
+.dguide .role b { font-size: 1.05rem; display: block; }
+.dguide .role i { font-style: normal; color: var(--dg-in); font-weight: 700; font-size: .85rem; }
+.dguide .role.out i { color: var(--dg-out); }
+.post-body .dguide table { background: var(--card); border: 1px solid var(--line); }
+.post-body .dguide th, .post-body .dguide td { text-align: left; vertical-align: top; padding: 8px 10px; }
+.post-body .dguide th { background: var(--accent); color: #fff; }
+.post-body .dguide td:first-child { font-weight: 700; white-space: nowrap; }
+.dguide td ul { margin: 0; padding-left: 1.2em; }
+.dguide .tip { background: var(--dg-in-bg); border-left: 6px solid var(--accent); border-radius: 10px; padding: 12px 14px; font-weight: 700; margin-top: 22px; }
+
+  .dguide .stack thead { display: none; }
+  .dguide .stack tr { display: grid; padding-block: 8px; border-bottom: 1px solid var(--line); }
+  .post-body .dguide .stack td { display: flow-root; border: 0; padding: 3px 10px 3px 6.5em; white-space: normal; }
+  .dguide .stack td::before { content: attr(data-l); float: left; width: 6em; margin-left: -6em; font-weight: 700; color: var(--accent); }
+
+
+.manual table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.post-body .manual th, .post-body .manual td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--line); }
+.manual th { background: var(--card); white-space: nowrap; }
+.manual-meta { font-size: .82rem; color: var(--muted); line-height: 1.7; }
+.manual-guide { margin: 16px 0; padding: 12px 16px; border-left: 4px solid var(--accent); background: var(--card); border-radius: 0 10px 10px 0; }
+.manual-guide p { margin: 0 0 6px; }
+.manual-guide ul { margin: 0; padding-left: 1.3em; }
+.manual-toc .toc-part { margin: 12px 0 4px; font-weight: 700; color: var(--accent); font-size: .9rem; }
+.manual .part-head { margin: 44px 0 8px; padding: 10px 14px; background: var(--accent); color: #fff; border-radius: 8px; font-size: 1.15rem; scroll-margin-top: 12px; }
+.manual h3[id^="ch"] { margin-top: 36px; padding-bottom: 6px; border-bottom: 2px solid var(--line); scroll-margin-top: 12px; }
+.manual h4 { margin: 22px 0 6px; }
+.manual .src { font-size: .78rem; color: var(--muted); margin-top: 12px; overflow-wrap: anywhere; }
+.manual .callout { padding: 10px 14px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; font-size: .92rem; }
+.manual .back-toc { text-align: right; font-size: .85rem; margin: 20px 0 0; }
+.manual details { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; margin: 8px 0; }
+.manual summary { cursor: pointer; font-weight: 700; }
+.manual details[open] summary { margin-bottom: 6px; }
+.manual code { overflow-wrap: anywhere; }
+
+
+.app-shots { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin: 1em 0; }
+.app-shots figure { margin: 0; flex: 1 1 0; min-width: 140px; max-width: 260px; }
+.app-shots img { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
+.app-shots figcaption { font-size: .85rem; color: #666; text-align: center; margin-top: 4px; }
+
+.deadline-notice { margin: 16px 0 8px; padding: 14px 16px; background: #fffaf0; border: 2px solid #f0c75e; border-radius: 12px; }
+.deadline-ttl { margin: 0 0 4px; font-weight: 800; color: #7a5200; font-size: 1rem; line-height: 1.5; }
+.deadline-ttl-next { margin-top: 14px; padding-top: 12px; border-top: 1px solid #f0c75e; }
+.deadline-txt { margin: 0 0 10px; font-size: .9rem; line-height: 1.7; }
+.deadline-links { display: grid; gap: 8px; }
+.deadline-links .btn { display: block; text-align: center; border-radius: 999px; }
+.deadline-links .btn-sub { background: var(--card); color: var(--accent); border: 1px solid var(--accent); }
+.deadline-more { font-size: .88rem; text-align: center; }
+}
+.g{display:flex;flex-wrap:wrap;align-content:flex-start;gap:18px 24px;padding:20px;height:100%;box-sizing:border-box;background:#dfe3e6;font-family:"Noto Sans JP",sans-serif}.l{margin:0 0 8px;font-size:22px;font-weight:700;color:#222;line-height:1.3}.f{overflow:hidden;border-radius:8px;box-shadow:0 1px 8px rgba(0,0,0,.2)}.summary,.tool-list,.offers{scroll-snap-align:start}</style><div class="b"><p class="l">今</p><div class="f" style="width:804px;height:244px"><div style="width:402px;height:122px;overflow:hidden;transform:scale(2);transform-origin:0 0"><div class="p0" style="min-height:100%"><header class="site-header">
     <div class="wrap">
       <a class="site-title" href="/">年収400万で4000万貯めた人のお金ツール</a>
       <nav class="site-nav">
@@ -899,7 +1291,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 
   
   
-</div></div></div></div><div class="b"><p class="l">見本（iPhoneの幅）</p><div class="f" style="width:804px;height:460px"><div style="width:402px;height:230px;overflow:hidden;transform:scale(2);transform-origin:0 0"><div class="p1" style="min-height:100%"><header class="site-header">
+</div></div></div></div><div class="b"><p class="l">見本</p><div class="f" style="width:804px;height:232px"><div style="width:402px;height:116px;overflow:hidden;transform:scale(2);transform-origin:0 0"><div class="p1" style="min-height:100%"><header class="site-header">
     <div class="wrap">
       <a class="site-title" href="/">年収400万で4000万貯めた人のお金ツール</a>
       <p class="site-pr"><span>PR</span>当サイトは広告を含みます</p>
@@ -1027,6 +1419,297 @@ a.tag { color: var(--muted); text-decoration: none; }
   <a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener"><img src="https://blog.with2.net/img/banner/banner_22.gif" width="88" height="31" alt="人気ブログランキング" loading="lazy"/></a>
   <span class="blogmura-text"><a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener">人気ブログランキング</a></span>
 </div>
+
+
+  </main>
+
+  
+  
+</div></div></div></div><div class="b"><p class="l">見本：記事を開いたとき（今いる所に線）</p><div class="f" style="width:804px;height:232px"><div style="width:402px;height:116px;overflow:hidden;transform:scale(2);transform-origin:0 0"><div class="p2" style="min-height:100%"><header class="site-header">
+    <div class="wrap">
+      <a class="site-title" href="/">年収400万で4000万貯めた人のお金ツール</a>
+      <p class="site-pr"><span>PR</span>当サイトは広告を含みます</p>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="/tools/"><svg class="nav-ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="3" width="14" height="18" rx="2"/><rect x="8" y="6" width="8" height="4" rx="1"/><path d="M8.5 14h.01M12 14h.01M15.5 14h.01M8.5 17.5h.01M12 17.5h.01M15.5 17.5h.01"/></svg><span>計算ツール</span></a>
+        <a href="/money/" class="on" aria-current="true"><svg class="nav-ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="9"/><path d="M8.5 7.5 12 12l3.5-4.5M12 12v5.5M9 12.5h6M9 15h6"/></svg><span>お金の記事</span></a>
+        <a href="/reviews/"><svg class="nav-ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg><span>買ってよかったもの</span></a>
+        <a href="/profile/"><svg class="nav-ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c.8-4 3.8-6 7.5-6s6.7 2 7.5 6"/></svg><span>プロフィール</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article class="post">
+  <p class="pr-label"><span>PR</span>本記事は広告（アフィリエイトリンク）を含みます</p>
+
+
+  <h1 class="post-title">iDeCoの確定申告のやり方｜年末調整で忘れた会社員の手順【2026年分】</h1>
+  <p class="post-meta">
+    <time datetime="2026-12-24T13:00:00+09:00">2026年12月24日</time><a class="tag" href="/money/zeikin/">税金・控除</a>
+  </p>
+  <p class="byline">書いた人：<a href="/profile/" rel="author">qsuke33</a><span class="byline-note">（年収400万円台の会社員。インデックス投資で資産約4,000万円）</span></p>
+  <img class="eyecatch" src="/assets/images/thumbs/ideco-kakutei-shinkoku.png" alt="iDeCoの 確定申告" width="1200" height="630"/>
+
+  
+
+  
+
+  <div class="post-body">
+    <p><strong>「年末調整でiDeCoの証明書を出し忘れた」と、あとから気づいていませんか？</strong></p>
+
+<p>大丈夫です。<strong>確定申告をすれば、年末調整で受けられなかった分の税金は取り戻せます</strong>。会社員が税金を戻してもらうだけの申告（還付申告）なら、2月16日を待たずに<strong>2027年1月から</strong>出せます。</p>
+
+<div class="summary">
+  <p class="summary-ttl">この記事のポイント</p>
+
+  <ul>
+    <li>2027年1月末までなら、<strong>会社で年末調整をやり直してもらえる</strong>場合がある</li>
+    <li>間に合わなければ<strong>確定申告</strong>。入力する場所は「<strong>小規模企業共済等掛金控除</strong>」</li>
+    <li>申告していなかった年は<strong>5年さかのぼれる</strong>。<strong>2021年分の期限は2026年12月31日</strong></li>
+    <li>ワンストップ特例を使った人は、<strong>ふるさと納税の分も一緒に申告する</strong></li>
+  </ul>
+</div>
+
+<p class="cta-inline"><a class="btn" href="/tools/ideco/">iDeCoでいくら税金が減るか計算する（無料）</a></p>
+
+<section class="offers">
+  <p class="pr-label"><span>広告・PR</span>このページには広告（アフィリエイトリンク）が含まれています。</p><h2>これからiDeCoを始めるなら</h2><div class="offer"><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BGUE3+6FLN3M+3XCC+BXIYQ" target="_blank" rel="sponsored noopener">松井証券ではじめるiDeCo</a><img src="https://www18.a8.net/0.gif?a8mat=4BGUE3+6FLN3M+3XCC+BXIYQ" width="1" height="1" alt="" style="border:0"/><p class="offer-note">申し込みや手数料の条件は、リンク先の公式サイトで確認してください</p></div></section>
+
+<h2 id="出し忘れたままだといくら損をする">出し忘れたままだと、いくら損をする？</h2>
+
+<p>iDeCoの掛金は、1年間に払った<strong>全額</strong>が所得から差し引かれます。月2.3万円（年27.6万円）を払っていた会社員の目安は、次のとおりです。</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>年収</th>
+      <th>所得税（口座に戻る）</th>
+      <th>住民税（翌年度に安くなる）</th>
+      <th>合計</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>400万〜500万円</td>
+      <td>約1.4万円</td>
+      <td>約2.8万円</td>
+      <td><strong>約4.2万円</strong></td>
+    </tr>
+    <tr>
+      <td>600万円</td>
+      <td>約2.8万円</td>
+      <td>約2.8万円</td>
+      <td><strong>約5.6万円</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+<p class="note">独身・ほかの控除なしの会社員として、当サイトの<a href="/tools/ideco/">iDeCo節税シミュレーター</a>と同じ計算で出した目安です。住宅ローン控除などで所得税が少ない人は、金額が変わります。</p>
+
+<p>確定申告のあとに<strong>振り込まれるのは所得税の分だけ</strong>です。住民税の分は、2026年分の申告なら2027年度の住民税が安くなる形で効きます。税務署から市区町村へデータが送られるので、住民税の申告を別に出す必要は原則ありません。</p>
+
+<h2 id="まず確認本当に出し忘れている">まず確認：本当に出し忘れている？</h2>
+
+<p>源泉徴収票の「<strong>社会保険料等の金額</strong>」の欄を見てください。</p>
+
+<ul>
+  <li><strong>金額が2段で書かれている</strong>：上の段（「内」の金額）が、iDeCoなどの掛金です。年間の掛金と同じなら、<strong>年末調整で反映済み</strong>なので手続きはいりません</li>
+  <li><strong>1段だけ</strong>：iDeCoの掛金が<strong>反映されていません</strong></li>
+</ul>
+
+<p>給与天引き（事業主払込）でiDeCoを払っている人は、会社が計算の中で処理しているので、証明書も届かず、手続きもいりません。源泉徴収票のほかの欄は「<a href="/posts/2026/12/18/gensen-choshuhyo-mikata/">源泉徴収票の見方</a>」で説明しています。</p>
+
+<h2 id="いちばん楽なのは1月末までに会社に頼むこと">いちばん楽なのは、1月末までに会社に頼むこと</h2>
+
+<p>年末調整が終わったあとでも、会社は<strong>源泉徴収票を渡す翌年1月末まで</strong>なら年末調整をやり直せます。気づいたら、まず証明書を持って経理や総務の担当者に聞いてみましょう。</p>
+
+<div class="point"><p><span class="point-ttl">ポイント</span>やり直しは「できる」というきまりで、受け付けるかどうかや社内の締切は<strong>会社によって違います</strong>。断られても、確定申告をすれば同じ控除を受けられます。</p></div>
+
+<h2 id="確定申告のやり方スマホe-tax">確定申告のやり方（スマホ・e-Tax）</h2>
+
+<h3 id="1-用意するもの">1. 用意するもの</h3>
+
+<ul>
+  <li>2026年分の<strong>源泉徴収票</strong></li>
+  <li>iDeCoの<strong>小規模企業共済等掛金払込証明書</strong>（10月以降に届いたハガキ）</li>
+  <li><strong>マイナンバーカード</strong>と、読み取れるスマホ</li>
+  <li>還付金を受け取る<strong>本人名義の口座</strong></li>
+</ul>
+
+<p>スマホのアプリは、2026年8月から「マイナポータルアプリ」が「<strong>マイナアプリ</strong>」に変わっています。先にアップデートと利用登録をすませておくと、途中で止まりません。</p>
+
+<h3 id="2-作成コーナーで入力する">2. 作成コーナーで入力する</h3>
+
+<p>国税庁の「<a href="https://www.keisan.nta.go.jp/" target="_blank" rel="noopener">確定申告書等作成コーナー</a>」を使います。2026年分（令和8年分）は、<strong>2027年1月4日（月）午前8時30分ごろ</strong>に公開される予定です。</p>
+
+<ol>
+  <li>源泉徴収票の数字を「給与所得」の画面に入れる</li>
+  <li>所得控除の「<strong>小規模企業共済等掛金控除</strong>」を選び、証明書に書かれた<strong>1年分の掛金の合計</strong>を入れる</li>
+  <li>還付金の受取口座を入れて、e-Taxで送信する</li>
+</ol>
+
+<p>iDeCoは<a href="https://www.nta.go.jp/taxes/shiraberu/shinkoku/r8_smart_shinkoku/index.htm" target="_blank" rel="noopener">マイナポータル連携</a>の対象なので、事前に準備をしておけば、掛金の金額を自動で入れることもできます。</p>
+
+<h3 id="3-証明書はどうする">3. 証明書はどうする？</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>出し方</th>
+      <th>証明書の扱い</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>e-Tax</strong></td>
+      <td>内容を入力して送れば、<strong>提出を省略できる</strong></td>
+    </tr>
+    <tr>
+      <td><strong>書面（紙）</strong></td>
+      <td>証明書を添付するか提示する。2026年分からは、代わりに<strong>明細書を付ける</strong>方法も選べる</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="caution"><p><span class="point-ttl">注意</span>e-Taxで提出を省略しても、証明書は捨てないでください。申告期限から<strong>5年間</strong>は、税務署から見せるよう求められることがあります。</p></div>
+
+<h3 id="4-いつ振り込まれる">4. いつ振り込まれる？</h3>
+
+<p>自宅などからe-Taxで出した還付申告は<strong>3週間程度</strong>で処理されます。2〜3月の確定申告の時期は、全体では1か月〜1か月半ほどかかるとされているので、早めに出すほうが早く受け取れます。</p>
+
+<p>一部のネット銀行は還付金の受け取りに使えないことがあります。使う予定の銀行で先に確かめておきましょう。</p>
+
+<h2 id="証明書をなくした届いていないとき">証明書をなくした・届いていないとき</h2>
+
+<ul>
+  <li><strong>なくした</strong>：iDeCoを申し込んだ金融機関（運営管理機関）に再発行を頼みます。受け付けから<strong>2週間程度</strong>かかります。今年分を含めて<strong>過去5年分</strong>まで再発行できます</li>
+  <li><strong>マイナンバーカードがある</strong>：「e-iDeCoサービス」を使えば、電子データでも受け取れます</li>
+  <li><strong>12月の引き落としが残高不足だった</strong>：払えなかった分は控除できません。金額を直した証明書が<strong>2027年1月22日</strong>に発送される予定なので、それを見て申告しましょう</li>
+</ul>
+
+<h2 id="sakanobori">何年前までさかのぼれる？</h2>
+
+<p>確定申告をしていなかった年の還付申告は、<strong>その年の翌年1月1日から5年間</strong>出せます。</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>出し忘れた年</th>
+      <th>申告できる期限</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>2021年分</strong></td>
+      <td><strong>2026年12月31日</strong></td>
+    </tr>
+    <tr>
+      <td>2022年分</td>
+      <td>2027年12月31日</td>
+    </tr>
+    <tr>
+      <td>2023年分</td>
+      <td>2028年12月31日</td>
+    </tr>
+    <tr>
+      <td>2024年分</td>
+      <td>2029年12月31日</td>
+    </tr>
+    <tr>
+      <td>2025年分</td>
+      <td>2030年12月31日</td>
+    </tr>
+    <tr>
+      <td>2026年分</td>
+      <td>2031年12月31日</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="caution"><p><span class="point-ttl">注意</span>2021年分を出す人は急いでください。<strong>e-Taxは2026年12月29日〜31日が休止</strong>です。26日は午前10時まで使えず、28日も夜にメンテナンスがあるので、27日までに送るつもりで進めると安心です。紙で郵送するときは、<strong>消印の日付</strong>が提出日になります。</p></div>
+
+<p>毎年出し忘れていた人は、年ごとに1枚ずつ申告書を作ります。月2.3万円を払っていた年収400万〜500万円の人なら、<strong>所得税だけでも5年分で7万円前後</strong>が目安です。</p>
+
+<p><strong>その年にもう確定申告をしていた人</strong>は、還付申告ではなく「<strong>更正の請求</strong>」という手続きになります。できるのは、原則として申告期限から5年以内（還付申告をした人は、その申告書を出した日から5年以内）です。こちらも作成コーナーで作れます。</p>
+
+<h2 id="確定申告をする前に知っておきたい3つのこと">確定申告をする前に知っておきたい3つのこと</h2>
+
+<h3 id="ふるさと納税のワンストップ特例は使えなくなる">ふるさと納税のワンストップ特例は使えなくなる</h3>
+
+<p>確定申告をする人は、ワンストップ特例の対象から外れます。<strong>申請書を出していても、その年のふるさと納税をすべて申告書に書いてください</strong>。書き忘れると、寄付の分の控除が受けられません。詳しくは「<a href="/posts/2026/12/03/furusato-onestop-kakuteishinkoku/">ワンストップ特例と確定申告どっち？</a>」にまとめています。</p>
+
+<h3 id="20万円以下の副業の所得も書く">20万円以下の副業の所得も書く</h3>
+
+<p>「副業の所得が20万円以下なら申告しなくてよい」のは、確定申告をしない人の話です。iDeCoのために申告するなら、副業の所得も一緒に書きます（→<a href="/posts/2026/12/03/fukugyo-20man-rule/">副業の20万円ルール</a>）。</p>
+
+<h3 id="控除できるのは自分の掛金だけ">控除できるのは自分の掛金だけ</h3>
+
+<p>配偶者のiDeCoの掛金を、自分の控除に入れることはできません。また、源泉徴収票の「源泉徴収税額」が0円の人は、申告しても戻ってくる所得税がありません。</p>
+
+<p>医療費が多かった年は、<a href="/posts/2026/12/03/iryohi-kojo-yarikata/">医療費控除</a>も同じ申告書で一緒に受けられます。</p>
+
+<h2 id="まとめ1月は会社に確認だめなら確定申告">まとめ：1月は会社に確認、だめなら確定申告</h2>
+
+<ul>
+  <li>源泉徴収票の「社会保険料等の金額」が<strong>1段だけ</strong>なら、iDeCoが反映されていない</li>
+  <li><strong>1月末まで</strong>は会社に相談。間に合わなければ<strong>確定申告</strong>で取り戻す</li>
+  <li>入力するのは「<strong>小規模企業共済等掛金控除</strong>」の1か所</li>
+  <li>過去の分も<strong>5年</strong>さかのぼれる。2021年分は2026年12月31日まで</li>
+</ul>
+
+<p>来年は、10月下旬に届くハガキを年末調整の書類と一緒に出せば、確定申告なしで終わります。書き方は「<a href="/posts/2026/12/05/ideco-nenmatsu-chosei/">iDeCoの年末調整のやり方</a>」で確認できます。</p>
+
+<p class="cta-inline"><a class="btn" href="/tools/ideco/">自分の年収でいくら減るか計算する</a></p>
+
+<section class="offers">
+  <p class="pr-label"><span>広告・PR</span>このページには広告（アフィリエイトリンク）が含まれています。</p><h2>iDeCoで来年の税金を減らすなら</h2><div class="offer"><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BGUE3+6FLN3M+3XCC+BXIYQ" target="_blank" rel="sponsored noopener">松井証券ではじめるiDeCo</a><img src="https://www18.a8.net/0.gif?a8mat=4BGUE3+6FLN3M+3XCC+BXIYQ" width="1" height="1" alt="" style="border:0"/><p class="offer-note">申し込みや手数料の条件は、リンク先の公式サイトで確認してください</p></div></section>
+
+<p class="note">参考（公式の情報）：<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1135.htm" target="_blank" rel="noopener">国税庁 No.1135 小規模企業共済等掛金控除</a>／<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2030.htm" target="_blank" rel="noopener">No.2030 還付申告</a>／<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2026.htm" target="_blank" rel="noopener">No.2026 確定申告を間違えたとき</a>／<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1904.htm" target="_blank" rel="noopener">No.1904 給与所得者と電子申告</a>／<a href="https://www.nta.go.jp/taxes/shiraberu/shinkoku/qa/02.htm" target="_blank" rel="noopener">確定申告期に多いお問合せ（申告の期限）</a>／<a href="https://www.nta.go.jp/taxes/shiraberu/shinkoku/qa/11.htm" target="_blank" rel="noopener">同（税金の還付）</a>／<a href="https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/112.pdf" target="_blank" rel="noopener">令和8年分 年末調整のしかた（再調整）</a>／<a href="https://www.keisan.nta.go.jp/r7yokuaru/ocat2/ocat21/cid1129.html" target="_blank" rel="noopener">作成コーナー 社会保険料等の金額が2段の場合</a>／<a href="https://www.keisan.nta.go.jp/r7yokuaru/cat1/cat16/cat162/cid591.html" target="_blank" rel="noopener">同 提出方法・提出期限</a>／<a href="https://www.e-tax.nta.go.jp/info_center/index.html" target="_blank" rel="noopener">e-Taxの利用可能時間</a>／<a href="https://www.ideco-koushiki.jp/library/pdf/faq_kojyo.pdf" target="_blank" rel="noopener">国民年金基金連合会 払込証明書のよくあるご質問（令和8年版）</a>／<a href="https://www.ideco-koushiki.jp/library/pdf/2026_schedule_kojyo.pdf" target="_blank" rel="noopener">同 発行時期</a>／<a href="https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/topics/20150401.html" target="_blank" rel="noopener">総務省 ワンストップ特例制度</a>。2026年12月24日時点の内容です。くわしくは税務署や税理士に確認してください。</p>
+
+  </div>
+
+  
+
+  <p class="share-x">
+  <a class="btn btn-x" href="https://x.com/intent/post?text=iDeCo%E3%81%AE%E7%A2%BA%E5%AE%9A%E7%94%B3%E5%91%8A%E3%81%AE%E3%82%84%E3%82%8A%E6%96%B9%EF%BD%9C%E5%B9%B4%E6%9C%AB%E8%AA%BF%E6%95%B4%E3%81%A7%E5%BF%98%E3%82%8C%E3%81%9F%E4%BC%9A%E7%A4%BE%E5%93%A1%E3%81%AE%E6%89%8B%E9%A0%86%E3%80%902026%E5%B9%B4%E5%88%86%E3%80%91&amp;url=https%3A%2F%2Fqsuke33.com%2Fposts%2F2026%2F12%2F24%2Fideco-kakutei-shinkoku%2F&amp;via=qsuke33" target="_blank" rel="noopener">𝕏 でシェアする</a>
+</p>
+
+  <div class="follow-x">
+  <p><strong>新しい記事や、制度が変わったときのお知らせ</strong>は、Xで投稿しています。</p>
+  <a class="btn" href="https://x.com/qsuke33" target="_blank" rel="noopener">𝕏 @qsuke33 をフォローする</a>
+</div>
+
+  
+<section class="related-posts">
+  <h2>あわせて読みたい</h2>
+  <ul class="post-list"><li class="post-card">
+    <a href="/posts/2026/12/19/zeisei-kaisei-taiko-2027/"><img src="/assets/images/thumbs/zeisei-kaisei-taiko-2027-sq.png" alt="令和9年度（2027年度）税制改正大綱のポイント｜家事支援・ベビーシッター減税、NISA、住宅資金贈与" loading="lazy" width="160" height="160"/><div class="card-text">
+        <h2>令和9年度（2027年度）税制改正大綱のポイント｜家事支援・ベビーシッター減税、NISA、住宅資金贈与</h2>
+        <p class="post-meta"><span>2026年12月19日 ・ 税金・控除</span></p>
+      </div>
+    </a>
+  </li><li class="post-card">
+    <a href="/posts/2026/12/18/gensen-choshuhyo-mikata/"><img src="/assets/images/thumbs/gensen-choshuhyo-mikata-sq.png" alt="源泉徴収票の見方【2026年分】4つの数字で所得税と年末調整の結果がわかる" loading="lazy" width="160" height="160"/><div class="card-text">
+        <h2>源泉徴収票の見方【2026年分】4つの数字で所得税と年末調整の結果がわかる</h2>
+        <p class="post-meta"><span>2026年12月18日 ・ 税金・控除</span></p>
+      </div>
+    </a>
+  </li><li class="post-card">
+    <a href="/posts/2026/12/05/furusato-nenmatsu/"><img src="/assets/images/thumbs/furusato-nenmatsu-sq.png" alt="ふるさと納税はいつまで？2026年分は12月31日の決済まで｜年末の駆け込みで失敗しない5つのチェック" loading="lazy" width="160" height="160"/><div class="card-text">
+        <h2>ふるさと納税はいつまで？2026年分は12月31日の決済まで｜年末の駆け込みで失敗しない5つのチェック</h2>
+        <p class="post-meta"><span>2026年12月5日 ・ 税金・控除</span></p>
+      </div>
+    </a>
+  </li></ul>
+
+</section>
+  <div class="blogmura">
+  <p class="blogmura-lead">参考になったら、応援クリックしてもらえるとうれしいです</p>
+  <a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener"><img src="https://blog.with2.net/img/banner/banner_22.gif" width="88" height="31" alt="人気ブログランキング" loading="lazy"/></a>
+  <span class="blogmura-text"><a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener">人気ブログランキング</a></span>
+</div>
+
+</article>
 
 
   </main>
