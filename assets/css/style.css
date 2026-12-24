@@ -14,8 +14,8 @@ a { color: var(--accent); }
 img { max-width: 100%; height: auto; }
 .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px; }
 
-/* ヘッダー：ゲームサイト PRELOAD と同じ見せ方（スマホはアイコンの下に文字で横1段、スクロールしても上に残る） */
-html { scroll-padding-top: 104px; }
+/* ヘッダー：ゲームサイト PRELOAD と同じ見せ方（スマホはアイコンの下に文字で横1段）。スクロールしても上に残る。スマホは計算ツールの入力欄が狭くならないよう、メニューの段だけ残す */
+html { scroll-padding-top: 90px; }
 .site-header { position: sticky; top: 0; z-index: 20; background: rgba(250,250,247,.96); border-bottom: 1px solid var(--line); }
 .site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 16px; padding-top: 10px; }
 .site-title { font-weight: 800; font-size: 1.1rem; line-height: 1.4; color: var(--fg); text-decoration: none; }
@@ -27,11 +27,16 @@ html { scroll-padding-top: 104px; }
 .site-nav a.on { color: var(--fg); font-weight: 700; border-bottom-color: var(--accent); }
 .nav-ic { width: 1.15em; height: 1.15em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 @media (max-width: 600px) {
+  html { scroll-padding-top: 66px; }
+  .site-header { top: -48px; }
   .site-header .wrap { padding-top: 8px; }
   .site-title { flex-basis: 100%; font-size: clamp(.9rem, 4.4vw, 1.1rem); white-space: nowrap; }
   .site-nav { justify-content: space-between; gap: 4px; margin-top: 2px; }
   .site-nav a { flex: 1 1 auto; flex-direction: column; gap: 1px; padding: 5px 0 6px; font-size: .72rem; }
   .nav-ic { width: 20px; height: 20px; stroke-width: 1.6; }
+}
+@media (max-width: 350px) {
+  .site-nav a { font-size: .66rem; }
 }
 
 main.wrap { padding-top: 20px; padding-bottom: 40px; }
