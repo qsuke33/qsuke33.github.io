@@ -33,7 +33,10 @@
       </nav>
     </div>
   </header>
+  {%- comment -%} 広告の案内。本文の先頭に「本記事は広告…」（pr-label.html）が出るページでは、二重になるので出さない {%- endcomment -%}
+  {%- unless content contains "本記事は広告" %}
   <div class="wrap site-pr"><p><span>PR</span>当サイトは広告を含みます</p></div>
+  {%- endunless %}
 
   <main class="wrap">
     {{ content }}
