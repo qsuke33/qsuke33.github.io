@@ -1,0 +1,17 @@
+{%- comment -%}
+  記事の中で紹介する「主役以外の品」の購入ボタン（記事の主役は buy-buttons.html）。
+  使い方：{% raw %}{% include item-buttons.html asin="B0..." rakuten="https://search.rakuten.co.jp/..." %}{% endraw %}
+  amazon は商品番号の代わりに URL で渡すときに使う。アフィリエイトIDは _config.yml の affiliate: だけで管理する。
+{%- endcomment -%}
+{%- assign aff = site.affiliate -%}
+{%- assign ib_amz = nil -%}
+{%- if include.asin -%}
+  {%- capture ib_amz -%}https://www.amazon.co.jp/dp/{{ include.asin }}/{% if aff.amazon_tag != "" %}?tag={{ aff.amazon_tag }}{% endif %}{%- endcapture -%}
+{%- elsif include.amazon -%}
+  {%- if include.amazon contains "?" -%}{%- assign ib_sep = "&" -%}{%- else -%}{%- assign ib_sep = "?" -%}{%- endif -%}
+  {%- capture ib_amz -%}{{ include.amazon }}{% if aff.amazon_tag != "" %}{{ ib_sep }}tag={{ aff.amazon_tag }}{% endif %}{%- endcapture -%}
+{%- endif -%}
+<div class="buy-buttons">
+  {%- if ib_amz %}<a class="btn btn-amazon" href="{{ ib_amz | escape_once }}" target="_blank" rel="sponsored noopener">Amazonで価格を見る</a>{% endif -%}
+  {%- if include.rakuten %}<a class="btn btn-rakuten" href="{% if aff.rakuten_id != "" %}https://hb.afl.rakuten.co.jp/hgc/{{ aff.rakuten_id }}/?pc={{ include.rakuten | cgi_escape }}{% else %}{{ include.rakuten }}{% endif %}" target="_blank" rel="sponsored noopener">楽天市場で価格を見る</a>{% endif -%}
+</div>

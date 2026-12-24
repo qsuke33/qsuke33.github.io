@@ -7,7 +7,7 @@ image: /assets/images/posts/bambu-a1-mini/1.jpg
 amazon_asin: B0CRYJBKQQ
 rakuten_url: "https://search.rakuten.co.jp/search/mall/Bambu+Lab+A1+mini/"
 description: "Bambu Lab（バンブーラボ）の3Dプリンター A1 mini を実際の写真でレビュー。造形サイズ180×180×180mm、最高500mm/s、ベッドの水平出し・流量補正・振動補正を自動で行う家庭向けモデル。多色印刷ができるAMS lite付きコンボ、御影石の板と防振ゴムを使った防振対策もまとめました。"
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 **「3Dプリンターを始めてみたいけど、設定や調整が難しそう」と迷っていませんか？**
@@ -28,7 +28,9 @@ last_modified_at: 2026-12-22
 
 {% include buy-buttons.html %}
 
-<p class="cta-inline"><a class="btn btn-amazon" href="https://www.amazon.co.jp/dp/B0CRYZWJLG/{% if site.affiliate.amazon_tag != "" %}?tag={{ site.affiliate.amazon_tag }}{% endif %}" target="_blank" rel="sponsored noopener">多色印刷したい人はコンボ（AMS lite付き）をAmazonで見る</a></p>
+多色印刷をしたい人は、**コンボ（AMS lite付き）**がこちらです。
+
+{% include item-buttons.html asin="B0CRYZWJLG" rakuten="https://search.rakuten.co.jp/search/mall/Bambu+Lab+A1+mini+Combo/" %}
 
 ## こんな人におすすめ
 
@@ -81,7 +83,9 @@ A1 mini で印刷した戦車の模型です。車体の**リベットや転輪�
 
 A1 mini で多色印刷をするには、フィラメントを自動で切り替える **AMS lite** などの装置が必要です（別売の AMS HUB を付ければ、AMS や AMS HT もつなげます）。公式では、**AMS lite 付きのコンボで最大4色**の印刷ができます。最初から多色印刷をしてみたいなら、あとから買い足すよりコンボを選ぶほうが手間がありません。
 
-<p class="cta-inline"><a class="btn btn-amazon" href="https://www.amazon.co.jp/dp/B0CRYZWJLG/{% if site.affiliate.amazon_tag != "" %}?tag={{ site.affiliate.amazon_tag }}{% endif %}" target="_blank" rel="sponsored noopener">A1 mini コンボ（AMS lite付き）をAmazonで見る</a></p>
+A1 mini コンボ（AMS lite付き）はこちらから見られます。
+
+{% include item-buttons.html asin="B0CRYZWJLG" rakuten="https://search.rakuten.co.jp/search/mall/Bambu+Lab+A1+mini+Combo/" %}
 
 ### 5. CADが使えなくても、MakerWorld のモデルを印刷できる
 
@@ -117,6 +121,22 @@ MakerWorld のモデルには、プリンターごとの設定（印刷プロフ
 <p class="cta-inline"><a class="btn btn-amazon" href="https://www.amazon.co.jp/dp/B0D2NLZ9PM/{% if site.affiliate.amazon_tag != "" %}?tag={{ site.affiliate.amazon_tag }}{% endif %}" target="_blank" rel="sponsored noopener">私が使っている御影石の板をAmazonで見る</a></p>
 
 <p class="cta-inline"><a class="btn btn-amazon" href="https://www.amazon.co.jp/dp/B00AHT88LM/{% if site.affiliate.amazon_tag != "" %}?tag={{ site.affiliate.amazon_tag }}{% endif %}" target="_blank" rel="sponsored noopener">石の下に敷いている防振ゴムをAmazonで見る</a></p>
+
+## A1 mini といっしょにそろえたもの
+
+私が A1 mini のまわりでそろえたものです。それぞれ実際の写真でレビューしています。
+
+**フィラメントの保管：[YOOPAI フィラメント収納ボックス]({{ '/posts/2026/11/28/filament-case/' | relative_url }})**
+
+{% include item-buttons.html asin="B0G71S34HC" rakuten="https://search.rakuten.co.jp/search/mall/YOOPAI+%E3%83%95%E3%82%A3%E3%83%A9%E3%83%A1%E3%83%B3%E3%83%88%E5%8F%8E%E7%B4%8D%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9/" %}
+
+**純正フィラメント：[Bambu Lab PETG Matte]({{ '/posts/2026/12/15/bambu-petg-matte/' | relative_url }})**
+
+{% include item-buttons.html amazon="https://www.amazon.co.jp/s?k=bambu+%E3%83%95%E3%82%A3%E3%83%A9%E3%83%A1%E3%83%B3%E3%83%88" rakuten="https://search.rakuten.co.jp/search/mall/bambu+%E3%83%95%E3%82%A3%E3%83%A9%E3%83%A1%E3%83%B3%E3%83%88/" %}
+
+**電源のオンオフ：[Tapo P110M]({{ '/posts/2026/12/20/tapo-p110m/' | relative_url }})**
+
+{% include item-buttons.html asin="B0C9PYJZJ7" rakuten="https://search.rakuten.co.jp/search/mall/Tapo+P110M/" %}
 
 ## 購入前のチェックポイント
 

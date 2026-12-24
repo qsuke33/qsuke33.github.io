@@ -9,7 +9,7 @@ thumb_icon: "medical"
 thumb_sub: "2026年分の確定申告"
 image: /assets/images/thumbs/iryohi-kojo-yarikata.png
 thumb: /assets/images/thumbs/iryohi-kojo-yarikata-sq.png
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 {%- assign aff = site.affiliate -%}
 {%- assign rakuten_search = "https://search.rakuten.co.jp/search/mall/%E3%82%BB%E3%83%AB%E3%83%95%E3%83%A1%E3%83%87%E3%82%A3%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E7%A8%8E%E5%88%B6%E5%AF%BE%E8%B1%A1/" -%}
@@ -106,9 +106,19 @@ last_modified_at: 2026-12-22
 - e-Taxなら、還付は**3週間ほど**が目安です。
 
 ### いつまでに出す？
+{: #itsumade}
 2026年分の確定申告の期間は、**2027年2月16日（火）〜3月15日（月）**です。税金が戻ってくるだけの申告（還付申告）なら、**2027年1月から**出せます。
 
-出し忘れても、還付申告は**翌年の1月1日から5年間**出せます。2021年分は**2026年12月31日まで**です。
+出し忘れても、還付申告は**翌年の1月1日から5年間**出せます。会社員など確定申告をする義務がなく、その年の申告をまだしていない人が対象です。源泉徴収票の「源泉徴収税額」が0円の年は、申告しても戻る所得税はありません。
+
+{%- assign build_day = site.time | date: "%Y%m%d" | plus: 0 -%}
+{%- if build_day <= 20261231 %}
+
+<div class="caution" id="deadline-kanpu2021" data-until="2027-01-01T00:00:00+09:00"><p><span class="point-ttl">注意</span>2021年分の期限は<strong>2026年12月31日</strong>です。<strong>e-Taxは12月29日〜31日が休み</strong>で、26日も午前10時まで使えません。28日の夜はマイナポータルなどのメンテナンスもあるので、27日までに送るつもりで進めると安心です。紙で郵送するときは、<strong>消印の日付</strong>が提出日になります。</p></div>
+<script>(function(){var e=document.getElementById("deadline-kanpu2021");if(e&&Date.now()>=Date.parse(e.getAttribute("data-until")))e.style.display="none";})();</script>
+{%- endif %}
+
+その年にもう確定申告をしていた人は、還付申告ではなく「更正の請求」という手続きになります（→[さかのぼれる年と期限の一覧]({% post_url 2026-12-24-ideco-kakutei-shinkoku %}#sakanobori)）。
 
 年末調整でiDeCoを出し忘れた人は、[iDeCoの分も同じ申告書で]({% post_url 2026-12-24-ideco-kakutei-shinkoku %})取り戻せます。
 
@@ -131,4 +141,4 @@ last_modified_at: 2026-12-22
 - [ふるさと納税の上限額シミュレーター]({{ '/tools/furusato/' | relative_url }})（医療費控除がある年は上限が少し下がります）
 - [手取り計算シミュレーター]({{ '/tools/tedori/' | relative_url }})
 
-<p class="note">※2026年12月時点の制度にもとづく一般的な説明です。対象になるかの判断や手続きの詳細は、国税庁のタックスアンサー（<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm" target="_blank" rel="noopener">No.1120 医療費を支払ったとき</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1129.htm" target="_blank" rel="noopener">No.1129 セルフメディケーション税制</a>）で確認してください。</p>
+<p class="note">※2026年12月時点の制度にもとづく一般的な説明です。対象になるかの判断や手続きの詳細は、国税庁のタックスアンサー（<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm" target="_blank" rel="noopener">No.1120 医療費を支払ったとき</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1129.htm" target="_blank" rel="noopener">No.1129 セルフメディケーション税制</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2030.htm" target="_blank" rel="noopener">No.2030 還付申告</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2036.htm" target="_blank" rel="noopener">No.2036 確定申告書の税務署への送付</a>）や、<a href="https://www.e-tax.nta.go.jp/info_center/index.html" target="_blank" rel="noopener">e-Taxの利用可能時間</a>で確認してください。</p>

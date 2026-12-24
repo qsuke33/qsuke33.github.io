@@ -23,6 +23,14 @@ layout: default
     <a class="btn btn-sub" href="{{ '/tools/furusato/' | relative_url }}">今年の上限額を計算する</a>
     {%- if onestop %}<a class="deadline-more" href="{{ onestop.url | relative_url }}">ワンストップ特例と確定申告、どっち？ ›</a>{% endif -%}
   </div>
+  {%- assign iryohi = site.posts | where: "slug", "iryohi-kojo-yarikata" | first -%}
+  {%- assign ideco_shinkoku = site.posts | where: "slug", "ideco-kakutei-shinkoku" | first %}
+  <p class="deadline-ttl deadline-ttl-next">2021年分の還付申告も12月31日まで</p>
+  <p class="deadline-txt">医療費控除やiDeCoの掛金を申告し忘れた会社員は、5年前の分まで税金を取り戻せます。e-Taxは12月29日〜31日が休みなので、早めに送りましょう。</p>
+  <div class="deadline-links">
+    {%- if iryohi %}<a class="deadline-more" href="{{ iryohi.url | relative_url }}#itsumade">医療費控除のやり方 ›</a>{% endif -%}
+    {%- if ideco_shinkoku %}<a class="deadline-more" href="{{ ideco_shinkoku.url | relative_url }}">iDeCoの確定申告のやり方 ›</a>{% endif -%}
+  </div>
 </div>
 <script>(function(){var e=document.getElementById("deadline-furusato");if(e&&Date.now()>=Date.parse(e.getAttribute("data-until")))e.style.display="none";})();</script>
 {%- endif %}
