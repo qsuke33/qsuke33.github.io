@@ -1429,7 +1429,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 
   
   
-</div></div></div></div><div class="b"><p class="l">見本：記事を開いたとき</p><div class="f" style="width:804px;height:250px"><div style="width:402px;height:125px;overflow:hidden;transform:scale(2);transform-origin:0 0"><div class="p2" style="min-height:100%"><header class="site-header">
+</div></div></div></div><div class="b"><p class="l">見本：記事を開いたとき</p><div class="f" style="width:804px;height:230px"><div style="width:402px;height:115px;overflow:hidden;transform:scale(2);transform-origin:0 0"><div class="p2" style="min-height:100%"><header class="site-header">
     <div class="wrap">
       <a class="site-title" href="/">年収400万で4000万貯めた人のお金ツール</a>
       <nav class="site-nav" aria-label="メインメニュー">
@@ -1440,7 +1440,6 @@ a.tag { color: var(--muted); text-decoration: none; }
       </nav>
     </div>
   </header>
-  <div class="wrap site-pr"><p><span>PR</span>当サイトは広告を含みます</p></div>
 
   <main class="wrap">
     <article class="post">
