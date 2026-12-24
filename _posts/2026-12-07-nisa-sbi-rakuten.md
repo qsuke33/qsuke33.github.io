@@ -9,7 +9,7 @@ thumb_icon: "chart"
 thumb_sub: "新NISAの口座選び"
 image: /assets/images/thumbs/nisa-sbi-rakuten.png
 thumb: /assets/images/thumbs/nisa-sbi-rakuten-sq.png
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 **「新NISAを始めたいけど、SBI証券と楽天証券、どっちで口座を作ればいいの？」と迷っていませんか？**
@@ -34,6 +34,8 @@ last_modified_at: 2026-12-22
 ### 2027年分の枠は1月から使える
 
 NISAの年間投資枠は、**つみたて投資枠が年120万円、成長投資枠が年240万円、合わせて年360万円**です。年ごとの枠なので、2027年分は**1月から新しく使えます**。生涯の上限（1,800万円、うち成長投資枠は1,200万円）は変わりません。
+
+年末の注文は、受渡日が年明けになると2027年の枠を使います。国内株なら12月29日の注文からです。年明けの積立の締切や、成長投資枠を一括で使うか分けるかは「[新NISAの年明けにやること]({% post_url 2026-12-25-nisa-nenshi-yarukoto %})」にまとめています。
 
 ### 証券会社を選ぶ・変えるなら、最初の買付の前に
 
