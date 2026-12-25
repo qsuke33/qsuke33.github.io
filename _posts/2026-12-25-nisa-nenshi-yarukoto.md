@@ -167,6 +167,8 @@ S&P500や全世界株式のような、低コストのファンドを積み立�
 
 <p class="cta-inline"><a class="btn" href="{{ '/tools/fire/' | relative_url }}">FIREシミュレーターで計算する</a></p>
 
+{% include offers.html key="rakuten_card" title="楽天証券のクレカ積立に、楽天カード" %}
+
 - [年収400万円台の会社員が、資産4,000万円になるまでにやったこと]({% post_url 2026-11-27-shisan-4000man %})
 - [2027年度税制改正大綱のポイント]({% post_url 2026-12-19-zeisei-kaisei-taiko-2027 %})
 
