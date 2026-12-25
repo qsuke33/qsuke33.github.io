@@ -9,7 +9,7 @@ thumb_icon: "doc"
 thumb_sub: "2026年分・年末調整のあと"
 image: /assets/images/thumbs/gensen-choshuhyo-mikata.png
 thumb: /assets/images/thumbs/gensen-choshuhyo-mikata-sq.png
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 **「年末調整のあとに源泉徴収票をもらったけど、数字が多すぎてどこを見ればいいかわからない」ということはありませんか？**
@@ -129,6 +129,17 @@ last_modified_at: 2026-12-22
 
 確定申告書を作るときは、源泉徴収票の「支払金額」「源泉徴収税額」「社会保険料等の金額」などをそのまま入力します。**源泉徴収票はなくさずに保管**しておきましょう。
 
+### 税金が戻るだけの申告なら、1月1日から出せる
+
+確定申告をする義務がない会社員が、医療費控除などで払いすぎた所得税を返してもらう申告を「還付申告」といいます。還付申告は**確定申告の期間（2月16日〜3月15日）を待たずに**出せます。
+
+- 2026年分は**2027年1月1日から5年間**出せます
+- 副業の所得が20万円を超えたなど、**確定申告をする義務がある人**は、3月15日までに申告します
+
+<div class="point"><p><span class="point-ttl">ポイント</span>まず源泉徴収票の「源泉徴収税額」を見ましょう。戻るのは、ここに書かれた所得税の範囲までです。<strong>0円なら、還付申告をしても戻る所得税はありません</strong>。</p></div>
+
+年末調整で出し忘れたiDeCoの掛金も、この申告で取り戻せます（→[さかのぼれる年と期限の一覧]({% post_url 2026-12-24-ideco-kakutei-shinkoku %}#sakanobori)）。
+
 ## まとめ：4つの数字を見れば、来年の節税も見えてくる
 
 源泉徴収票は、まず**支払金額 → 給与所得控除後の金額 → 所得控除の額の合計額 → 源泉徴収税額**の順に見れば、1年分の所得税がどう決まったかがわかります。
@@ -139,4 +150,4 @@ last_modified_at: 2026-12-22
 
 {% include offers.html key="ideco" title="iDeCoを始めるなら" %}
 
-<p class="note">参考（公式の情報）：<a href="https://www.nta.go.jp/publication/pamph/hotei/tebikihtml/index.htm" target="_blank" rel="noopener">国税庁「令和8年分 給与所得の源泉徴収票等の法定調書の作成と提出の手引」</a>（各欄の記載要領）、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hotei/7411.htm" target="_blank" rel="noopener">国税庁「No.7411 「給与所得の源泉徴収票」の提出範囲と提出枚数等」</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1410.htm" target="_blank" rel="noopener">国税庁「No.1410 給与所得控除」</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2260.htm" target="_blank" rel="noopener">国税庁「No.2260 所得税の税率」</a>、<a href="https://www.nta.go.jp/users/gensen/2026kiso/index.htm" target="_blank" rel="noopener">国税庁「令和8年度税制改正による所得税の基礎控除の引上げ等について」</a>、<a href="https://www.nta.go.jp/publication/pamph/shotoku/0026004-015.pdf" target="_blank" rel="noopener">国税庁「令和8年度税制改正（個人所得課税）の資料」</a>、<a href="https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/nencho_all.pdf" target="_blank" rel="noopener">国税庁「令和8年分 年末調整のしかた」</a>、<a href="https://www.nta.go.jp/information/other/data/r08/kakushin_kaijo/index.htm" target="_blank" rel="noopener">国税庁「令和8年分確定申告期の確定申告会場のお知らせ」</a></p>
+<p class="note">参考（公式の情報）：<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2030.htm" target="_blank" rel="noopener">国税庁「No.2030 還付申告」</a>、<a href="https://www.nta.go.jp/publication/pamph/hotei/tebikihtml/index.htm" target="_blank" rel="noopener">国税庁「令和8年分 給与所得の源泉徴収票等の法定調書の作成と提出の手引」</a>（各欄の記載要領）、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hotei/7411.htm" target="_blank" rel="noopener">国税庁「No.7411 「給与所得の源泉徴収票」の提出範囲と提出枚数等」</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1410.htm" target="_blank" rel="noopener">国税庁「No.1410 給与所得控除」</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2260.htm" target="_blank" rel="noopener">国税庁「No.2260 所得税の税率」</a>、<a href="https://www.nta.go.jp/users/gensen/2026kiso/index.htm" target="_blank" rel="noopener">国税庁「令和8年度税制改正による所得税の基礎控除の引上げ等について」</a>、<a href="https://www.nta.go.jp/publication/pamph/shotoku/0026004-015.pdf" target="_blank" rel="noopener">国税庁「令和8年度税制改正（個人所得課税）の資料」</a>、<a href="https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/nencho_all.pdf" target="_blank" rel="noopener">国税庁「令和8年分 年末調整のしかた」</a>、<a href="https://www.nta.go.jp/information/other/data/r08/kakushin_kaijo/index.htm" target="_blank" rel="noopener">国税庁「令和8年分確定申告期の確定申告会場のお知らせ」</a></p>

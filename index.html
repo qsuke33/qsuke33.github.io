@@ -34,6 +34,20 @@ layout: default
 </div>
 <script>(function(){var e=document.getElementById("deadline-furusato");if(e&&Date.now()>=Date.parse(e.getAttribute("data-until")))e.style.display="none";})();</script>
 {%- endif %}
+{%- comment %} 2027年1月1日〜10日だけ出す（ふるさと納税の締切の枠と入れ替わり。日付は見る人の端末で判定） {%- endcomment %}
+{%- if build_day <= 20270110 %}
+{%- assign onestop = site.posts | where: "slug", "furusato-onestop-kakuteishinkoku" | first -%}
+{%- if onestop %}
+<div class="deadline-notice" id="deadline-onestop" data-from="2027-01-01T00:00:00+09:00" data-until="2027-01-11T00:00:00+09:00" hidden>
+  <p class="deadline-ttl">ふるさと納税のワンストップ特例は1月10日まで</p>
+  <p class="deadline-txt">2026年に寄付した分は、申請書が2027年1月10日までに寄付先の自治体へ届く必要があります。10日は日曜日なので、郵送する人は早めに。寄付先が5つまでで、確定申告をしない会社員が使えます。</p>
+  <div class="deadline-links">
+    <a class="btn" href="{{ onestop.url | relative_url }}">ワンストップ特例と確定申告、どっち？</a>
+  </div>
+</div>
+<script>(function(){var e=document.getElementById("deadline-onestop"),n=Date.now();if(e&&n>=Date.parse(e.getAttribute("data-from"))&&n<Date.parse(e.getAttribute("data-until")))e.hidden=false;})();</script>
+{%- endif %}
+{%- endif %}
 
 {%- assign story = site.posts | where: "section", "money" | last -%}
 {%- if story %}
