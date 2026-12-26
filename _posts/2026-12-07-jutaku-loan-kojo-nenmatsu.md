@@ -80,7 +80,7 @@ last_modified_at: 2026-12-22
 <div class="caution"><p><span class="point-ttl">注意</span>住宅ローン控除で所得税がほとんどゼロになる人は、<strong>ふるさと納税の上限が下がる</strong>ことがあります（所得税から引ききれない分が住民税から引かれるため）。寄付する前に、少し余裕を持たせた額にしておきましょう。</p></div>
 
 - [ふるさと納税の上限額シミュレーター]({{ '/tools/furusato/' | relative_url }})
-- [ふるさと納税はいつまで？年末の5つのチェック]({{ '/posts/2026/12/05/furusato-nenmatsu/' | relative_url }})
+- [ふるさと納税は年明けに何をする？2026年分の手続き]({{ '/posts/2026/12/05/furusato-nenmatsu/' | relative_url }})
 
 ## 金利が上がってきた今、返済額も見直しておきたい
 
