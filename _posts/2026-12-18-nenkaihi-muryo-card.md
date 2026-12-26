@@ -3,14 +3,14 @@ title: "年会費無料のクレジットカードの選び方【2026年】リ�
 category: クレジットカード
 section: money
 topic: kakei
-description: "年会費無料のクレジットカードはどれを選べばいい？還元率1.2%のリクルートカード、39歳以下なら申し込めるJCB カード W、優待と旅行保険のエポスカードを、各社の公式サイトで確かめた条件（還元率・ポイントの使い道・申込条件）で比べました。2026年12月時点。"
+description: "年会費無料のクレジットカードはどれを選べばいい？還元率1.2%のリクルートカード、39歳以下なら申し込めるJCB カード W、優待と旅行保険のエポスカードを、各社の公式サイトで確かめた条件（還元率・ポイントの使い道・申込条件）で比べました。2027年1月4日から還元率が0.5%になるdカードの変更点もまとめています。2026年12月時点。"
 thumb_text: "年会費無料の|カードの選び方"
 thumb_color: "#1f5f8b"
 thumb_icon: "card"
 thumb_sub: "還元率で比べる"
 image: /assets/images/thumbs/nenkaihi-muryo-card.png
 thumb: /assets/images/thumbs/nenkaihi-muryo-card-sq.png
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 <p class="note">#アフィリエイト広告</p>
@@ -27,6 +27,7 @@ last_modified_at: 2026-12-22
 - JCB カード Wは**18〜39歳**しか申し込めないが、**40歳以降も年会費は無料のまま**
 - エポスカードは**優待店と海外旅行保険**（旅行代金などをカードで払うと付く）が強み
 - **楽天カード**も年会費は永年無料。楽天市場の買い物で**ポイントが+2倍**（SPU）
+- **dカード**（一般）は2027年1月4日の利用分から、通常の還元率が**1%→0.5%**に。1年間使わないと年会費がかかるようになる
 </div>
 
 {% include offers.html key="card_free" title="年会費無料のカードを申し込むなら" %}
@@ -100,6 +101,30 @@ JCB カード Wは、**18〜39歳の人だけが申し込めるカード**です
 
 私は楽天経済圏で生活しているので、ふだんは楽天カードを使っています。楽天以外のサービスが中心の人は、[楽天経済圏のまとめ]({{ '/posts/2026/11/28/rakuten-keizaiken/' | relative_url }})と比べて、自分の買い物に合うカードを選んでみてください。投資のポイントを集めるなら「[ウエル活のやり方]({{ '/posts/2026/12/11/welkatsu-toushi-point/' | relative_url }})」も参考になります。
 
+## dカードを使っている人へ：2027年1月4日から還元率が0.5%に
+
+年会費無料で還元率1%だった**dカード（一般）**は、2027年に条件が変わります。dカード GOLD U・GOLD・PLATINUM は、この変更の対象外です。
+
+| 支払い方 | 今まで | 1月4日から |
+|---|---|---|
+| カードで通常の支払い | 1%（100円で1ポイント） | **0.5%**（200円で1ポイント） |
+| d払い（支払い方法をdカードに設定） | 1%（200円で2ポイント） | 1%のまま |
+
+そのほかの変更は次の2つです。
+
+- **スマホのタッチ決済**：2027年**5月の利用分から**200円で2ポイント（1%）に。番号が4363・5344・5365のどれかで始まるカードだけが対象
+- **年会費**：前の年度に**1度も使わないと1,650円**。2027年1月以降の利用で判定し、請求は2028年2月の引き落とし分から（初年度は無料）
+
+d払いで1%を保つ場合、2ポイントのうち1ポイントは、使い道と期限が決まった「期間・用途限定」のポイントです。公共料金や税金など、今も200円で1ポイントの支払い先は、これまでと変わりません。
+
+使い方別に見ると、次のようになります。
+
+- **d払いをよく使う人**：支払い方法をdカードにしておけば、合計1%のまま
+- **カードをそのまま出して払う人・ネット通販で使う人**：1万円の買い物で100ポイントが**50ポイント**に。どこでも1.2%のリクルートカードなら120ポイント
+- **ほとんど使っていない人**：年会費がかかる前に、年に1度は使うか、解約するかを決めておく
+
+<div class="point"><p><span class="point-ttl">ポイント</span>支払いを別のカードに移すときは、<strong>携帯料金やサブスクなど、dカードで自動で払っているもの</strong>を先に書き出しておくと、支払いの漏れを防げます。</p></div>
+
 ## まとめ：年会費無料なら、使い方に合う1枚を
 
 - 3枚とも**年会費永年無料**。持っているだけでお金がかかることはない
@@ -113,6 +138,6 @@ JCB カード Wは、**18〜39歳の人だけが申し込めるカード**です
 
 {% include offers.html key="rakuten_card" title="楽天市場でよく買うなら、楽天カード" %}
 
-<p class="note">※ 年会費・還元率・申込条件は2026年12月18日に各社の公式サイトで確かめたものです。キャンペーンの内容は含めていません。最新の条件は、各社の公式サイトでご確認ください。</p>
+<p class="note">※ 年会費・還元率・申込条件は2026年12月18日（dカードは12月26日）に各社の公式サイトで確かめたものです。キャンペーンの内容は含めていません。最新の条件は、各社の公式サイトでご確認ください。</p>
 
-<p class="note">参考（公式の情報）：<a href="https://recruit-card.jp/" target="_blank" rel="noopener">リクルートカード</a>・<a href="https://recruit-card.jp/point/" target="_blank" rel="noopener">リクルートカード ポイントを貯める・使う</a>／<a href="https://www.jcb.co.jp/promotion/ordercard/w/index.html" target="_blank" rel="noopener">JCB カード W（JCB公式）</a>／<a href="https://www.eposcard.co.jp/index.html" target="_blank" rel="noopener">エポスカード</a>・<a href="https://www.eposcard.co.jp/epospoint/index.html" target="_blank" rel="noopener">エポスポイントについて</a>・<a href="https://faq.eposcard.co.jp/faq/show/4277?category_id=57&site_domain=default" target="_blank" rel="noopener">エポスカード FAQ（海外旅行傷害保険）</a>／<a href="https://event.rakuten.co.jp/campaign/point-up/everyday/point/" target="_blank" rel="noopener">楽天市場 SPU（楽天カードの+2倍）</a></p>
+<p class="note">参考（公式の情報）：<a href="https://recruit-card.jp/" target="_blank" rel="noopener">リクルートカード</a>・<a href="https://recruit-card.jp/point/" target="_blank" rel="noopener">リクルートカード ポイントを貯める・使う</a>／<a href="https://www.jcb.co.jp/promotion/ordercard/w/index.html" target="_blank" rel="noopener">JCB カード W（JCB公式）</a>／<a href="https://www.eposcard.co.jp/index.html" target="_blank" rel="noopener">エポスカード</a>・<a href="https://www.eposcard.co.jp/epospoint/index.html" target="_blank" rel="noopener">エポスポイントについて</a>・<a href="https://faq.eposcard.co.jp/faq/show/4277?category_id=57&site_domain=default" target="_blank" rel="noopener">エポスカード FAQ（海外旅行傷害保険）</a>／<a href="https://event.rakuten.co.jp/campaign/point-up/everyday/point/" target="_blank" rel="noopener">楽天市場 SPU（楽天カードの+2倍）</a>／<a href="https://dcard.docomo.ne.jp/std/info/correction20260901.html" target="_blank" rel="noopener">dカード「dポイント進呈率・年会費改定のお知らせ」</a></p>
