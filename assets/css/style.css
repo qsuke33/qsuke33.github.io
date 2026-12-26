@@ -142,12 +142,6 @@ main.wrap { padding-top: 20px; padding-bottom: 40px; }
 .offer-note { margin: 4px 0 0; font-size: .8rem; color: var(--muted); }
 .section-title { font-size: 1.1rem; margin: 24px 0 12px; }
 /* トップ */
-.hero { margin: 4px 0 8px; padding: 22px 18px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
-.hero h1 { margin: 0 0 8px; font-size: 1.45rem; line-height: 1.45; letter-spacing: .01em; }
-.hero p { margin: 0 0 14px; color: var(--muted); font-size: .95rem; }
-.trust { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: .85rem; }
-.trust li { display: flex; align-items: center; gap: 8px; }
-.trust .icon { width: 20px; height: 20px; color: var(--accent); flex: 0 0 auto; }
 .tool-list a { display: flex; gap: 14px; align-items: center; }
 .tool-list .tool-icon { flex: 0 0 44px; width: 44px; height: 44px; border-radius: 10px; background: #eef6f2; color: var(--accent); display: flex; align-items: center; justify-content: center; }
 .tool-list .tool-text { font-size: 1rem; color: var(--fg); min-width: 0; display: block; }
@@ -280,10 +274,6 @@ main.wrap { padding-top: 20px; padding-bottom: 40px; }
 .manual-toc ~ table th { background: var(--card); white-space: nowrap; }
 .post-body pre { overflow-x: auto; max-width: 100%; }
 
-/* トップの3つの特徴を1行に */
-.trust { display: flex; flex-wrap: wrap; gap: 6px 18px; }
-.trust li { gap: 5px; white-space: nowrap; }
-@media (max-width: 420px) { .trust { gap: 4px 8px; font-size: .72rem; letter-spacing: -.02em; } .trust li { gap: 3px; } .trust .icon { width: 14px; height: 14px; } }
 /* 記事の読みやすさ（要点ボックス・ポイント・グラフ・広告カード） */
 .summary { margin: 18px 0; padding: 14px 16px; background: #fffaf0; border: 2px solid #f0c75e; border-radius: 12px; }
 .summary-ttl { margin: 0 0 6px; font-weight: 800; color: #7a5200; }
@@ -390,3 +380,24 @@ a.tag { color: var(--muted); text-decoration: none; }
 .deadline-links .btn { display: block; text-align: center; border-radius: 999px; }
 .deadline-links .btn-sub { background: var(--card); color: var(--accent); border: 1px solid var(--accent); }
 .deadline-more { font-size: .88rem; text-align: center; }
+.deadline-notice summary { cursor: pointer; font-weight: 700; font-size: .9rem; line-height: 1.6; color: #7a5200; }
+.deadline-notice summary span { display: inline-block; margin-right: 8px; padding: 0 8px; border-radius: 999px; background: #7a5200; color: #fff; font-size: .75rem; }
+.deadline-notice[open] summary { margin-bottom: 10px; }
+/* トップ：計算ツールへの細いリンク → 新しい記事（いちばん新しい1本は大きく） */
+.top-tools { display: flex; align-items: center; gap: 10px; margin: 4px 0 8px; padding: 8px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; color: var(--fg); text-decoration: none; }
+.top-tools:hover, .lead-card:hover, .tool-chips a:hover { border-color: var(--accent); }
+.top-tools .tool-icon { flex: 0 0 34px; height: 34px; border-radius: 8px; background: #eef6f2; color: var(--accent); display: flex; align-items: center; justify-content: center; }
+.top-tools .icon { width: 22px; height: 22px; }
+.top-tools-text { flex: 1; min-width: 0; line-height: 1.5; }
+.top-tools h1 { margin: 0; font-size: .9rem; line-height: 1.5; }
+.top-tools-text > span { display: block; font-size: .8rem; color: var(--accent); font-weight: 700; }
+.top-tools-go { color: var(--accent); font-size: 1.4rem; line-height: 1; }
+.deadline-notice { margin: 8px 0; padding: 7px 12px; border-width: 1px; border-radius: 10px; }
+.lead-card { display: block; margin-bottom: 12px; overflow: hidden; background: var(--card); border: 1px solid var(--line); border-radius: 10px; color: var(--fg); text-decoration: none; }
+.lead-card img { display: block; width: 100%; aspect-ratio: 1200 / 630; object-fit: cover; background: #eee; }
+.lead-text { display: block; padding: 10px 14px 12px; }
+.lead-text h2 { margin: 0 0 4px; font-size: 1.1rem; line-height: 1.5; }
+.lead-text .post-meta { display: block; }
+.new { display: inline-block; margin-right: 6px; padding: 0 6px; border-radius: 3px; background: #b3261e; color: #fff; font-size: .68rem; line-height: 1.6; }
+.tool-chips { list-style: none; margin: 0 0 20px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.tool-chips a { display: block; padding: 6px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 999px; font-size: .88rem; font-weight: 700; line-height: 1.5; text-decoration: none; }

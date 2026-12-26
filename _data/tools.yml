@@ -1,38 +1,47 @@
 # 計算ツールの一覧（トップページ・/tools/・各ツール下部の「ほかの計算ツール」で共通に使う）
-# ツールを追加したら、ここに1件足すだけで全部に反映される。上から順に表示。
+# ツールを追加したら、ここに1件足すだけで全部に反映される。上から順に表示。short はトップの小さいリンクに出す短い名前。
 - url: /tools/tedori/
   icon: wallet
   name: 手取り計算シミュレーター
+  short: 手取り
   summary: 年収（額面）から手取りを計算。年収200万〜2000万円の早見表つき
 - url: /tools/fukugyo/
   icon: laptop
   name: 副業の税金シミュレーター
+  short: 副業の税金
   summary: 副業で増える税金と、確定申告が必要か（20万円ルール）を判定
 - url: /tools/nenshu-kabe/
   icon: wall
   name: 年収の壁 早見表・判定ツール
+  short: 年収の壁
   summary: 178万・136万・130万円など、2026年の壁を超えるか判定
 - url: /tools/furusato/
   icon: gift
   name: ふるさと納税 控除上限額シミュレーター
+  short: ふるさと納税
   summary: 寄付額の上限の目安を計算。年収・家族別の早見表つき
 - url: /tools/ideco/
   icon: piggy
   name: iDeCo 節税シミュレーター
+  short: iDeCo
   summary: 掛金でいくら税金が安くなるか計算（2026年12月の上限引き上げ対応）
 - url: /tools/fire/
   icon: fire
   name: FIRE 取り崩しシミュレーター
+  short: FIRE
   summary: 資産は何歳までもつ？年齢ごとに取り崩し額を変えて試算
 - url: /tools/iryohi/
   icon: cross
   name: 医療費控除シミュレーター
+  short: 医療費控除
   summary: 医療費控除でいくら戻るか、セルフメディケーション税制と比較
 - url: /tools/loan/
   icon: house
   name: 住宅ローン返済シミュレーター
+  short: 住宅ローン
   summary: 毎月の返済額・総返済額と、金利が上がった場合の比較
 - url: /tools/taishokukin/
   icon: briefcase
   name: 退職金の税金・手取りシミュレーター
+  short: 退職金
   summary: 退職所得控除を自動計算し、退職金の税金と手取りを計算
