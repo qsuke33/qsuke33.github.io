@@ -1,0 +1,61 @@
+# main に push するたび、Cloudflare Pages の公開を待ってから、変わったページを IndexNow（Bing など）に知らせる。
+# 中身と使い方は scripts/indexnow.py。手で全ページを送り直すときは Actions の画面の「Run workflow」。
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  checks: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: 変わったページを調べる
+        id: pages
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -o pipefail
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
+            echo "args=--all" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          git cat-file -e "$BEFORE^{commit}" 2>/dev/null || BEFORE=$(git rev-parse HEAD~1)
+          # 鍵ファイルを新しく置いたときは、全ページを1回送る
+          if git diff --name-only --diff-filter=A "$BEFORE" HEAD | grep -Eq '^[0-9a-f]{32}\.txt$'; then
+            echo "args=--all" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          python3 scripts/indexnow.py "$BEFORE" HEAD --dry | tee /tmp/pages
+          if grep -q '^対象 0ページ' /tmp/pages; then echo "ページの変更なし"; exit 0; fi
+          echo "args=$BEFORE HEAD" >> "$GITHUB_OUTPUT"
+
+      - name: Cloudflare Pages の公開を待つ
+        id: deploy
+        if: steps.pages.outputs.args != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 60); do
+            c=$(gh api "repos/$GITHUB_REPOSITORY/commits/$GITHUB_SHA/check-runs" --jq '[.check_runs[]|select(.name=="Cloudflare Pages")][0].conclusion // ""' || true)
+            echo "$i: ${c:-待ち}"
+            if [ "$c" = "success" ]; then echo "ok=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+            if [ -n "$c" ]; then break; fi
+            sleep 15
+          done
+          echo "::warning title=IndexNow::Cloudflare の公開を確かめられなかったので送りませんでした"
+
+      - name: IndexNow に送る
+        if: steps.deploy.outputs.ok == '1'
+        env:
+          ARGS: ${{ steps.pages.outputs.args }}
+        run: python3 scripts/indexnow.py $ARGS
