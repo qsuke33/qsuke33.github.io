@@ -399,7 +399,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 .new { display: inline-block; margin-right: 6px; padding: 0 6px; border-radius: 3px; background: #b3261e; color: #fff; font-size: .68rem; line-height: 1.6; }
 .tool-chips { list-style: none; margin: 0 0 20px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .tool-chips a { display: block; padding: 6px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 999px; font-size: .88rem; font-weight: 700; line-height: 1.5; text-decoration: none; }
-.site-header{position:static!important}.bd{width:390px}]]></style><svg x="0" y="0" width="585.0" height="980" viewBox="0 0 390 653"><foreignObject x="0" y="0" width="390" height="653"><div xmlns="http://www.w3.org/1999/xhtml" style="height:653px;overflow:hidden;background:#fafaf7"><div style="margin-top:-0px"><div xmlns="http://www.w3.org/1999/xhtml" class="bd">
+.site-header{position:static!important}.bd{width:390px}]]></style><svg x="0" y="0" width="585.0" height="980" viewBox="0 0 390 653"><foreignObject x="0" y="0" width="390" height="653"><div xmlns="http://www.w3.org/1999/xhtml" style="height:653px;overflow:hidden;background:#fafaf7"><div style="margin-top:-0px"><div xmlns="http://www.w3.org/1999/xhtml" class="bd" style="width:390px">
   <header class="site-header">
     <div class="wrap">
       <a class="site-title" href="/">年収400万で4000万貯めた人のお金ツール</a>
@@ -568,7 +568,7 @@ a.tag { color: var(--muted); text-decoration: none; }
   <!-- Cloudflare Web Analytics（Cookieを使わないアクセス解析） -->
   
 </div>
-</div></div></foreignObject></svg><svg x="595" y="0" width="562.5" height="980" viewBox="0 0 375 653"><foreignObject x="0" y="0" width="375" height="653"><div xmlns="http://www.w3.org/1999/xhtml" style="height:653px;overflow:hidden;background:#fafaf7"><div style="margin-top:-0px"><div xmlns="http://www.w3.org/1999/xhtml" class="bd">
+</div></div></foreignObject></svg><svg x="595" y="0" width="562.5" height="980" viewBox="0 0 375 653"><foreignObject x="0" y="0" width="375" height="653"><div xmlns="http://www.w3.org/1999/xhtml" style="height:653px;overflow:hidden;background:#fafaf7"><div style="margin-top:-0px"><div xmlns="http://www.w3.org/1999/xhtml" class="bd" style="width:375px">
   <header class="site-header">
     <div class="wrap">
       <a class="site-title" href="/">年収400万で4000万貯めた人のお金ツール</a>
@@ -737,7 +737,7 @@ a.tag { color: var(--muted); text-decoration: none; }
   <!-- Cloudflare Web Analytics（Cookieを使わないアクセス解析） -->
   
 </div>
-</div></div></foreignObject></svg><svg x="1167" y="0" width="480.0" height="980" viewBox="0 0 320 653"><foreignObject x="0" y="0" width="320" height="653"><div xmlns="http://www.w3.org/1999/xhtml" style="height:653px;overflow:hidden;background:#fafaf7"><div style="margin-top:-0px"><div xmlns="http://www.w3.org/1999/xhtml" class="bd">
+</div></div></foreignObject></svg><svg x="1167" y="0" width="480.0" height="980" viewBox="0 0 320 653"><foreignObject x="0" y="0" width="320" height="653"><div xmlns="http://www.w3.org/1999/xhtml" style="height:653px;overflow:hidden;background:#fafaf7"><div style="margin-top:-0px"><div xmlns="http://www.w3.org/1999/xhtml" class="bd" style="width:320px">
   <header class="site-header">
     <div class="wrap">
       <a class="site-title" href="/">年収400万で4000万貯めた人のお金ツール</a>
