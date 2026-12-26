@@ -378,11 +378,12 @@ a.tag { color: var(--muted); text-decoration: none; }
 .top-tools-text > span { display: block; font-size: .8rem; color: var(--accent); font-weight: 700; }
 .top-tools-go { color: var(--accent); font-size: 1.4rem; line-height: 1; }
 .deadline-notice { margin: 8px 0; padding: 7px 12px; border-width: 1px; border-radius: 10px; }
-.lead-card { display: block; margin-bottom: 12px; overflow: hidden; background: var(--card); border: 1px solid var(--line); border-radius: 10px; color: var(--fg); text-decoration: none; }
-.lead-card .im { display: block; width: 100%; aspect-ratio: 1200 / 630; object-fit: cover; background: #eee; }
-.lead-text { display: block; padding: 10px 14px 12px; }
+.lead-card { display: flex; align-items: center; margin-bottom: 12px; overflow: hidden; background: var(--card); border: 1px solid var(--line); border-radius: 10px; color: var(--fg); text-decoration: none; }
+.lead-card .im { display: block; flex: none; width: 52%; aspect-ratio: 1200 / 630; object-fit: cover; background: #eee; }
+.lead-text { display: block; min-width: 0; padding: 10px 16px 12px; }
 .lead-text h2 { margin: 0 0 4px; font-size: 1.1rem; line-height: 1.5; }
 .lead-text .post-meta { display: block; }
+
 .new { display: inline-block; margin-right: 6px; padding: 0 6px; border-radius: 3px; background: #b3261e; color: #fff; font-size: .68rem; line-height: 1.6; }
 .tool-chips { list-style: none; margin: 0 0 20px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .tool-chips a { display: block; padding: 6px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 999px; font-size: .88rem; font-weight: 700; line-height: 1.5; text-decoration: none; }
