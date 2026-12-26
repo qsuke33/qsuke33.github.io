@@ -3,7 +3,7 @@ layout: default
 ---
 {%- comment %} トップは「新しい記事」が主役。上は計算ツールの場所がわかる細い1本だけにして、ツールを全部並べるのは /tools/ に任せる（オーナー 2026-12-27） {%- endcomment %}
 <a class="top-tools" href="{{ '/tools/' | relative_url }}">
-  <span class="tool-icon">{% include icon.html name="wallet" %}</span>
+  <span class="tool-icon">{% include icon.html name="calc" %}</span>
   <span class="top-tools-text">
     <h1>お金の計算を、2026年の最新制度で。</h1>
     <span>計算ツール{{ site.data.tools.size }}本｜無料・入力は送信しない</span>
@@ -16,7 +16,7 @@ layout: default
 {%- assign furu = site.posts | where: "slug", "furusato-nenmatsu" | first -%}
 {%- assign onestop = site.posts | where: "slug", "furusato-onestop-kakuteishinkoku" | first -%}
 <details class="deadline-notice" id="deadline-furusato" data-until="2027-01-01T00:00:00+09:00">
-  <summary><span>12月31日まで</span>ふるさと納税・2021年分の還付申告</summary>
+  <summary><span>12月31日まで</span>ふるさと納税・還付申告</summary>
   <p class="deadline-ttl">ふるさと納税の2026年分は12月31日の決済まで</p>
   <p class="deadline-txt">申し込んだ日ではなく、支払いが終わった日で決まります。上限額を確かめてから寄付すると、払いすぎを防げます。</p>
   <div class="deadline-links">
@@ -40,7 +40,7 @@ layout: default
 {%- assign onestop = site.posts | where: "slug", "furusato-onestop-kakuteishinkoku" | first -%}
 {%- if onestop %}
 <details class="deadline-notice" id="deadline-onestop" data-from="2027-01-01T00:00:00+09:00" data-until="2027-01-11T00:00:00+09:00" hidden>
-  <summary><span>1月10日まで</span>ふるさと納税のワンストップ特例</summary>
+  <summary><span>1月10日まで</span>ワンストップ特例の申請</summary>
   <p class="deadline-ttl">ふるさと納税のワンストップ特例は1月10日まで</p>
   <p class="deadline-txt">2026年に寄付した分は、申請書が2027年1月10日までに寄付先の自治体へ届く必要があります。10日は日曜日なので、郵送する人は早めに。寄付先が5つまでで、確定申告をしない会社員が使えます。</p>
   <div class="deadline-links">

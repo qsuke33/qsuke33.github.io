@@ -386,7 +386,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 .new { display: inline-block; margin-right: 6px; padding: 0 6px; border-radius: 3px; background: #b3261e; color: #fff; font-size: .68rem; line-height: 1.6; }
 .tool-chips { list-style: none; margin: 0 0 20px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .tool-chips a { display: block; padding: 6px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 999px; font-size: .88rem; font-weight: 700; line-height: 1.5; text-decoration: none; }
-.site-header{position:static!important}.bd{width:950px}]]></style><svg x="0" y="0" width="950.0" height="980" viewBox="0 0 950 980"><foreignObject x="0" y="0" width="950" height="980"><div xmlns="http://www.w3.org/1999/xhtml" style="height:980px;overflow:hidden;background:#fafaf7"><div style="margin-top:-0px"><div xmlns="http://www.w3.org/1999/xhtml" class="bd">
+.site-header{position:static!important}.bd{width:950px}]]></style><svg x="0" y="0" width="950.0" height="980" viewBox="0 0 950 980"><foreignObject x="0" y="0" width="950" height="980"><div xmlns="http://www.w3.org/1999/xhtml" style="height:980px;overflow:hidden;background:#fafaf7"><div style="margin-top:-1960px"><div xmlns="http://www.w3.org/1999/xhtml" class="bd">
   <header class="site-header">
     <div class="wrap">
       <a class="site-title" href="/">年収400万で4000万貯めた人のお金ツール</a>
@@ -403,7 +403,7 @@ a.tag { color: var(--muted); text-decoration: none; }
   <main class="wrap">
     
 <a class="top-tools" href="/tools/">
-  <span class="tool-icon"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><circle cx="16.5" cy="14.5" r="1.2"/><path d="M6 6l9-3 1.5 3"/></svg>
+  <span class="tool-icon"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><rect x="8" y="6" width="8" height="4" rx="1"/><path d="M8.5 14h.01M12 14h.01M15.5 14h.01M8.5 17.5h.01M12 17.5h.01M15.5 17.5h.01"/></svg>
 </span>
   <span class="top-tools-text">
     <h1>お金の計算を、2026年の最新制度で。</h1>
@@ -411,7 +411,7 @@ a.tag { color: var(--muted); text-decoration: none; }
   </span>
   <span class="top-tools-go" aria-hidden="true">›</span>
 </a><details class="deadline-notice" id="deadline-furusato" data-until="2027-01-01T00:00:00+09:00">
-  <summary><span>12月31日まで</span>ふるさと納税・2021年分の還付申告</summary>
+  <summary><span>12月31日まで</span>ふるさと納税・還付申告</summary>
   <p class="deadline-ttl">ふるさと納税の2026年分は12月31日の決済まで</p>
   <p class="deadline-txt">申し込んだ日ではなく、支払いが終わった日で決まります。上限額を確かめてから寄付すると、払いすぎを防げます。</p>
   <div class="deadline-links"><a class="btn" href="/posts/2026/12/05/furusato-nenmatsu/">締切前の5つのチェック</a><a class="btn btn-sub" href="/tools/furusato/">今年の上限額を計算する</a><a class="deadline-more" href="/posts/2026/12/03/furusato-onestop-kakuteishinkoku/">ワンストップ特例と確定申告、どっち？ ›</a></div>
@@ -421,7 +421,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 </details>
 
 <details class="deadline-notice" id="deadline-onestop" data-from="2027-01-01T00:00:00+09:00" data-until="2027-01-11T00:00:00+09:00" hidden="">
-  <summary><span>1月10日まで</span>ふるさと納税のワンストップ特例</summary>
+  <summary><span>1月10日まで</span>ワンストップ特例の申請</summary>
   <p class="deadline-ttl">ふるさと納税のワンストップ特例は1月10日まで</p>
   <p class="deadline-txt">2026年に寄付した分は、申請書が2027年1月10日までに寄付先の自治体へ届く必要があります。10日は日曜日なので、郵送する人は早めに。寄付先が5つまでで、確定申告をしない会社員が使えます。</p>
   <div class="deadline-links">
@@ -555,7 +555,7 @@ a.tag { color: var(--muted); text-decoration: none; }
   <!-- Cloudflare Web Analytics（Cookieを使わないアクセス解析） -->
   
 </div>
-</div></div></foreignObject></svg><svg x="960" y="0" width="950.0" height="980" viewBox="0 0 950 980"><foreignObject x="0" y="0" width="950" height="980"><div xmlns="http://www.w3.org/1999/xhtml" style="height:980px;overflow:hidden;background:#fafaf7"><div style="margin-top:-980px"><div xmlns="http://www.w3.org/1999/xhtml" class="bd">
+</div></div></foreignObject></svg><svg x="960" y="0" width="950.0" height="980" viewBox="0 0 950 980"><foreignObject x="0" y="0" width="950" height="980"><div xmlns="http://www.w3.org/1999/xhtml" style="height:980px;overflow:hidden;background:#fafaf7"><div style="margin-top:-2940px"><div xmlns="http://www.w3.org/1999/xhtml" class="bd">
   <header class="site-header">
     <div class="wrap">
       <a class="site-title" href="/">年収400万で4000万貯めた人のお金ツール</a>
@@ -572,7 +572,7 @@ a.tag { color: var(--muted); text-decoration: none; }
   <main class="wrap">
     
 <a class="top-tools" href="/tools/">
-  <span class="tool-icon"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><circle cx="16.5" cy="14.5" r="1.2"/><path d="M6 6l9-3 1.5 3"/></svg>
+  <span class="tool-icon"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><rect x="8" y="6" width="8" height="4" rx="1"/><path d="M8.5 14h.01M12 14h.01M15.5 14h.01M8.5 17.5h.01M12 17.5h.01M15.5 17.5h.01"/></svg>
 </span>
   <span class="top-tools-text">
     <h1>お金の計算を、2026年の最新制度で。</h1>
@@ -580,7 +580,7 @@ a.tag { color: var(--muted); text-decoration: none; }
   </span>
   <span class="top-tools-go" aria-hidden="true">›</span>
 </a><details class="deadline-notice" id="deadline-furusato" data-until="2027-01-01T00:00:00+09:00">
-  <summary><span>12月31日まで</span>ふるさと納税・2021年分の還付申告</summary>
+  <summary><span>12月31日まで</span>ふるさと納税・還付申告</summary>
   <p class="deadline-ttl">ふるさと納税の2026年分は12月31日の決済まで</p>
   <p class="deadline-txt">申し込んだ日ではなく、支払いが終わった日で決まります。上限額を確かめてから寄付すると、払いすぎを防げます。</p>
   <div class="deadline-links"><a class="btn" href="/posts/2026/12/05/furusato-nenmatsu/">締切前の5つのチェック</a><a class="btn btn-sub" href="/tools/furusato/">今年の上限額を計算する</a><a class="deadline-more" href="/posts/2026/12/03/furusato-onestop-kakuteishinkoku/">ワンストップ特例と確定申告、どっち？ ›</a></div>
@@ -590,7 +590,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 </details>
 
 <details class="deadline-notice" id="deadline-onestop" data-from="2027-01-01T00:00:00+09:00" data-until="2027-01-11T00:00:00+09:00" hidden="">
-  <summary><span>1月10日まで</span>ふるさと納税のワンストップ特例</summary>
+  <summary><span>1月10日まで</span>ワンストップ特例の申請</summary>
   <p class="deadline-ttl">ふるさと納税のワンストップ特例は1月10日まで</p>
   <p class="deadline-txt">2026年に寄付した分は、申請書が2027年1月10日までに寄付先の自治体へ届く必要があります。10日は日曜日なので、郵送する人は早めに。寄付先が5つまでで、確定申告をしない会社員が使えます。</p>
   <div class="deadline-links">
