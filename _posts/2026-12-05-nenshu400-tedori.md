@@ -1,5 +1,5 @@
 ---
-title: "年収400万円の手取りはいくら？【2026年】月の手取り約26万円・税金と社会保険料の内訳"
+title: "年収400万円の手取りはいくら？【2026・2027年】月の手取り約26万円・税金と社会保険料の内訳"
 category: 税金・制度
 section: money
 topic: kakei
@@ -9,6 +9,7 @@ thumb_icon: "coins"
 thumb_sub: "2026年の税制で計算"
 image: /assets/images/thumbs/nenshu400-tedori.png
 thumb: /assets/images/thumbs/nenshu400-tedori-sq.png
+last_modified_at: 2026-12-27
 ---
 
 **「年収400万円って、実際に使えるお金はいくらなんだろう？」と気になっていませんか？**
@@ -67,7 +68,7 @@ thumb: /assets/images/thumbs/nenshu400-tedori-sq.png
 
 ## 2026年は所得税が少し安くなっている
 
-2026年（令和8年）分は、税制改正で**所得税の基礎控除と給与所得控除の最低額が引き上げられ**、年収400万円くらいの人は所得税が以前より少し安くなっています。
+2026年（令和8年）分は、税制改正で**所得税の基礎控除と給与所得控除の最低額が引き上げられ**、年収400万円くらいの人は所得税が以前より少し安くなっています。**2027年分も、基礎控除と給与所得控除の額は同じ**です（国税庁）。社会保険の料率は年度ごとに見直されるので、2027年の春から手取りが少し変わることがあります。
 
 一方で、**子ども・子育て支援金**が2026年度から健康保険料と一緒に引かれるようになり、社会保険料はわずかに増えています。
 
@@ -84,7 +85,7 @@ iDeCoの掛金は全額が所得控除になります。年収400万円（所得
 
 ### 2. ふるさと納税で実質2,000円で返礼品をもらう
 
-年収400万円・独身の人の上限の目安は**約4.2万円**（2026年の税制で計算）。お米や日用品など、どうせ買うものを返礼品で受け取れば、そのぶん家計が浮きます。2026年分は**12月31日まで**です。
+年収400万円・独身の人の上限の目安は**約4.2万円**（2026年の税制で計算）。お米や日用品など、どうせ買うものを返礼品で受け取れば、そのぶん家計が浮きます。その年の分になるのは、**12月31日までに決済が終わった寄付**です。
 
 - [ふるさと納税の上限額シミュレーター]({{ '/tools/furusato/' | relative_url }})
 - [ふるさと納税はいつまで？年末の5つのチェック]({{ '/posts/2026/12/05/furusato-nenmatsu/' | relative_url }})
@@ -117,4 +118,4 @@ iDeCoの掛金は全額が所得控除になります。年収400万円（所得
 
 <p class="note">※2026年（令和8年）の税制と、令和8年度の協会けんぽの平均料率などで計算した目安です。実際の金額は、勤め先の健康保険、住んでいる自治体、通勤手当、各種控除で変わります。</p>
 
-<p class="note">参考（公式の情報）：<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1410.htm" target="_blank" rel="noopener">国税庁「No.1410 給与所得控除」</a>、<a href="https://www.nta.go.jp/users/gensen/2025kiso/index.htm" target="_blank" rel="noopener">国税庁「令和7年度税制改正による所得税の基礎控除の見直し等について」</a>、<a href="https://www.kyoukaikenpo.or.jp/g7/cat330/sb3130/r08/" target="_blank" rel="noopener">協会けんぽ「令和8年度の保険料率」（子ども・子育て支援金を含む）</a>、<a href="https://www.nenkin.go.jp/service/kounen/hokenryo/hoshu/20150515-01.html" target="_blank" rel="noopener">日本年金機構「厚生年金保険の保険料」</a></p>
+<p class="note">参考（公式の情報）：<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1410.htm" target="_blank" rel="noopener">国税庁「No.1410 給与所得控除」</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1199.htm" target="_blank" rel="noopener">国税庁「No.1199 基礎控除」</a>、<a href="https://www.nta.go.jp/users/gensen/2025kiso/index.htm" target="_blank" rel="noopener">国税庁「令和7年度税制改正による所得税の基礎控除の見直し等について」</a>、<a href="https://www.kyoukaikenpo.or.jp/g7/cat330/sb3130/r08/" target="_blank" rel="noopener">協会けんぽ「令和8年度の保険料率」（子ども・子育て支援金を含む）</a>、<a href="https://www.nenkin.go.jp/service/kounen/hokenryo/hoshu/20150515-01.html" target="_blank" rel="noopener">日本年金機構「厚生年金保険の保険料」</a></p>

@@ -27,6 +27,8 @@ thumb: /assets/images/thumbs/nisa-nenshi-yarukoto-sq.png
 
 <p class="cta-inline"><a class="btn" href="{{ '/tools/fire/' | relative_url }}">積み立てで目標額に届く年数を計算する（無料）</a></p>
 
+{% include offers.html key="rakuten_card" title="楽天証券でクレカ積立をするなら" %}
+
 ## 2027年の枠は、いつの注文から使える？
 
 NISAの枠は1年ごとです。2027年は、新しく**つみたて投資枠120万円と成長投資枠240万円**が使えます。
@@ -113,8 +115,6 @@ S&P500や全世界株式のような、低コストのファンドを積み立�
 <div class="point"><p><span class="point-ttl">ポイント</span>カードを切り替えたり、なくして番号が変わったりすると、<strong>翌月の積立が止まる</strong>ことがあります。年明けに「有効なカードが登録されているか」も見ておくと安心です。</p></div>
 
 年会費や条件のために使い方を変えるより、**ふだん使っているカードと証券会社の組み合わせ**で選ぶのが続けやすい方法です。楽天証券で積み立てるなら、年会費無料の楽天カードでも条件なしで0.5%つきます。
-
-{% include offers.html key="rakuten_card" title="楽天証券でクレカ積立をするなら" %}
 
 手数料や、投資信託を持っているだけでつくポイントの違いは「[新NISAはSBI証券と楽天証券どっち？]({% post_url 2026-12-07-nisa-sbi-rakuten %})」で比べています。
 
