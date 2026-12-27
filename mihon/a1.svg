@@ -417,7 +417,7 @@ a.tag { color: var(--muted); text-decoration: none; }
     <b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time><a class="tag" href="/money/kakei/">家計・節約</a>
   </p>
   <p class="byline">書いた人：<a href="/profile/" rel="author">qsuke33</a><span class="byline-note">（年収400万円台の会社員。インデックス投資で資産約4,000万円）</span></p>
-  <span class="im" style="display:inline-block;background:#ff00ff!important;"/>
+  <span class="im" style="background:#ff00ff!important;width:100%;aspect-ratio:1200/630;display:block;"/>
 
   
 
@@ -637,7 +637,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 
 <h2 id="買う手順">買う手順</h2>
 
-<p><span class="im" style="display:inline-block;background:#ff05fc!important;"/></p>
+<p><span class="im" style="background:#ff05fc!important;width:100%;aspect-ratio:1000/1010;display:block;"/></p>
 
 <ol>
   <li><strong>1月1日 23:59まで</strong>：<a href="https://www.rebates.jp/event/apple-new-year">楽天リーベイツの初売りページ</a>に楽天IDでログインし、エントリーする</li>
@@ -722,6 +722,7 @@ a.tag { color: var(--muted); text-decoration: none; }
   <li>Appleの案内では、分割払いは<strong>3万円以上</strong>の買い物から</li>
   <li>1回払いで買ってから変える「<strong>あとから分割払い</strong>」は、手数料がかかり、この特典の対象にもならない</li>
   <li><strong>分割払いの利用枠</strong>に空きがないと選べない</li>
+  <li>楽天カードと同じ<strong>楽天ID</strong>でリーベイツにログインする。IDが違うと対象外</li>
   <li>エントリーは<strong>1月5日 23:59まで</strong>。買ったあとでも間に合う</li>
 </ul>
 
@@ -803,19 +804,19 @@ a.tag { color: var(--muted); text-decoration: none; }
 <section class="related-posts">
   <h2>あわせて読みたい</h2>
   <ul class="post-list"><li class="post-card">
-    <a href="/posts/2026/12/27/rakuten-rebates/"><span class="im" style="display:inline-block;background:#ff0af9!important;"/><div class="card-text">
+    <a href="/posts/2026/12/27/rakuten-rebates/"><span class="im" style="background:#ff0af9!important;"/><div class="card-text">
         <h2>楽天リーベイツとは？使い方・楽天市場との違い・ポイントがつかない原因を公式情報で解説</h2>
         <p class="post-meta"><span><b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time> ・ 家計・節約</span></p>
       </div>
     </a>
   </li><li class="post-card">
-    <a href="/posts/2026/12/22/nenmatsu-koteihi-minaoshi/"><span class="im" style="display:inline-block;background:#ff0ff6!important;"/><div class="card-text">
+    <a href="/posts/2026/12/22/nenmatsu-koteihi-minaoshi/"><span class="im" style="background:#ff0ff6!important;"/><div class="card-text">
         <h2>固定費の見直しは年末年始に｜スマホ・電気・サブスクを1日で点検するチェックリスト【2026年】</h2>
         <p class="post-meta"><span><time datetime="2026-12-22T20:00:00+09:00">2026年12月22日</time> ・ 家計・節約</span></p>
       </div>
     </a>
   </li><li class="post-card">
-    <a href="/posts/2026/12/20/pc-denkidai/"><span class="im" style="display:inline-block;background:#ff14f3!important;"/><div class="card-text">
+    <a href="/posts/2026/12/20/pc-denkidai/"><span class="im" style="background:#ff14f3!important;"/><div class="card-text">
         <h2>パソコンの電気代はいくら？スマートプラグで実測したら1日約11円｜計算方法と節約のコツ</h2>
         <p class="post-meta"><span><time datetime="2026-12-20T20:00:00+09:00">2026年12月20日</time> ・ 家計・節約</span></p>
       </div>
@@ -825,7 +826,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 </section>
   <div class="blogmura">
   <p class="blogmura-lead">参考になったら、応援クリックしてもらえるとうれしいです</p>
-  <a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener"><span class="im" style="display:inline-block;background:#ff19f0!important;width:88px;height:31px;display:inline-block"/></a>
+  <a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener"><span class="im" style="background:#ff19f0!important;width:88px;height:31px;display:inline-block"/></a>
   <span class="blogmura-text"><a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener">人気ブログランキング</a></span>
 </div>
 
@@ -876,7 +877,7 @@ a.tag { color: var(--muted); text-decoration: none; }
     <b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time><a class="tag" href="/money/kakei/">家計・節約</a>
   </p>
   <p class="byline">書いた人：<a href="/profile/" rel="author">qsuke33</a><span class="byline-note">（年収400万円台の会社員。インデックス投資で資産約4,000万円）</span></p>
-  <span class="im" style="display:inline-block;background:#ff00ff!important;"/>
+  <span class="im" style="background:#ff00ff!important;width:100%;aspect-ratio:1200/630;display:block;"/>
 
   
 
@@ -1096,7 +1097,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 
 <h2 id="買う手順">買う手順</h2>
 
-<p><span class="im" style="display:inline-block;background:#ff05fc!important;"/></p>
+<p><span class="im" style="background:#ff05fc!important;width:100%;aspect-ratio:1000/1010;display:block;"/></p>
 
 <ol>
   <li><strong>1月1日 23:59まで</strong>：<a href="https://www.rebates.jp/event/apple-new-year">楽天リーベイツの初売りページ</a>に楽天IDでログインし、エントリーする</li>
@@ -1181,6 +1182,7 @@ a.tag { color: var(--muted); text-decoration: none; }
   <li>Appleの案内では、分割払いは<strong>3万円以上</strong>の買い物から</li>
   <li>1回払いで買ってから変える「<strong>あとから分割払い</strong>」は、手数料がかかり、この特典の対象にもならない</li>
   <li><strong>分割払いの利用枠</strong>に空きがないと選べない</li>
+  <li>楽天カードと同じ<strong>楽天ID</strong>でリーベイツにログインする。IDが違うと対象外</li>
   <li>エントリーは<strong>1月5日 23:59まで</strong>。買ったあとでも間に合う</li>
 </ul>
 
@@ -1262,19 +1264,19 @@ a.tag { color: var(--muted); text-decoration: none; }
 <section class="related-posts">
   <h2>あわせて読みたい</h2>
   <ul class="post-list"><li class="post-card">
-    <a href="/posts/2026/12/27/rakuten-rebates/"><span class="im" style="display:inline-block;background:#ff0af9!important;"/><div class="card-text">
+    <a href="/posts/2026/12/27/rakuten-rebates/"><span class="im" style="background:#ff0af9!important;"/><div class="card-text">
         <h2>楽天リーベイツとは？使い方・楽天市場との違い・ポイントがつかない原因を公式情報で解説</h2>
         <p class="post-meta"><span><b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time> ・ 家計・節約</span></p>
       </div>
     </a>
   </li><li class="post-card">
-    <a href="/posts/2026/12/22/nenmatsu-koteihi-minaoshi/"><span class="im" style="display:inline-block;background:#ff0ff6!important;"/><div class="card-text">
+    <a href="/posts/2026/12/22/nenmatsu-koteihi-minaoshi/"><span class="im" style="background:#ff0ff6!important;"/><div class="card-text">
         <h2>固定費の見直しは年末年始に｜スマホ・電気・サブスクを1日で点検するチェックリスト【2026年】</h2>
         <p class="post-meta"><span><time datetime="2026-12-22T20:00:00+09:00">2026年12月22日</time> ・ 家計・節約</span></p>
       </div>
     </a>
   </li><li class="post-card">
-    <a href="/posts/2026/12/20/pc-denkidai/"><span class="im" style="display:inline-block;background:#ff14f3!important;"/><div class="card-text">
+    <a href="/posts/2026/12/20/pc-denkidai/"><span class="im" style="background:#ff14f3!important;"/><div class="card-text">
         <h2>パソコンの電気代はいくら？スマートプラグで実測したら1日約11円｜計算方法と節約のコツ</h2>
         <p class="post-meta"><span><time datetime="2026-12-20T20:00:00+09:00">2026年12月20日</time> ・ 家計・節約</span></p>
       </div>
@@ -1284,7 +1286,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 </section>
   <div class="blogmura">
   <p class="blogmura-lead">参考になったら、応援クリックしてもらえるとうれしいです</p>
-  <a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener"><span class="im" style="display:inline-block;background:#ff19f0!important;width:88px;height:31px;display:inline-block"/></a>
+  <a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener"><span class="im" style="background:#ff19f0!important;width:88px;height:31px;display:inline-block"/></a>
   <span class="blogmura-text"><a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener">人気ブログランキング</a></span>
 </div>
 
@@ -1335,7 +1337,7 @@ a.tag { color: var(--muted); text-decoration: none; }
     <b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time><a class="tag" href="/money/kakei/">家計・節約</a>
   </p>
   <p class="byline">書いた人：<a href="/profile/" rel="author">qsuke33</a><span class="byline-note">（年収400万円台の会社員。インデックス投資で資産約4,000万円）</span></p>
-  <span class="im" style="display:inline-block;background:#ff00ff!important;"/>
+  <span class="im" style="background:#ff00ff!important;width:100%;aspect-ratio:1200/630;display:block;"/>
 
   
 
@@ -1555,7 +1557,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 
 <h2 id="買う手順">買う手順</h2>
 
-<p><span class="im" style="display:inline-block;background:#ff05fc!important;"/></p>
+<p><span class="im" style="background:#ff05fc!important;width:100%;aspect-ratio:1000/1010;display:block;"/></p>
 
 <ol>
   <li><strong>1月1日 23:59まで</strong>：<a href="https://www.rebates.jp/event/apple-new-year">楽天リーベイツの初売りページ</a>に楽天IDでログインし、エントリーする</li>
@@ -1640,6 +1642,7 @@ a.tag { color: var(--muted); text-decoration: none; }
   <li>Appleの案内では、分割払いは<strong>3万円以上</strong>の買い物から</li>
   <li>1回払いで買ってから変える「<strong>あとから分割払い</strong>」は、手数料がかかり、この特典の対象にもならない</li>
   <li><strong>分割払いの利用枠</strong>に空きがないと選べない</li>
+  <li>楽天カードと同じ<strong>楽天ID</strong>でリーベイツにログインする。IDが違うと対象外</li>
   <li>エントリーは<strong>1月5日 23:59まで</strong>。買ったあとでも間に合う</li>
 </ul>
 
@@ -1721,19 +1724,19 @@ a.tag { color: var(--muted); text-decoration: none; }
 <section class="related-posts">
   <h2>あわせて読みたい</h2>
   <ul class="post-list"><li class="post-card">
-    <a href="/posts/2026/12/27/rakuten-rebates/"><span class="im" style="display:inline-block;background:#ff0af9!important;"/><div class="card-text">
+    <a href="/posts/2026/12/27/rakuten-rebates/"><span class="im" style="background:#ff0af9!important;"/><div class="card-text">
         <h2>楽天リーベイツとは？使い方・楽天市場との違い・ポイントがつかない原因を公式情報で解説</h2>
         <p class="post-meta"><span><b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time> ・ 家計・節約</span></p>
       </div>
     </a>
   </li><li class="post-card">
-    <a href="/posts/2026/12/22/nenmatsu-koteihi-minaoshi/"><span class="im" style="display:inline-block;background:#ff0ff6!important;"/><div class="card-text">
+    <a href="/posts/2026/12/22/nenmatsu-koteihi-minaoshi/"><span class="im" style="background:#ff0ff6!important;"/><div class="card-text">
         <h2>固定費の見直しは年末年始に｜スマホ・電気・サブスクを1日で点検するチェックリスト【2026年】</h2>
         <p class="post-meta"><span><time datetime="2026-12-22T20:00:00+09:00">2026年12月22日</time> ・ 家計・節約</span></p>
       </div>
     </a>
   </li><li class="post-card">
-    <a href="/posts/2026/12/20/pc-denkidai/"><span class="im" style="display:inline-block;background:#ff14f3!important;"/><div class="card-text">
+    <a href="/posts/2026/12/20/pc-denkidai/"><span class="im" style="background:#ff14f3!important;"/><div class="card-text">
         <h2>パソコンの電気代はいくら？スマートプラグで実測したら1日約11円｜計算方法と節約のコツ</h2>
         <p class="post-meta"><span><time datetime="2026-12-20T20:00:00+09:00">2026年12月20日</time> ・ 家計・節約</span></p>
       </div>
@@ -1743,7 +1746,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 </section>
   <div class="blogmura">
   <p class="blogmura-lead">参考になったら、応援クリックしてもらえるとうれしいです</p>
-  <a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener"><span class="im" style="display:inline-block;background:#ff19f0!important;width:88px;height:31px;display:inline-block"/></a>
+  <a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener"><span class="im" style="background:#ff19f0!important;width:88px;height:31px;display:inline-block"/></a>
   <span class="blogmura-text"><a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener">人気ブログランキング</a></span>
 </div>
 
@@ -1794,7 +1797,7 @@ a.tag { color: var(--muted); text-decoration: none; }
     <b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time><a class="tag" href="/money/kakei/">家計・節約</a>
   </p>
   <p class="byline">書いた人：<a href="/profile/" rel="author">qsuke33</a><span class="byline-note">（年収400万円台の会社員。インデックス投資で資産約4,000万円）</span></p>
-  <span class="im" style="display:inline-block;background:#ff00ff!important;"/>
+  <span class="im" style="background:#ff00ff!important;width:100%;aspect-ratio:1200/630;display:block;"/>
 
   
 
@@ -2014,7 +2017,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 
 <h2 id="買う手順">買う手順</h2>
 
-<p><span class="im" style="display:inline-block;background:#ff05fc!important;"/></p>
+<p><span class="im" style="background:#ff05fc!important;width:100%;aspect-ratio:1000/1010;display:block;"/></p>
 
 <ol>
   <li><strong>1月1日 23:59まで</strong>：<a href="https://www.rebates.jp/event/apple-new-year">楽天リーベイツの初売りページ</a>に楽天IDでログインし、エントリーする</li>
@@ -2099,6 +2102,7 @@ a.tag { color: var(--muted); text-decoration: none; }
   <li>Appleの案内では、分割払いは<strong>3万円以上</strong>の買い物から</li>
   <li>1回払いで買ってから変える「<strong>あとから分割払い</strong>」は、手数料がかかり、この特典の対象にもならない</li>
   <li><strong>分割払いの利用枠</strong>に空きがないと選べない</li>
+  <li>楽天カードと同じ<strong>楽天ID</strong>でリーベイツにログインする。IDが違うと対象外</li>
   <li>エントリーは<strong>1月5日 23:59まで</strong>。買ったあとでも間に合う</li>
 </ul>
 
@@ -2180,19 +2184,19 @@ a.tag { color: var(--muted); text-decoration: none; }
 <section class="related-posts">
   <h2>あわせて読みたい</h2>
   <ul class="post-list"><li class="post-card">
-    <a href="/posts/2026/12/27/rakuten-rebates/"><span class="im" style="display:inline-block;background:#ff0af9!important;"/><div class="card-text">
+    <a href="/posts/2026/12/27/rakuten-rebates/"><span class="im" style="background:#ff0af9!important;"/><div class="card-text">
         <h2>楽天リーベイツとは？使い方・楽天市場との違い・ポイントがつかない原因を公式情報で解説</h2>
         <p class="post-meta"><span><b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time> ・ 家計・節約</span></p>
       </div>
     </a>
   </li><li class="post-card">
-    <a href="/posts/2026/12/22/nenmatsu-koteihi-minaoshi/"><span class="im" style="display:inline-block;background:#ff0ff6!important;"/><div class="card-text">
+    <a href="/posts/2026/12/22/nenmatsu-koteihi-minaoshi/"><span class="im" style="background:#ff0ff6!important;"/><div class="card-text">
         <h2>固定費の見直しは年末年始に｜スマホ・電気・サブスクを1日で点検するチェックリスト【2026年】</h2>
         <p class="post-meta"><span><time datetime="2026-12-22T20:00:00+09:00">2026年12月22日</time> ・ 家計・節約</span></p>
       </div>
     </a>
   </li><li class="post-card">
-    <a href="/posts/2026/12/20/pc-denkidai/"><span class="im" style="display:inline-block;background:#ff14f3!important;"/><div class="card-text">
+    <a href="/posts/2026/12/20/pc-denkidai/"><span class="im" style="background:#ff14f3!important;"/><div class="card-text">
         <h2>パソコンの電気代はいくら？スマートプラグで実測したら1日約11円｜計算方法と節約のコツ</h2>
         <p class="post-meta"><span><time datetime="2026-12-20T20:00:00+09:00">2026年12月20日</time> ・ 家計・節約</span></p>
       </div>
@@ -2202,7 +2206,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 </section>
   <div class="blogmura">
   <p class="blogmura-lead">参考になったら、応援クリックしてもらえるとうれしいです</p>
-  <a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener"><span class="im" style="display:inline-block;background:#ff19f0!important;width:88px;height:31px;display:inline-block"/></a>
+  <a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener"><span class="im" style="background:#ff19f0!important;width:88px;height:31px;display:inline-block"/></a>
   <span class="blogmura-text"><a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener">人気ブログランキング</a></span>
 </div>
 
