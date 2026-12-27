@@ -6,7 +6,7 @@
   thumb_sub: "2026年分の確定申告"          # 上に小さく出す文字（任意）
   thumb_color: "#1d5b8f"                   # 背景色（任意。なければカテゴリの色）
   thumb_icon: "medical"                    # イラスト（任意）：medical / gift / chart / phone / coins / chat / doc / house
-  #   / cart / card / piggy / wallet / megaphone / calendar / bars_up / bars_down / plug / daruma / bag
+  #   / cart / card / piggy / wallet / megaphone / calendar / bars_up / bars_down / plug / daruma / bag / fukubukuro
   thumb_layout: "split"                    # 柄（任意）。なければ記事の順番で自動（LAYOUTS を参照）
 
 出力（記事のファイル名からスラッグを取る）：
@@ -244,6 +244,15 @@ def icon(d, kind, x, y, size, bg):
         d.polygon([P(18, 48), P(34, 58), P(16, 68)], fill=bg)
         d.ellipse(R(56, 50, 100, 94), fill=ACCENT, outline=white, width=lw)
         d.text(P(78, 72), "P", font=font(int(size * 0.26)), fill=dark, anchor="mm")
+    elif kind == "fukubukuro":
+        # 福袋（初売りの話）。赤い紙袋に「福」、まわりに金の紙ふぶき
+        d.arc(R(34, 4, 66, 44), 180, 360, fill=ACCENT, width=lw * 2)
+        d.polygon([P(14, 24), P(86, 24), P(90, 94), P(10, 94)], fill="#d8342c", outline=white, width=lw)
+        d.polygon([P(14, 24), P(86, 24), P(87, 34), P(13, 34)], fill="#b3241d")
+        d.ellipse(R(27, 40, 73, 86), fill=white)
+        d.text(P(50, 62.5), "福", font=font(int(size * 0.32), 900), fill="#d8342c", anchor="mm")
+        for px, py, r in ((4, 14, 3.2), (20, 5, 2.4), (80, 8, 3.2), (96, 20, 2.4), (97, 48, 2.8), (3, 52, 2.6)):
+            d.ellipse(R(px - r, py - r, px + r, py + r), fill=ACCENT)
 
 def render_classic(w, h, lines, sub, color, kind):
     W, H = w * SS, h * SS

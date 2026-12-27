@@ -186,6 +186,7 @@ Apple公式サイトとApple Storeでは、楽天カードの**3〜24回払い�
 <p class="cta-inline"><a class="btn btn-rakuten" href="https://www.rebates.jp/event/apple-new-year" target="_blank" rel="noopener">リーベイツで事前エントリーする</a></p>
 
 - [楽天リーベイツとは？使い方・ポイントがつかない原因]({% post_url 2026-12-27-rakuten-rebates %})
+- [Amazon初売り2027はいつから？ポイントアップのエントリーと1万円の条件]({% post_url 2026-12-27-amazon-hatsuuri %})
 - [資産4,000万円の会社員の楽天経済圏（SPU9倍の組み方）]({% post_url 2026-11-28-rakuten-keizaiken %})
 
 <p class="note">参考（公式の情報）：<a href="https://www.rebates.jp/event/apple-new-year" target="_blank" rel="noopener">楽天リーベイツ Appleの初売り</a>／<a href="https://www.rebates.jp/apple-store" target="_blank" rel="noopener">楽天リーベイツ Apple公式サイトのポイントバック条件</a>／<a href="https://www.rebates.jp/help/faq" target="_blank" rel="noopener">楽天リーベイツ よくある質問</a>／<a href="https://www.apple.com/jp/shop/gifts/new-year/terms-conditions" target="_blank" rel="noopener">Apple 2027年Appleの初売りキャンペーン利用規約</a>／<a href="https://www.apple.com/jp/newsroom/2026/12/apple-celebrates-new-year-in-japan-with-unique-experiences-in-store-and-online/" target="_blank" rel="noopener">Apple Newsroom（2026年12月27日）</a>／<a href="https://www.rakuten-card.co.jp/service/appleinstallment/" target="_blank" rel="noopener">楽天カード Apple分割払い手数料0円</a></p>
