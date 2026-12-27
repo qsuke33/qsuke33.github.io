@@ -417,7 +417,7 @@ a.tag { color: var(--muted); text-decoration: none; }
     <b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time><a class="tag" href="/money/kakei/">家計・節約</a>
   </p>
   <p class="byline">書いた人：<a href="/profile/" rel="author">qsuke33</a><span class="byline-note">（年収400万円台の会社員。インデックス投資で資産約4,000万円）</span></p>
-  <span class="im" style="background:#ff00ff!important;"/>
+  <span class="im" style="display:inline-block;background:#ff00ff!important;"/>
 
   
 
@@ -437,21 +437,21 @@ a.tag { color: var(--muted); text-decoration: none; }
     <li><strong>1月1日（金）23:59まで</strong>に、楽天リーベイツのページで事前エントリーする</li>
     <li>買うのは<strong>1月2日（土）0:00から5日（火）23:59まで</strong>。始まってから、リーベイツを経由してApple公式サイトへ進む</li>
     <li>還元は<strong>経由で3%</strong>、<strong>事前エントリーで+1.5%</strong>、<strong>楽天カードの分割払い（3回以上）で+1.5%</strong></li>
-    <li><strong>Apple Storeアプリや店舗で買うと対象外</strong>。最後までブラウザで買う</li>
+    <li><strong>Apple Storeアプリや店頭で買うと対象外</strong>。最後までブラウザで買う（受け取りはApple Storeでもよい）</li>
     <li>Appleからもらえる<strong>ギフトカード（4,000〜48,000円分）と両方</strong>もらえる</li>
   </ul>
 </div>
 
-<p class="cta-inline"><a class="btn btn-rakuten" href="https://www.rebates.jp/event/apple-new-year" target="_blank" rel="noopener">楽天リーベイツの初売りページでエントリーする</a></p>
+<p class="cta-inline"><a class="btn btn-rakuten" href="https://www.rebates.jp/event/apple-new-year" target="_blank" rel="noopener">リーベイツで事前エントリーする</a></p>
 
 <h2 id="最大6の内訳">最大6%の内訳</h2>
 
 <div class="bars">
 <p class="bars-ttl">Appleの初売り対象製品につく楽天ポイント（税抜の価格に対して）</p>
-<div class="bar"><span>経由だけ</span><span class="bar-track"><span class="bar-fill alt" style="width:50%">3%</span></span></div>
-<div class="bar"><span>＋エントリー</span><span class="bar-track"><span class="bar-fill alt" style="width:75%">4.5%</span></span></div>
-<div class="bar"><span>＋分割払い</span><span class="bar-track"><span class="bar-fill" style="width:100%">6%</span></span></div>
-<p class="bars-note">分割払いは、楽天カードで3回以上。+1.5%の上限は3,000ポイント</p>
+<div class="bar"><span>経由</span><span class="bar-track"><span class="bar-fill alt" style="width:50%">3%</span></span></div>
+<div class="bar"><span>＋事前</span><span class="bar-track"><span class="bar-fill alt" style="width:75%">4.5%</span></span></div>
+<div class="bar"><span>＋分割</span><span class="bar-track"><span class="bar-fill" style="width:100%">6%</span></span></div>
+<p class="bars-note">「＋事前」は事前エントリー、「＋分割」は楽天カードの3回以上の分割払い（+1.5%の上限は3,000ポイント）を足した場合</p>
 </div>
 
 <table>
@@ -464,19 +464,19 @@ a.tag { color: var(--muted); text-decoration: none; }
   </thead>
   <tbody>
     <tr>
-      <td>リーベイツ経由</td>
+      <td>経由</td>
       <td>3%</td>
-      <td>期間中に経由して、対象製品を買う</td>
+      <td>期間中に経由して買う</td>
     </tr>
     <tr>
       <td>事前エントリー</td>
       <td>+1.5%</td>
-      <td>1月1日 23:59までにエントリー</td>
+      <td>1月1日 23:59まで</td>
     </tr>
     <tr>
-      <td>楽天カードの分割払い</td>
+      <td>楽天カード分割</td>
       <td>+1.5%</td>
-      <td>エントリーと、3回以上の分割。<strong>上限3,000ポイント</strong></td>
+      <td>3〜24回払い。エントリーは1月5日まで。<strong>上限3,000pt</strong></td>
     </tr>
   </tbody>
 </table>
@@ -488,10 +488,10 @@ a.tag { color: var(--muted); text-decoration: none; }
 <table>
   <thead>
     <tr>
-      <th>製品の税抜価格</th>
-      <th>経由だけ（3%）</th>
-      <th>＋エントリー（4.5%）</th>
-      <th>＋分割払い（最大6%）</th>
+      <th>税抜価格</th>
+      <th>経由（3%）</th>
+      <th>＋事前（4.5%）</th>
+      <th>＋分割（最大6%）</th>
     </tr>
   </thead>
   <tbody>
@@ -530,7 +530,11 @@ a.tag { color: var(--muted); text-decoration: none; }
 
 <p>30万円の買い物では分割払いの分が上限に当たるので、6%ではなく5.5%になります。楽天カードで払うと、カードのポイント（100円で1ポイント）もこれとは別につきます。</p>
 
+<p>リーベイツのページにある例では、<strong>iPhone 17（256GB）</strong>で3つの特典を全部使うと<strong>約8,700ポイント</strong>。Appleのギフトカード12,000円分と合わせて、2万円分を超えます。</p>
+
 <div class="point"><p><span class="point-ttl">ポイント</span>事前エントリーをするだけで、税抜10万円の製品なら<strong>1,500ポイント</strong>の差がつきます。エントリーは無料で、買わなくてもかまいません。</p></div>
+
+<p>公式のよくある質問には、3%の還元にもエントリーが必要と読める説明があります。1月2日を過ぎてから知った人も、<strong>エントリーしてから</strong>買うのが確実です。</p>
 
 <h2 id="appleの初売りでもらえるギフトカード">Appleの初売りでもらえるギフトカード</h2>
 
@@ -540,7 +544,7 @@ a.tag { color: var(--muted); text-decoration: none; }
   <thead>
     <tr>
       <th>対象製品</th>
-      <th>ギフトカード</th>
+      <th>金額</th>
     </tr>
   </thead>
   <tbody>
@@ -633,7 +637,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 
 <h2 id="買う手順">買う手順</h2>
 
-<p><span class="im" style="background:#ff05fc!important;"/></p>
+<p><span class="im" style="display:inline-block;background:#ff05fc!important;"/></p>
 
 <ol>
   <li><strong>1月1日 23:59まで</strong>：<a href="https://www.rebates.jp/event/apple-new-year">楽天リーベイツの初売りページ</a>に楽天IDでログインし、エントリーする</li>
@@ -642,6 +646,8 @@ a.tag { color: var(--muted); text-decoration: none; }
   <li><strong>そのまま続けて、同じブラウザで支払いまで終える</strong>（5日 23:59まで）</li>
   <li>楽天カードの分割払いを使う人は、支払い方法で<strong>3回以上</strong>を選ぶ</li>
 </ol>
+
+<p>オンラインで買って、近くのApple Storeで受け取る方法でも対象になります。</p>
 
 <p>エントリーしても、リーベイツの画面の還元率は通常の率のままです。上乗せの分はあとから加算されるので、4.5%と表示されなくても心配いりません。</p>
 
@@ -713,9 +719,10 @@ a.tag { color: var(--muted); text-decoration: none; }
 
 <ul>
   <li>使えるのは<strong>Visa・Mastercard・JCB</strong>の楽天カード。<strong>American Expressは対象外</strong></li>
-  <li>Appleの分割払いは、<strong>3万円以上</strong>の買い物から</li>
+  <li>Appleの案内では、分割払いは<strong>3万円以上</strong>の買い物から</li>
   <li>1回払いで買ってから変える「<strong>あとから分割払い</strong>」は、手数料がかかり、この特典の対象にもならない</li>
   <li><strong>分割払いの利用枠</strong>に空きがないと選べない</li>
+  <li>エントリーは<strong>1月5日 23:59まで</strong>。買ったあとでも間に合う</li>
 </ul>
 
 <div class="caution"><p><span class="point-ttl">注意</span>手数料が0円でも、来月以降の支払いは残ります。+1.5%のために、予算を超える製品を選ぶのは本末転倒です。</p></div>
@@ -740,8 +747,8 @@ a.tag { color: var(--muted); text-decoration: none; }
     </tr>
     <tr>
       <td>もらえる時期</td>
-      <td>3月中旬</td>
-      <td>3月中旬</td>
+      <td>3月中旬ごろ</td>
+      <td><strong>3月15日ごろ</strong></td>
     </tr>
     <tr>
       <td>使える期間</td>
@@ -750,6 +757,8 @@ a.tag { color: var(--muted); text-decoration: none; }
     </tr>
   </tbody>
 </table>
+
+<div class="caution"><p><span class="point-ttl">注意</span>上乗せの特典は、<strong>2月末までに注文の情報がリーベイツに届くこと</strong>が条件です。発送が遅れると対象外になることがあるので、カスタマイズしたMacなど、届くまで時間のかかる製品は<strong>お届け予定日</strong>を見てから買いましょう。</p></div>
 
 <p>ポイントは1ポイント1円で、楽天市場や楽天モバイルの支払いなどに使えます。製品を受け取ってから2週間たっても、リーベイツの「獲得予定ポイント」に出てこないときは、リーベイツの問い合わせフォームから連絡します。</p>
 
@@ -766,9 +775,10 @@ a.tag { color: var(--muted); text-decoration: none; }
 
 <p>私も楽天経済圏でポイントを貯めていますが、<strong>ポイントのために無理な買い物はしない</strong>と決めています。初売りも同じで、もともと買う予定だったものを、いちばん得な通り道で買うのがいちばんです。</p>
 
-<p class="cta-inline"><a class="btn btn-rakuten" href="https://www.rebates.jp/event/apple-new-year" target="_blank" rel="noopener">楽天リーベイツの初売りページでエントリーする</a></p>
+<p class="cta-inline"><a class="btn btn-rakuten" href="https://www.rebates.jp/event/apple-new-year" target="_blank" rel="noopener">リーベイツで事前エントリーする</a></p>
 
 <ul>
+  <li><a href="/posts/2026/12/27/rakuten-rebates/">楽天リーベイツとは？使い方・ポイントがつかない原因</a></li>
   <li><a href="/posts/2026/11/28/rakuten-keizaiken/">資産4,000万円の会社員の楽天経済圏（SPU9倍の組み方）</a></li>
 </ul>
 
@@ -793,19 +803,19 @@ a.tag { color: var(--muted); text-decoration: none; }
 <section class="related-posts">
   <h2>あわせて読みたい</h2>
   <ul class="post-list"><li class="post-card">
-    <a href="/posts/2026/12/27/rakuten-rebates/"><span class="im" style="background:#ff0af9!important;"/><div class="card-text">
+    <a href="/posts/2026/12/27/rakuten-rebates/"><span class="im" style="display:inline-block;background:#ff0af9!important;"/><div class="card-text">
         <h2>楽天リーベイツとは？使い方・楽天市場との違い・ポイントがつかない原因を公式情報で解説</h2>
         <p class="post-meta"><span><b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time> ・ 家計・節約</span></p>
       </div>
     </a>
   </li><li class="post-card">
-    <a href="/posts/2026/12/22/nenmatsu-koteihi-minaoshi/"><span class="im" style="background:#ff0ff6!important;"/><div class="card-text">
+    <a href="/posts/2026/12/22/nenmatsu-koteihi-minaoshi/"><span class="im" style="display:inline-block;background:#ff0ff6!important;"/><div class="card-text">
         <h2>固定費の見直しは年末年始に｜スマホ・電気・サブスクを1日で点検するチェックリスト【2026年】</h2>
         <p class="post-meta"><span><time datetime="2026-12-22T20:00:00+09:00">2026年12月22日</time> ・ 家計・節約</span></p>
       </div>
     </a>
   </li><li class="post-card">
-    <a href="/posts/2026/12/20/pc-denkidai/"><span class="im" style="background:#ff14f3!important;"/><div class="card-text">
+    <a href="/posts/2026/12/20/pc-denkidai/"><span class="im" style="display:inline-block;background:#ff14f3!important;"/><div class="card-text">
         <h2>パソコンの電気代はいくら？スマートプラグで実測したら1日約11円｜計算方法と節約のコツ</h2>
         <p class="post-meta"><span><time datetime="2026-12-20T20:00:00+09:00">2026年12月20日</time> ・ 家計・節約</span></p>
       </div>
@@ -815,7 +825,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 </section>
   <div class="blogmura">
   <p class="blogmura-lead">参考になったら、応援クリックしてもらえるとうれしいです</p>
-  <a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener"><span class="im" style="background:#ff19f0!important;width:88px;height:31px;display:inline-block"/></a>
+  <a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener"><span class="im" style="display:inline-block;background:#ff19f0!important;width:88px;height:31px;display:inline-block"/></a>
   <span class="blogmura-text"><a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener">人気ブログランキング</a></span>
 </div>
 
@@ -866,7 +876,7 @@ a.tag { color: var(--muted); text-decoration: none; }
     <b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time><a class="tag" href="/money/kakei/">家計・節約</a>
   </p>
   <p class="byline">書いた人：<a href="/profile/" rel="author">qsuke33</a><span class="byline-note">（年収400万円台の会社員。インデックス投資で資産約4,000万円）</span></p>
-  <span class="im" style="background:#ff00ff!important;"/>
+  <span class="im" style="display:inline-block;background:#ff00ff!important;"/>
 
   
 
@@ -886,21 +896,21 @@ a.tag { color: var(--muted); text-decoration: none; }
     <li><strong>1月1日（金）23:59まで</strong>に、楽天リーベイツのページで事前エントリーする</li>
     <li>買うのは<strong>1月2日（土）0:00から5日（火）23:59まで</strong>。始まってから、リーベイツを経由してApple公式サイトへ進む</li>
     <li>還元は<strong>経由で3%</strong>、<strong>事前エントリーで+1.5%</strong>、<strong>楽天カードの分割払い（3回以上）で+1.5%</strong></li>
-    <li><strong>Apple Storeアプリや店舗で買うと対象外</strong>。最後までブラウザで買う</li>
+    <li><strong>Apple Storeアプリや店頭で買うと対象外</strong>。最後までブラウザで買う（受け取りはApple Storeでもよい）</li>
     <li>Appleからもらえる<strong>ギフトカード（4,000〜48,000円分）と両方</strong>もらえる</li>
   </ul>
 </div>
 
-<p class="cta-inline"><a class="btn btn-rakuten" href="https://www.rebates.jp/event/apple-new-year" target="_blank" rel="noopener">楽天リーベイツの初売りページでエントリーする</a></p>
+<p class="cta-inline"><a class="btn btn-rakuten" href="https://www.rebates.jp/event/apple-new-year" target="_blank" rel="noopener">リーベイツで事前エントリーする</a></p>
 
 <h2 id="最大6の内訳">最大6%の内訳</h2>
 
 <div class="bars">
 <p class="bars-ttl">Appleの初売り対象製品につく楽天ポイント（税抜の価格に対して）</p>
-<div class="bar"><span>経由だけ</span><span class="bar-track"><span class="bar-fill alt" style="width:50%">3%</span></span></div>
-<div class="bar"><span>＋エントリー</span><span class="bar-track"><span class="bar-fill alt" style="width:75%">4.5%</span></span></div>
-<div class="bar"><span>＋分割払い</span><span class="bar-track"><span class="bar-fill" style="width:100%">6%</span></span></div>
-<p class="bars-note">分割払いは、楽天カードで3回以上。+1.5%の上限は3,000ポイント</p>
+<div class="bar"><span>経由</span><span class="bar-track"><span class="bar-fill alt" style="width:50%">3%</span></span></div>
+<div class="bar"><span>＋事前</span><span class="bar-track"><span class="bar-fill alt" style="width:75%">4.5%</span></span></div>
+<div class="bar"><span>＋分割</span><span class="bar-track"><span class="bar-fill" style="width:100%">6%</span></span></div>
+<p class="bars-note">「＋事前」は事前エントリー、「＋分割」は楽天カードの3回以上の分割払い（+1.5%の上限は3,000ポイント）を足した場合</p>
 </div>
 
 <table>
@@ -913,19 +923,19 @@ a.tag { color: var(--muted); text-decoration: none; }
   </thead>
   <tbody>
     <tr>
-      <td>リーベイツ経由</td>
+      <td>経由</td>
       <td>3%</td>
-      <td>期間中に経由して、対象製品を買う</td>
+      <td>期間中に経由して買う</td>
     </tr>
     <tr>
       <td>事前エントリー</td>
       <td>+1.5%</td>
-      <td>1月1日 23:59までにエントリー</td>
+      <td>1月1日 23:59まで</td>
     </tr>
     <tr>
-      <td>楽天カードの分割払い</td>
+      <td>楽天カード分割</td>
       <td>+1.5%</td>
-      <td>エントリーと、3回以上の分割。<strong>上限3,000ポイント</strong></td>
+      <td>3〜24回払い。エントリーは1月5日まで。<strong>上限3,000pt</strong></td>
     </tr>
   </tbody>
 </table>
@@ -937,10 +947,10 @@ a.tag { color: var(--muted); text-decoration: none; }
 <table>
   <thead>
     <tr>
-      <th>製品の税抜価格</th>
-      <th>経由だけ（3%）</th>
-      <th>＋エントリー（4.5%）</th>
-      <th>＋分割払い（最大6%）</th>
+      <th>税抜価格</th>
+      <th>経由（3%）</th>
+      <th>＋事前（4.5%）</th>
+      <th>＋分割（最大6%）</th>
     </tr>
   </thead>
   <tbody>
@@ -979,7 +989,11 @@ a.tag { color: var(--muted); text-decoration: none; }
 
 <p>30万円の買い物では分割払いの分が上限に当たるので、6%ではなく5.5%になります。楽天カードで払うと、カードのポイント（100円で1ポイント）もこれとは別につきます。</p>
 
+<p>リーベイツのページにある例では、<strong>iPhone 17（256GB）</strong>で3つの特典を全部使うと<strong>約8,700ポイント</strong>。Appleのギフトカード12,000円分と合わせて、2万円分を超えます。</p>
+
 <div class="point"><p><span class="point-ttl">ポイント</span>事前エントリーをするだけで、税抜10万円の製品なら<strong>1,500ポイント</strong>の差がつきます。エントリーは無料で、買わなくてもかまいません。</p></div>
+
+<p>公式のよくある質問には、3%の還元にもエントリーが必要と読める説明があります。1月2日を過ぎてから知った人も、<strong>エントリーしてから</strong>買うのが確実です。</p>
 
 <h2 id="appleの初売りでもらえるギフトカード">Appleの初売りでもらえるギフトカード</h2>
 
@@ -989,7 +1003,7 @@ a.tag { color: var(--muted); text-decoration: none; }
   <thead>
     <tr>
       <th>対象製品</th>
-      <th>ギフトカード</th>
+      <th>金額</th>
     </tr>
   </thead>
   <tbody>
@@ -1082,7 +1096,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 
 <h2 id="買う手順">買う手順</h2>
 
-<p><span class="im" style="background:#ff05fc!important;"/></p>
+<p><span class="im" style="display:inline-block;background:#ff05fc!important;"/></p>
 
 <ol>
   <li><strong>1月1日 23:59まで</strong>：<a href="https://www.rebates.jp/event/apple-new-year">楽天リーベイツの初売りページ</a>に楽天IDでログインし、エントリーする</li>
@@ -1091,6 +1105,8 @@ a.tag { color: var(--muted); text-decoration: none; }
   <li><strong>そのまま続けて、同じブラウザで支払いまで終える</strong>（5日 23:59まで）</li>
   <li>楽天カードの分割払いを使う人は、支払い方法で<strong>3回以上</strong>を選ぶ</li>
 </ol>
+
+<p>オンラインで買って、近くのApple Storeで受け取る方法でも対象になります。</p>
 
 <p>エントリーしても、リーベイツの画面の還元率は通常の率のままです。上乗せの分はあとから加算されるので、4.5%と表示されなくても心配いりません。</p>
 
@@ -1162,9 +1178,10 @@ a.tag { color: var(--muted); text-decoration: none; }
 
 <ul>
   <li>使えるのは<strong>Visa・Mastercard・JCB</strong>の楽天カード。<strong>American Expressは対象外</strong></li>
-  <li>Appleの分割払いは、<strong>3万円以上</strong>の買い物から</li>
+  <li>Appleの案内では、分割払いは<strong>3万円以上</strong>の買い物から</li>
   <li>1回払いで買ってから変える「<strong>あとから分割払い</strong>」は、手数料がかかり、この特典の対象にもならない</li>
   <li><strong>分割払いの利用枠</strong>に空きがないと選べない</li>
+  <li>エントリーは<strong>1月5日 23:59まで</strong>。買ったあとでも間に合う</li>
 </ul>
 
 <div class="caution"><p><span class="point-ttl">注意</span>手数料が0円でも、来月以降の支払いは残ります。+1.5%のために、予算を超える製品を選ぶのは本末転倒です。</p></div>
@@ -1189,8 +1206,8 @@ a.tag { color: var(--muted); text-decoration: none; }
     </tr>
     <tr>
       <td>もらえる時期</td>
-      <td>3月中旬</td>
-      <td>3月中旬</td>
+      <td>3月中旬ごろ</td>
+      <td><strong>3月15日ごろ</strong></td>
     </tr>
     <tr>
       <td>使える期間</td>
@@ -1199,6 +1216,8 @@ a.tag { color: var(--muted); text-decoration: none; }
     </tr>
   </tbody>
 </table>
+
+<div class="caution"><p><span class="point-ttl">注意</span>上乗せの特典は、<strong>2月末までに注文の情報がリーベイツに届くこと</strong>が条件です。発送が遅れると対象外になることがあるので、カスタマイズしたMacなど、届くまで時間のかかる製品は<strong>お届け予定日</strong>を見てから買いましょう。</p></div>
 
 <p>ポイントは1ポイント1円で、楽天市場や楽天モバイルの支払いなどに使えます。製品を受け取ってから2週間たっても、リーベイツの「獲得予定ポイント」に出てこないときは、リーベイツの問い合わせフォームから連絡します。</p>
 
@@ -1215,9 +1234,10 @@ a.tag { color: var(--muted); text-decoration: none; }
 
 <p>私も楽天経済圏でポイントを貯めていますが、<strong>ポイントのために無理な買い物はしない</strong>と決めています。初売りも同じで、もともと買う予定だったものを、いちばん得な通り道で買うのがいちばんです。</p>
 
-<p class="cta-inline"><a class="btn btn-rakuten" href="https://www.rebates.jp/event/apple-new-year" target="_blank" rel="noopener">楽天リーベイツの初売りページでエントリーする</a></p>
+<p class="cta-inline"><a class="btn btn-rakuten" href="https://www.rebates.jp/event/apple-new-year" target="_blank" rel="noopener">リーベイツで事前エントリーする</a></p>
 
 <ul>
+  <li><a href="/posts/2026/12/27/rakuten-rebates/">楽天リーベイツとは？使い方・ポイントがつかない原因</a></li>
   <li><a href="/posts/2026/11/28/rakuten-keizaiken/">資産4,000万円の会社員の楽天経済圏（SPU9倍の組み方）</a></li>
 </ul>
 
@@ -1242,19 +1262,19 @@ a.tag { color: var(--muted); text-decoration: none; }
 <section class="related-posts">
   <h2>あわせて読みたい</h2>
   <ul class="post-list"><li class="post-card">
-    <a href="/posts/2026/12/27/rakuten-rebates/"><span class="im" style="background:#ff0af9!important;"/><div class="card-text">
+    <a href="/posts/2026/12/27/rakuten-rebates/"><span class="im" style="display:inline-block;background:#ff0af9!important;"/><div class="card-text">
         <h2>楽天リーベイツとは？使い方・楽天市場との違い・ポイントがつかない原因を公式情報で解説</h2>
         <p class="post-meta"><span><b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time> ・ 家計・節約</span></p>
       </div>
     </a>
   </li><li class="post-card">
-    <a href="/posts/2026/12/22/nenmatsu-koteihi-minaoshi/"><span class="im" style="background:#ff0ff6!important;"/><div class="card-text">
+    <a href="/posts/2026/12/22/nenmatsu-koteihi-minaoshi/"><span class="im" style="display:inline-block;background:#ff0ff6!important;"/><div class="card-text">
         <h2>固定費の見直しは年末年始に｜スマホ・電気・サブスクを1日で点検するチェックリスト【2026年】</h2>
         <p class="post-meta"><span><time datetime="2026-12-22T20:00:00+09:00">2026年12月22日</time> ・ 家計・節約</span></p>
       </div>
     </a>
   </li><li class="post-card">
-    <a href="/posts/2026/12/20/pc-denkidai/"><span class="im" style="background:#ff14f3!important;"/><div class="card-text">
+    <a href="/posts/2026/12/20/pc-denkidai/"><span class="im" style="display:inline-block;background:#ff14f3!important;"/><div class="card-text">
         <h2>パソコンの電気代はいくら？スマートプラグで実測したら1日約11円｜計算方法と節約のコツ</h2>
         <p class="post-meta"><span><time datetime="2026-12-20T20:00:00+09:00">2026年12月20日</time> ・ 家計・節約</span></p>
       </div>
@@ -1264,7 +1284,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 </section>
   <div class="blogmura">
   <p class="blogmura-lead">参考になったら、応援クリックしてもらえるとうれしいです</p>
-  <a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener"><span class="im" style="background:#ff19f0!important;width:88px;height:31px;display:inline-block"/></a>
+  <a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener"><span class="im" style="display:inline-block;background:#ff19f0!important;width:88px;height:31px;display:inline-block"/></a>
   <span class="blogmura-text"><a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener">人気ブログランキング</a></span>
 </div>
 
@@ -1315,7 +1335,7 @@ a.tag { color: var(--muted); text-decoration: none; }
     <b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time><a class="tag" href="/money/kakei/">家計・節約</a>
   </p>
   <p class="byline">書いた人：<a href="/profile/" rel="author">qsuke33</a><span class="byline-note">（年収400万円台の会社員。インデックス投資で資産約4,000万円）</span></p>
-  <span class="im" style="background:#ff00ff!important;"/>
+  <span class="im" style="display:inline-block;background:#ff00ff!important;"/>
 
   
 
@@ -1335,21 +1355,21 @@ a.tag { color: var(--muted); text-decoration: none; }
     <li><strong>1月1日（金）23:59まで</strong>に、楽天リーベイツのページで事前エントリーする</li>
     <li>買うのは<strong>1月2日（土）0:00から5日（火）23:59まで</strong>。始まってから、リーベイツを経由してApple公式サイトへ進む</li>
     <li>還元は<strong>経由で3%</strong>、<strong>事前エントリーで+1.5%</strong>、<strong>楽天カードの分割払い（3回以上）で+1.5%</strong></li>
-    <li><strong>Apple Storeアプリや店舗で買うと対象外</strong>。最後までブラウザで買う</li>
+    <li><strong>Apple Storeアプリや店頭で買うと対象外</strong>。最後までブラウザで買う（受け取りはApple Storeでもよい）</li>
     <li>Appleからもらえる<strong>ギフトカード（4,000〜48,000円分）と両方</strong>もらえる</li>
   </ul>
 </div>
 
-<p class="cta-inline"><a class="btn btn-rakuten" href="https://www.rebates.jp/event/apple-new-year" target="_blank" rel="noopener">楽天リーベイツの初売りページでエントリーする</a></p>
+<p class="cta-inline"><a class="btn btn-rakuten" href="https://www.rebates.jp/event/apple-new-year" target="_blank" rel="noopener">リーベイツで事前エントリーする</a></p>
 
 <h2 id="最大6の内訳">最大6%の内訳</h2>
 
 <div class="bars">
 <p class="bars-ttl">Appleの初売り対象製品につく楽天ポイント（税抜の価格に対して）</p>
-<div class="bar"><span>経由だけ</span><span class="bar-track"><span class="bar-fill alt" style="width:50%">3%</span></span></div>
-<div class="bar"><span>＋エントリー</span><span class="bar-track"><span class="bar-fill alt" style="width:75%">4.5%</span></span></div>
-<div class="bar"><span>＋分割払い</span><span class="bar-track"><span class="bar-fill" style="width:100%">6%</span></span></div>
-<p class="bars-note">分割払いは、楽天カードで3回以上。+1.5%の上限は3,000ポイント</p>
+<div class="bar"><span>経由</span><span class="bar-track"><span class="bar-fill alt" style="width:50%">3%</span></span></div>
+<div class="bar"><span>＋事前</span><span class="bar-track"><span class="bar-fill alt" style="width:75%">4.5%</span></span></div>
+<div class="bar"><span>＋分割</span><span class="bar-track"><span class="bar-fill" style="width:100%">6%</span></span></div>
+<p class="bars-note">「＋事前」は事前エントリー、「＋分割」は楽天カードの3回以上の分割払い（+1.5%の上限は3,000ポイント）を足した場合</p>
 </div>
 
 <table>
@@ -1362,19 +1382,19 @@ a.tag { color: var(--muted); text-decoration: none; }
   </thead>
   <tbody>
     <tr>
-      <td>リーベイツ経由</td>
+      <td>経由</td>
       <td>3%</td>
-      <td>期間中に経由して、対象製品を買う</td>
+      <td>期間中に経由して買う</td>
     </tr>
     <tr>
       <td>事前エントリー</td>
       <td>+1.5%</td>
-      <td>1月1日 23:59までにエントリー</td>
+      <td>1月1日 23:59まで</td>
     </tr>
     <tr>
-      <td>楽天カードの分割払い</td>
+      <td>楽天カード分割</td>
       <td>+1.5%</td>
-      <td>エントリーと、3回以上の分割。<strong>上限3,000ポイント</strong></td>
+      <td>3〜24回払い。エントリーは1月5日まで。<strong>上限3,000pt</strong></td>
     </tr>
   </tbody>
 </table>
@@ -1386,10 +1406,10 @@ a.tag { color: var(--muted); text-decoration: none; }
 <table>
   <thead>
     <tr>
-      <th>製品の税抜価格</th>
-      <th>経由だけ（3%）</th>
-      <th>＋エントリー（4.5%）</th>
-      <th>＋分割払い（最大6%）</th>
+      <th>税抜価格</th>
+      <th>経由（3%）</th>
+      <th>＋事前（4.5%）</th>
+      <th>＋分割（最大6%）</th>
     </tr>
   </thead>
   <tbody>
@@ -1428,7 +1448,11 @@ a.tag { color: var(--muted); text-decoration: none; }
 
 <p>30万円の買い物では分割払いの分が上限に当たるので、6%ではなく5.5%になります。楽天カードで払うと、カードのポイント（100円で1ポイント）もこれとは別につきます。</p>
 
+<p>リーベイツのページにある例では、<strong>iPhone 17（256GB）</strong>で3つの特典を全部使うと<strong>約8,700ポイント</strong>。Appleのギフトカード12,000円分と合わせて、2万円分を超えます。</p>
+
 <div class="point"><p><span class="point-ttl">ポイント</span>事前エントリーをするだけで、税抜10万円の製品なら<strong>1,500ポイント</strong>の差がつきます。エントリーは無料で、買わなくてもかまいません。</p></div>
+
+<p>公式のよくある質問には、3%の還元にもエントリーが必要と読める説明があります。1月2日を過ぎてから知った人も、<strong>エントリーしてから</strong>買うのが確実です。</p>
 
 <h2 id="appleの初売りでもらえるギフトカード">Appleの初売りでもらえるギフトカード</h2>
 
@@ -1438,7 +1462,7 @@ a.tag { color: var(--muted); text-decoration: none; }
   <thead>
     <tr>
       <th>対象製品</th>
-      <th>ギフトカード</th>
+      <th>金額</th>
     </tr>
   </thead>
   <tbody>
@@ -1531,7 +1555,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 
 <h2 id="買う手順">買う手順</h2>
 
-<p><span class="im" style="background:#ff05fc!important;"/></p>
+<p><span class="im" style="display:inline-block;background:#ff05fc!important;"/></p>
 
 <ol>
   <li><strong>1月1日 23:59まで</strong>：<a href="https://www.rebates.jp/event/apple-new-year">楽天リーベイツの初売りページ</a>に楽天IDでログインし、エントリーする</li>
@@ -1540,6 +1564,8 @@ a.tag { color: var(--muted); text-decoration: none; }
   <li><strong>そのまま続けて、同じブラウザで支払いまで終える</strong>（5日 23:59まで）</li>
   <li>楽天カードの分割払いを使う人は、支払い方法で<strong>3回以上</strong>を選ぶ</li>
 </ol>
+
+<p>オンラインで買って、近くのApple Storeで受け取る方法でも対象になります。</p>
 
 <p>エントリーしても、リーベイツの画面の還元率は通常の率のままです。上乗せの分はあとから加算されるので、4.5%と表示されなくても心配いりません。</p>
 
@@ -1611,9 +1637,10 @@ a.tag { color: var(--muted); text-decoration: none; }
 
 <ul>
   <li>使えるのは<strong>Visa・Mastercard・JCB</strong>の楽天カード。<strong>American Expressは対象外</strong></li>
-  <li>Appleの分割払いは、<strong>3万円以上</strong>の買い物から</li>
+  <li>Appleの案内では、分割払いは<strong>3万円以上</strong>の買い物から</li>
   <li>1回払いで買ってから変える「<strong>あとから分割払い</strong>」は、手数料がかかり、この特典の対象にもならない</li>
   <li><strong>分割払いの利用枠</strong>に空きがないと選べない</li>
+  <li>エントリーは<strong>1月5日 23:59まで</strong>。買ったあとでも間に合う</li>
 </ul>
 
 <div class="caution"><p><span class="point-ttl">注意</span>手数料が0円でも、来月以降の支払いは残ります。+1.5%のために、予算を超える製品を選ぶのは本末転倒です。</p></div>
@@ -1638,8 +1665,8 @@ a.tag { color: var(--muted); text-decoration: none; }
     </tr>
     <tr>
       <td>もらえる時期</td>
-      <td>3月中旬</td>
-      <td>3月中旬</td>
+      <td>3月中旬ごろ</td>
+      <td><strong>3月15日ごろ</strong></td>
     </tr>
     <tr>
       <td>使える期間</td>
@@ -1648,6 +1675,8 @@ a.tag { color: var(--muted); text-decoration: none; }
     </tr>
   </tbody>
 </table>
+
+<div class="caution"><p><span class="point-ttl">注意</span>上乗せの特典は、<strong>2月末までに注文の情報がリーベイツに届くこと</strong>が条件です。発送が遅れると対象外になることがあるので、カスタマイズしたMacなど、届くまで時間のかかる製品は<strong>お届け予定日</strong>を見てから買いましょう。</p></div>
 
 <p>ポイントは1ポイント1円で、楽天市場や楽天モバイルの支払いなどに使えます。製品を受け取ってから2週間たっても、リーベイツの「獲得予定ポイント」に出てこないときは、リーベイツの問い合わせフォームから連絡します。</p>
 
@@ -1664,9 +1693,10 @@ a.tag { color: var(--muted); text-decoration: none; }
 
 <p>私も楽天経済圏でポイントを貯めていますが、<strong>ポイントのために無理な買い物はしない</strong>と決めています。初売りも同じで、もともと買う予定だったものを、いちばん得な通り道で買うのがいちばんです。</p>
 
-<p class="cta-inline"><a class="btn btn-rakuten" href="https://www.rebates.jp/event/apple-new-year" target="_blank" rel="noopener">楽天リーベイツの初売りページでエントリーする</a></p>
+<p class="cta-inline"><a class="btn btn-rakuten" href="https://www.rebates.jp/event/apple-new-year" target="_blank" rel="noopener">リーベイツで事前エントリーする</a></p>
 
 <ul>
+  <li><a href="/posts/2026/12/27/rakuten-rebates/">楽天リーベイツとは？使い方・ポイントがつかない原因</a></li>
   <li><a href="/posts/2026/11/28/rakuten-keizaiken/">資産4,000万円の会社員の楽天経済圏（SPU9倍の組み方）</a></li>
 </ul>
 
@@ -1691,19 +1721,19 @@ a.tag { color: var(--muted); text-decoration: none; }
 <section class="related-posts">
   <h2>あわせて読みたい</h2>
   <ul class="post-list"><li class="post-card">
-    <a href="/posts/2026/12/27/rakuten-rebates/"><span class="im" style="background:#ff0af9!important;"/><div class="card-text">
+    <a href="/posts/2026/12/27/rakuten-rebates/"><span class="im" style="display:inline-block;background:#ff0af9!important;"/><div class="card-text">
         <h2>楽天リーベイツとは？使い方・楽天市場との違い・ポイントがつかない原因を公式情報で解説</h2>
         <p class="post-meta"><span><b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time> ・ 家計・節約</span></p>
       </div>
     </a>
   </li><li class="post-card">
-    <a href="/posts/2026/12/22/nenmatsu-koteihi-minaoshi/"><span class="im" style="background:#ff0ff6!important;"/><div class="card-text">
+    <a href="/posts/2026/12/22/nenmatsu-koteihi-minaoshi/"><span class="im" style="display:inline-block;background:#ff0ff6!important;"/><div class="card-text">
         <h2>固定費の見直しは年末年始に｜スマホ・電気・サブスクを1日で点検するチェックリスト【2026年】</h2>
         <p class="post-meta"><span><time datetime="2026-12-22T20:00:00+09:00">2026年12月22日</time> ・ 家計・節約</span></p>
       </div>
     </a>
   </li><li class="post-card">
-    <a href="/posts/2026/12/20/pc-denkidai/"><span class="im" style="background:#ff14f3!important;"/><div class="card-text">
+    <a href="/posts/2026/12/20/pc-denkidai/"><span class="im" style="display:inline-block;background:#ff14f3!important;"/><div class="card-text">
         <h2>パソコンの電気代はいくら？スマートプラグで実測したら1日約11円｜計算方法と節約のコツ</h2>
         <p class="post-meta"><span><time datetime="2026-12-20T20:00:00+09:00">2026年12月20日</time> ・ 家計・節約</span></p>
       </div>
@@ -1713,7 +1743,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 </section>
   <div class="blogmura">
   <p class="blogmura-lead">参考になったら、応援クリックしてもらえるとうれしいです</p>
-  <a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener"><span class="im" style="background:#ff19f0!important;width:88px;height:31px;display:inline-block"/></a>
+  <a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener"><span class="im" style="display:inline-block;background:#ff19f0!important;width:88px;height:31px;display:inline-block"/></a>
   <span class="blogmura-text"><a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener">人気ブログランキング</a></span>
 </div>
 
@@ -1764,7 +1794,7 @@ a.tag { color: var(--muted); text-decoration: none; }
     <b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time><a class="tag" href="/money/kakei/">家計・節約</a>
   </p>
   <p class="byline">書いた人：<a href="/profile/" rel="author">qsuke33</a><span class="byline-note">（年収400万円台の会社員。インデックス投資で資産約4,000万円）</span></p>
-  <span class="im" style="background:#ff00ff!important;"/>
+  <span class="im" style="display:inline-block;background:#ff00ff!important;"/>
 
   
 
@@ -1784,21 +1814,21 @@ a.tag { color: var(--muted); text-decoration: none; }
     <li><strong>1月1日（金）23:59まで</strong>に、楽天リーベイツのページで事前エントリーする</li>
     <li>買うのは<strong>1月2日（土）0:00から5日（火）23:59まで</strong>。始まってから、リーベイツを経由してApple公式サイトへ進む</li>
     <li>還元は<strong>経由で3%</strong>、<strong>事前エントリーで+1.5%</strong>、<strong>楽天カードの分割払い（3回以上）で+1.5%</strong></li>
-    <li><strong>Apple Storeアプリや店舗で買うと対象外</strong>。最後までブラウザで買う</li>
+    <li><strong>Apple Storeアプリや店頭で買うと対象外</strong>。最後までブラウザで買う（受け取りはApple Storeでもよい）</li>
     <li>Appleからもらえる<strong>ギフトカード（4,000〜48,000円分）と両方</strong>もらえる</li>
   </ul>
 </div>
 
-<p class="cta-inline"><a class="btn btn-rakuten" href="https://www.rebates.jp/event/apple-new-year" target="_blank" rel="noopener">楽天リーベイツの初売りページでエントリーする</a></p>
+<p class="cta-inline"><a class="btn btn-rakuten" href="https://www.rebates.jp/event/apple-new-year" target="_blank" rel="noopener">リーベイツで事前エントリーする</a></p>
 
 <h2 id="最大6の内訳">最大6%の内訳</h2>
 
 <div class="bars">
 <p class="bars-ttl">Appleの初売り対象製品につく楽天ポイント（税抜の価格に対して）</p>
-<div class="bar"><span>経由だけ</span><span class="bar-track"><span class="bar-fill alt" style="width:50%">3%</span></span></div>
-<div class="bar"><span>＋エントリー</span><span class="bar-track"><span class="bar-fill alt" style="width:75%">4.5%</span></span></div>
-<div class="bar"><span>＋分割払い</span><span class="bar-track"><span class="bar-fill" style="width:100%">6%</span></span></div>
-<p class="bars-note">分割払いは、楽天カードで3回以上。+1.5%の上限は3,000ポイント</p>
+<div class="bar"><span>経由</span><span class="bar-track"><span class="bar-fill alt" style="width:50%">3%</span></span></div>
+<div class="bar"><span>＋事前</span><span class="bar-track"><span class="bar-fill alt" style="width:75%">4.5%</span></span></div>
+<div class="bar"><span>＋分割</span><span class="bar-track"><span class="bar-fill" style="width:100%">6%</span></span></div>
+<p class="bars-note">「＋事前」は事前エントリー、「＋分割」は楽天カードの3回以上の分割払い（+1.5%の上限は3,000ポイント）を足した場合</p>
 </div>
 
 <table>
@@ -1811,19 +1841,19 @@ a.tag { color: var(--muted); text-decoration: none; }
   </thead>
   <tbody>
     <tr>
-      <td>リーベイツ経由</td>
+      <td>経由</td>
       <td>3%</td>
-      <td>期間中に経由して、対象製品を買う</td>
+      <td>期間中に経由して買う</td>
     </tr>
     <tr>
       <td>事前エントリー</td>
       <td>+1.5%</td>
-      <td>1月1日 23:59までにエントリー</td>
+      <td>1月1日 23:59まで</td>
     </tr>
     <tr>
-      <td>楽天カードの分割払い</td>
+      <td>楽天カード分割</td>
       <td>+1.5%</td>
-      <td>エントリーと、3回以上の分割。<strong>上限3,000ポイント</strong></td>
+      <td>3〜24回払い。エントリーは1月5日まで。<strong>上限3,000pt</strong></td>
     </tr>
   </tbody>
 </table>
@@ -1835,10 +1865,10 @@ a.tag { color: var(--muted); text-decoration: none; }
 <table>
   <thead>
     <tr>
-      <th>製品の税抜価格</th>
-      <th>経由だけ（3%）</th>
-      <th>＋エントリー（4.5%）</th>
-      <th>＋分割払い（最大6%）</th>
+      <th>税抜価格</th>
+      <th>経由（3%）</th>
+      <th>＋事前（4.5%）</th>
+      <th>＋分割（最大6%）</th>
     </tr>
   </thead>
   <tbody>
@@ -1877,7 +1907,11 @@ a.tag { color: var(--muted); text-decoration: none; }
 
 <p>30万円の買い物では分割払いの分が上限に当たるので、6%ではなく5.5%になります。楽天カードで払うと、カードのポイント（100円で1ポイント）もこれとは別につきます。</p>
 
+<p>リーベイツのページにある例では、<strong>iPhone 17（256GB）</strong>で3つの特典を全部使うと<strong>約8,700ポイント</strong>。Appleのギフトカード12,000円分と合わせて、2万円分を超えます。</p>
+
 <div class="point"><p><span class="point-ttl">ポイント</span>事前エントリーをするだけで、税抜10万円の製品なら<strong>1,500ポイント</strong>の差がつきます。エントリーは無料で、買わなくてもかまいません。</p></div>
+
+<p>公式のよくある質問には、3%の還元にもエントリーが必要と読める説明があります。1月2日を過ぎてから知った人も、<strong>エントリーしてから</strong>買うのが確実です。</p>
 
 <h2 id="appleの初売りでもらえるギフトカード">Appleの初売りでもらえるギフトカード</h2>
 
@@ -1887,7 +1921,7 @@ a.tag { color: var(--muted); text-decoration: none; }
   <thead>
     <tr>
       <th>対象製品</th>
-      <th>ギフトカード</th>
+      <th>金額</th>
     </tr>
   </thead>
   <tbody>
@@ -1980,7 +2014,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 
 <h2 id="買う手順">買う手順</h2>
 
-<p><span class="im" style="background:#ff05fc!important;"/></p>
+<p><span class="im" style="display:inline-block;background:#ff05fc!important;"/></p>
 
 <ol>
   <li><strong>1月1日 23:59まで</strong>：<a href="https://www.rebates.jp/event/apple-new-year">楽天リーベイツの初売りページ</a>に楽天IDでログインし、エントリーする</li>
@@ -1989,6 +2023,8 @@ a.tag { color: var(--muted); text-decoration: none; }
   <li><strong>そのまま続けて、同じブラウザで支払いまで終える</strong>（5日 23:59まで）</li>
   <li>楽天カードの分割払いを使う人は、支払い方法で<strong>3回以上</strong>を選ぶ</li>
 </ol>
+
+<p>オンラインで買って、近くのApple Storeで受け取る方法でも対象になります。</p>
 
 <p>エントリーしても、リーベイツの画面の還元率は通常の率のままです。上乗せの分はあとから加算されるので、4.5%と表示されなくても心配いりません。</p>
 
@@ -2060,9 +2096,10 @@ a.tag { color: var(--muted); text-decoration: none; }
 
 <ul>
   <li>使えるのは<strong>Visa・Mastercard・JCB</strong>の楽天カード。<strong>American Expressは対象外</strong></li>
-  <li>Appleの分割払いは、<strong>3万円以上</strong>の買い物から</li>
+  <li>Appleの案内では、分割払いは<strong>3万円以上</strong>の買い物から</li>
   <li>1回払いで買ってから変える「<strong>あとから分割払い</strong>」は、手数料がかかり、この特典の対象にもならない</li>
   <li><strong>分割払いの利用枠</strong>に空きがないと選べない</li>
+  <li>エントリーは<strong>1月5日 23:59まで</strong>。買ったあとでも間に合う</li>
 </ul>
 
 <div class="caution"><p><span class="point-ttl">注意</span>手数料が0円でも、来月以降の支払いは残ります。+1.5%のために、予算を超える製品を選ぶのは本末転倒です。</p></div>
@@ -2087,8 +2124,8 @@ a.tag { color: var(--muted); text-decoration: none; }
     </tr>
     <tr>
       <td>もらえる時期</td>
-      <td>3月中旬</td>
-      <td>3月中旬</td>
+      <td>3月中旬ごろ</td>
+      <td><strong>3月15日ごろ</strong></td>
     </tr>
     <tr>
       <td>使える期間</td>
@@ -2097,6 +2134,8 @@ a.tag { color: var(--muted); text-decoration: none; }
     </tr>
   </tbody>
 </table>
+
+<div class="caution"><p><span class="point-ttl">注意</span>上乗せの特典は、<strong>2月末までに注文の情報がリーベイツに届くこと</strong>が条件です。発送が遅れると対象外になることがあるので、カスタマイズしたMacなど、届くまで時間のかかる製品は<strong>お届け予定日</strong>を見てから買いましょう。</p></div>
 
 <p>ポイントは1ポイント1円で、楽天市場や楽天モバイルの支払いなどに使えます。製品を受け取ってから2週間たっても、リーベイツの「獲得予定ポイント」に出てこないときは、リーベイツの問い合わせフォームから連絡します。</p>
 
@@ -2113,9 +2152,10 @@ a.tag { color: var(--muted); text-decoration: none; }
 
 <p>私も楽天経済圏でポイントを貯めていますが、<strong>ポイントのために無理な買い物はしない</strong>と決めています。初売りも同じで、もともと買う予定だったものを、いちばん得な通り道で買うのがいちばんです。</p>
 
-<p class="cta-inline"><a class="btn btn-rakuten" href="https://www.rebates.jp/event/apple-new-year" target="_blank" rel="noopener">楽天リーベイツの初売りページでエントリーする</a></p>
+<p class="cta-inline"><a class="btn btn-rakuten" href="https://www.rebates.jp/event/apple-new-year" target="_blank" rel="noopener">リーベイツで事前エントリーする</a></p>
 
 <ul>
+  <li><a href="/posts/2026/12/27/rakuten-rebates/">楽天リーベイツとは？使い方・ポイントがつかない原因</a></li>
   <li><a href="/posts/2026/11/28/rakuten-keizaiken/">資産4,000万円の会社員の楽天経済圏（SPU9倍の組み方）</a></li>
 </ul>
 
@@ -2140,19 +2180,19 @@ a.tag { color: var(--muted); text-decoration: none; }
 <section class="related-posts">
   <h2>あわせて読みたい</h2>
   <ul class="post-list"><li class="post-card">
-    <a href="/posts/2026/12/27/rakuten-rebates/"><span class="im" style="background:#ff0af9!important;"/><div class="card-text">
+    <a href="/posts/2026/12/27/rakuten-rebates/"><span class="im" style="display:inline-block;background:#ff0af9!important;"/><div class="card-text">
         <h2>楽天リーベイツとは？使い方・楽天市場との違い・ポイントがつかない原因を公式情報で解説</h2>
         <p class="post-meta"><span><b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time> ・ 家計・節約</span></p>
       </div>
     </a>
   </li><li class="post-card">
-    <a href="/posts/2026/12/22/nenmatsu-koteihi-minaoshi/"><span class="im" style="background:#ff0ff6!important;"/><div class="card-text">
+    <a href="/posts/2026/12/22/nenmatsu-koteihi-minaoshi/"><span class="im" style="display:inline-block;background:#ff0ff6!important;"/><div class="card-text">
         <h2>固定費の見直しは年末年始に｜スマホ・電気・サブスクを1日で点検するチェックリスト【2026年】</h2>
         <p class="post-meta"><span><time datetime="2026-12-22T20:00:00+09:00">2026年12月22日</time> ・ 家計・節約</span></p>
       </div>
     </a>
   </li><li class="post-card">
-    <a href="/posts/2026/12/20/pc-denkidai/"><span class="im" style="background:#ff14f3!important;"/><div class="card-text">
+    <a href="/posts/2026/12/20/pc-denkidai/"><span class="im" style="display:inline-block;background:#ff14f3!important;"/><div class="card-text">
         <h2>パソコンの電気代はいくら？スマートプラグで実測したら1日約11円｜計算方法と節約のコツ</h2>
         <p class="post-meta"><span><time datetime="2026-12-20T20:00:00+09:00">2026年12月20日</time> ・ 家計・節約</span></p>
       </div>
@@ -2162,7 +2202,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 </section>
   <div class="blogmura">
   <p class="blogmura-lead">参考になったら、応援クリックしてもらえるとうれしいです</p>
-  <a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener"><span class="im" style="background:#ff19f0!important;width:88px;height:31px;display:inline-block"/></a>
+  <a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener"><span class="im" style="display:inline-block;background:#ff19f0!important;width:88px;height:31px;display:inline-block"/></a>
   <span class="blogmura-text"><a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener">人気ブログランキング</a></span>
 </div>
 
