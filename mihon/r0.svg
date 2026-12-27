@@ -1,0 +1,1717 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="980" style="background:#888"><style><![CDATA[.bd {
+  --bg: #fafaf7; --fg: #222; --muted: #6b6b6b; --line: #e4e2dc;
+  --card: #fff; --accent: #2f6f5e; --pr-bg: #fff4d6; --pr-fg: #7a5200;
+  --amazon: #ff9900; --rakuten: #bf0000;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+.bd {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+  font-size: 16px; line-height: 1.85; word-wrap: break-word;
+}
+a { color: var(--accent); }
+.im { max-width: 100%; height: auto; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+
+/* ヘッダー：ゲームサイト PRELOAD と同じ見せ方（スマホはアイコンの下に文字で横1段）。スクロールしても上に残る。スマホは計算ツールの入力欄が狭くならないよう、メニューの段だけ残す */
+html { scroll-padding-top: 84px; }
+.site-header { position: sticky; top: 0; z-index: 20; background: var(--bg); border-bottom: 1px solid var(--line); }
+.site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 16px; padding-top: 8px; }
+.site-title { font-weight: 800; font-size: 1.1rem; line-height: 1.4; color: var(--fg); text-decoration: none; }
+/* 広告の案内：線のすぐ下の右端に小さく（本文の上の余白に置くので高さは増えない） */
+.site-pr { height: 0; }
+.site-pr p { display: flex; justify-content: flex-end; align-items: center; gap: 4px; margin: 0; padding-top: 4px; font-size: 10px; line-height: 14px; color: var(--muted); white-space: nowrap; }
+.site-pr span { padding: 0 3px; border: 1px solid currentColor; border-radius: 2px; font-size: 8px; line-height: 10px; font-weight: 700; }
+.site-nav { display: flex; flex-basis: 100%; gap: 24px; margin-top: 0; }
+.site-nav a { display: flex; align-items: center; gap: 5px; padding: 6px 0 8px; border-bottom: 2px solid transparent; font-size: .9rem; line-height: 1.4; color: var(--muted); text-decoration: none; white-space: nowrap; }
+.site-nav a:hover { color: var(--fg); }
+.site-nav a.on { color: var(--fg); font-weight: 700; border-bottom-color: var(--accent); }
+.nav-ic { width: 1.15em; height: 1.15em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+  html { scroll-padding-top: 62px; }
+  .site-header { top: -28px; }
+  .site-header .wrap { padding-top: 6px; }
+  .site-title { flex-basis: 100%; font-size: clamp(.88rem, 15.6px, 1rem); white-space: nowrap; }
+  .site-nav { justify-content: space-between; gap: 4px; }
+  .site-nav a { flex: 1 1 auto; flex-direction: column; gap: 0; padding: 3px 0 4px; font-size: .69rem; }
+  .nav-ic { width: 19px; height: 19px; stroke-width: 1.6; }
+
+
+
+main.wrap { padding-top: 20px; padding-bottom: 40px; }
+.intro { color: var(--muted); font-size: .95rem; }
+
+.post-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.post-card a { display: flex; gap: 12px; padding: 12px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; color: var(--fg); text-decoration: none; }
+.post-card a:hover { border-color: var(--accent); }
+.post-card .im, .post-card .noimage { flex: 0 0 96px; width: 96px; height: 96px; object-fit: cover; border-radius: 6px; background: #eee; }
+.post-card .noimage { display: flex; align-items: center; justify-content: center; font-size: .7rem; color: var(--muted); }
+.card-text { min-width: 0; flex: 1; display: flex; flex-direction: column; }
+.card-text .post-meta { margin-top: auto; display: flex; align-items: center; gap: 8px; }
+.card-text .post-meta .card-pr { margin-left: auto; flex: none; }
+.card-text .post-meta > span:first-child { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card-text h2 { font-size: 1rem; line-height: 1.5; margin: 2px 0 4px; }
+.card-pr { font-size: .65rem; color: var(--muted); border: 1px solid var(--line); padding: 0 5px; border-radius: 3px; }
+.post-meta { margin: 0; font-size: .8rem; color: var(--muted); }
+.post-meta .updated { margin-left: 4px; }
+.byline { margin: 2px 0 10px; font-size: .8rem; color: var(--muted); line-height: 1.6; }
+.byline a { font-weight: 700; }
+.tag { margin-left: 8px; padding: 0 8px; border: 1px solid var(--line); border-radius: 999px; }
+.empty { color: var(--muted); }
+
+/* 広告表示：ステマ規制で「明瞭に」が必要なので、小さくしすぎず・背景と同化させず、色だけ控えめに */
+.pr-label { margin: 0 0 10px; color: var(--muted); font-size: .8rem; line-height: 1.6; }
+.pr-label span { display: inline-block; margin-right: 6px; padding: 0 6px; border: 1px solid var(--muted); border-radius: 3px; font-size: .7rem; font-weight: 700; line-height: 1.5; }
+.post-title { font-size: 1.4rem; line-height: 1.5; margin: 0 0 6px; }
+.product-name { font-size: .95rem; }
+.post-body h2 { font-size: 1.15rem; margin-top: 2em; padding-bottom: 4px; border-bottom: 2px solid var(--line); }
+.post-body h3 { font-size: 1.05rem; margin-top: 1.6em; }
+.post-body .im { display: block; margin: 16px auto; border-radius: 8px; }
+
+.buy-buttons { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0; }
+.btn { display: inline-block; flex: 1 1 140px; text-align: center; padding: 12px 16px; border-radius: 8px; background: var(--accent); color: #fff; font-weight: 700; text-decoration: none; }
+.btn-amazon { background: var(--amazon); color: #111; }
+.btn-rakuten { background: var(--rakuten); }
+
+.site-footer { border-top: 1px solid var(--line); background: var(--card); padding: 20px 0; font-size: .8rem; color: var(--muted); }
+.disclosure { margin: 0 0 12px; }
+.footer-nav a { margin-right: 12px; color: var(--muted); }
+.copyright { margin: 12px 0 0; }
+.tool-banner a { display: block; padding: 10px 12px; background: var(--card); border: 1px solid var(--accent); border-radius: 8px; font-weight: 700; text-decoration: none; }
+
+/* 計算ツール */
+.tool-lead { font-size: .95rem; }
+.tool-form { display: grid; gap: 14px; margin: 20px 0; padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+.tool-form label { display: grid; gap: 4px; font-weight: 700; font-size: .95rem; }
+.tool-form label.check { display: flex; gap: 8px; align-items: flex-start; font-weight: 400; }
+.tool-form label.check input { margin-top: .45em; }
+.tool-form fieldset { border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px 12px; display: grid; gap: 8px; }
+.tool-form legend { font-weight: 700; font-size: .95rem; padding: 0 4px; }
+.tool-form fieldset label { font-weight: 400; grid-template-columns: 1fr auto; align-items: center; }
+.tool-form .field { display: inline-flex; align-items: center; gap: 6px; font-weight: 400; }
+.tool-form input[type=number] { width: 9em; max-width: 100%; padding: 8px 10px; font-size: 1rem; border: 1px solid var(--line); border-radius: 6px; background: #fff; color: var(--fg); }
+.tool-form fieldset input[type=number] { width: 4.5em; }
+.tool-form small { font-weight: 400; color: var(--muted); font-size: .8rem; line-height: 1.6; }
+.tool-result { margin: 20px 0; padding: 20px 16px; background: var(--card); border: 2px solid var(--accent); border-radius: 10px; text-align: center; }
+.result-label { margin: 0; color: var(--muted); font-size: .9rem; }
+.result-value { margin: 0; font-size: 2.2rem; font-weight: 700; color: var(--accent); line-height: 1.4; }
+.result-value .unit { font-size: 1rem; margin-left: 4px; }
+.result-note { font-size: .85rem; color: var(--muted); margin: 4px 0 16px; }
+.tool-result .btn { display: block; max-width: 360px; margin: 0 auto; }
+.breakdown { text-align: left; margin-top: 16px; font-size: .85rem; }
+.breakdown summary { cursor: pointer; color: var(--accent); }
+.breakdown table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+.breakdown td { padding: 4px 0; border-bottom: 1px solid var(--line); }
+.breakdown td:last-child { text-align: right; white-space: nowrap; padding-left: 8px; }
+.formula { padding: 10px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; font-size: .9rem; }
+.updated { color: var(--muted); font-size: .8rem; }
+.result-table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: .88rem; text-align: left; }
+.result-table td { padding: 6px 0; border-bottom: 1px solid var(--line); }
+.result-table td:last-child { text-align: right; white-space: nowrap; padding-left: 8px; }
+.result-table tr:last-child td { font-weight: 700; border-bottom: 0; }
+.tool-list { list-style: none; padding: 0; display: grid; gap: 12px; }
+.tool-list a { display: block; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; color: var(--fg); text-decoration: none; }
+.tool-list a:hover { border-color: var(--accent); }
+.tool-list strong { display: block; color: var(--accent); }
+.tool-list span { font-size: .85rem; color: var(--muted); }
+.tool-form select { width: 100%; max-width: 360px; padding: 8px 10px; font-size: 1rem; border: 1px solid var(--line); border-radius: 6px; background: #fff; color: var(--fg); font-weight: 400; }
+.verdicts { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; text-align: left; }
+.verdicts li { padding: 10px 12px; border-radius: 8px; font-size: .9rem; line-height: 1.6; background: #eef6f2; }
+.verdicts li.v-over { background: #fdecea; }
+.verdicts li.v-warn { background: var(--pr-bg); }
+.v-mark { display: inline-block; margin-right: 8px; padding: 0 8px; border-radius: 999px; font-size: .75rem; font-weight: 700; background: var(--accent); color: #fff; }
+.v-over .v-mark { background: #b3261e; }
+.v-warn .v-mark { background: var(--pr-fg); }
+.table-scroll { overflow-x: auto; }
+.kabe-table { width: 100%; border-collapse: collapse; font-size: .88rem; line-height: 1.6; }
+.kabe-table th, .kabe-table td { padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: top; text-align: left; }
+.kabe-table th { background: var(--card); }
+.kabe-table td:first-child { white-space: nowrap; }
+.kabe-table td:last-child { white-space: nowrap; color: var(--muted); }
+.crumbs { font-size: .8rem; color: var(--muted); margin-bottom: 8px; }
+.crumbs a { color: var(--muted); }
+.related-tools, .related-posts { margin-top: 32px; }
+.related-tools h2, .related-posts h2 { font-size: 1.1rem; }
+.offers { margin: 20px 0; }
+.offers h2 { font-size: 1.05rem; margin: 0 0 8px; }
+.offer { margin-bottom: 12px; text-align: center; }
+.offer .btn { display: block; max-width: 360px; margin: 0 auto; }
+.offer-note { margin: 4px 0 0; font-size: .8rem; color: var(--muted); }
+.section-title { font-size: 1.1rem; margin: 24px 0 12px; }
+/* トップ */
+.tool-list a { display: flex; gap: 14px; align-items: center; }
+.tool-list .tool-icon { flex: 0 0 44px; width: 44px; height: 44px; border-radius: 10px; background: #eef6f2; color: var(--accent); display: flex; align-items: center; justify-content: center; }
+.tool-list .tool-text { font-size: 1rem; color: var(--fg); min-width: 0; display: block; }
+.owner { display: block; margin: 12px 0 0; padding: 16px 18px; background: #eef6f2; border: 1px solid #cfe3da; border-radius: 14px; color: var(--fg); text-decoration: none; }
+.owner strong { display: block; font-size: 1rem; line-height: 1.6; margin: 2px 0 6px; }
+.owner-label { font-size: .75rem; font-weight: 700; color: var(--accent); }
+.owner-more { font-size: .85rem; color: var(--accent); font-weight: 700; }
+.caption { margin: -8px 0 16px; font-size: .8rem; color: var(--muted); text-align: center; }
+.note { font-size: .8rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 12px; margin-top: 32px; }
+.post-body table { width: 100%; border-collapse: collapse; font-size: .9rem; margin: 12px 0; }
+.post-body th, .post-body td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: left; }
+.post-body td:nth-child(n+2), .post-body th:nth-child(n+2) { text-align: right; }
+/* 紹介ページ（LP） */
+.lp-hero { margin: 8px 0 20px; padding: 24px 18px; border-radius: 16px; background: linear-gradient(160deg, #fff 0%, #fff5f5 100%); border: 1px solid #f1d4d4; text-align: center; }
+.lp-kicker { margin: 0 0 6px; font-size: .8rem; color: var(--muted); }
+.lp-hero h1 { margin: 0 0 14px; font-size: 1.45rem; line-height: 1.45; }
+.lp-points { display: inline-flex; flex-direction: column; align-items: center; padding: 10px 22px; margin-bottom: 14px; background: var(--rakuten); color: #fff; border-radius: 14px; }
+.lp-points-label { font-size: .8rem; font-weight: 700; }
+.lp-points-num { font-size: 2.3rem; font-weight: 800; line-height: 1.2; letter-spacing: .02em; }
+.lp-points-num small { font-size: .9rem; margin-left: 4px; }
+.lp-merits { list-style: none; padding: 0; margin: 0 auto 16px; max-width: 420px; text-align: left; display: grid; gap: 6px; font-size: .92rem; }
+.lp-merits li { padding-left: 1.4em; position: relative; }
+.lp-merits li::before { content: "✓"; position: absolute; left: 0; color: var(--rakuten); font-weight: 800; }
+.btn-cta { display: block; max-width: 380px; margin: 0 auto; padding: 15px 16px; font-size: 1.05rem; border-radius: 999px; box-shadow: 0 3px 0 #8f0000; }
+.cta-note { font-size: .8rem; color: var(--muted); text-align: center; margin: 8px auto 20px; max-width: 420px; line-height: 1.6; }
+.lp .tool-result .btn-cta { margin-top: 16px; }
+.faq details { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 8px; }
+.faq summary { cursor: pointer; font-weight: 700; }
+.faq p { margin: 8px 0 0; font-size: .92rem; }
+.lp-final { margin: 28px 0 8px; padding: 20px 16px; background: var(--card); border: 2px solid var(--rakuten); border-radius: 14px; text-align: center; }
+.lp-final p { margin: 0 0 14px; }
+.lp .kabe-table td:first-child { white-space: normal; }
+.cta-inline { margin: 20px 0; text-align: center; }
+.cta-inline .btn { display: block; max-width: 420px; margin: 0 auto; border-radius: 999px; }
+.rm-banner { display: block; margin: 12px 0 0; padding: 14px 16px; border-radius: 14px; background: #fff5f5; border: 1px solid #f1d4d4; color: var(--fg); text-decoration: none; position: relative; }
+.rm-banner strong { display: block; color: var(--rakuten); font-size: 1rem; }
+.rm-banner span:last-child { font-size: .85rem; color: var(--muted); }
+.rm-pr { position: absolute; top: 8px; right: 10px; font-size: .65rem; color: var(--muted); border: 1px solid var(--line); padding: 0 5px; border-radius: 3px; }
+.post-body .card-text h2 { font-size: 1rem; line-height: 1.5; margin: 2px 0 4px; padding: 0; border: 0; }
+/* FIRE チャート */
+.fire-chart { margin: 16px 0 8px; text-align: left; }
+.fire-chart figcaption { font-size: .8rem; color: var(--muted); margin-bottom: 4px; }
+.chart-wrap { position: relative; }
+.chart-wrap svg { width: 100%; height: auto; display: block; }
+.chart-wrap .g { stroke: var(--line); stroke-width: 1; }
+.chart-wrap .t { font-size: 11px; fill: var(--muted); }
+.chart-wrap .band { fill: #2f6f5e; fill-opacity: .16; stroke: none; }
+.chart-wrap .med { fill: none; stroke: #2f6f5e; stroke-width: 2; }
+.chart-wrap .bad { fill: none; stroke: #b3261e; stroke-width: 2; stroke-dasharray: 5 4; }
+.chart-wrap .cross { stroke: var(--muted); stroke-width: 1; }
+.chart-wrap .hit { fill: transparent; cursor: crosshair; }
+.chart-wrap .tip { position: absolute; top: 8px; width: 140px; padding: 6px 8px; background: #fff; border: 1px solid var(--line); border-radius: 8px; font-size: .75rem; line-height: 1.5; box-shadow: 0 2px 8px rgba(0,0,0,.08); pointer-events: none; }
+.chart-legend { font-size: .75rem; color: var(--muted); margin: 6px 0 0; line-height: 1.8; }
+.lg { display: inline-block; width: 18px; height: 10px; vertical-align: middle; margin: 0 4px 0 8px; border-radius: 2px; }
+.lg-band { background: rgba(47,111,94,.16); }
+.lg-med { height: 2px; background: #2f6f5e; }
+.lg-bad { height: 0; border-top: 2px dashed #b3261e; }
+.tool-form .phase { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+.tool-form .phase input[type=number] { width: 4.2em; }
+.tool-form .phase { flex-wrap: nowrap; font-size: .95rem; }
+.chart-wrap .ln-a { fill: none; stroke: #1f8a6d; stroke-width: 2.5; }
+.chart-wrap .ln-b { fill: none; stroke: #c2611b; stroke-width: 2.5; stroke-dasharray: 7 4; }
+.chart-wrap .lb { fill: var(--fg); font-size: 11px; }
+.lg-a { height: 0; border-top: 3px solid #1f8a6d; }
+.lg-b { height: 0; border-top: 3px dashed #c2611b; }
+.sw { display: inline-block; width: 16px; height: 0; vertical-align: middle; margin-right: 6px; }
+.sw-a { border-top: 3px solid #1f8a6d; }
+.sw-b { border-top: 3px dashed #c2611b; }
+.fire-chart .chart-legend span[id] { color: var(--fg); }
+.tool-form fieldset label.ret { display: flex; align-items: center; gap: 8px; justify-content: flex-start; }
+.tool-form fieldset label.ret .field { margin-left: 4px; }
+.lg-row { display: block; }
+.lg-row .lg { margin-left: 0; }
+.btn-run { display: block; width: 100%; max-width: 360px; margin: 4px auto 0; padding: 14px 16px; font-size: 1.05rem; border: 0; border-radius: 999px; cursor: pointer; font-family: inherit; }
+/* FIRE 結果（大きな数字） */
+.fire-stats { display: grid; gap: 10px; text-align: left; }
+.fs { padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; background: #fafaf7; }
+.fs-label { margin: 0; font-size: .85rem; color: var(--muted); display: flex; align-items: center; gap: 8px; }
+.fs-big { margin: 2px 0 0; font-size: 1.9rem; font-weight: 800; line-height: 1.3; color: var(--fg); }
+.fs-sub { margin: 0; font-size: .85rem; color: var(--muted); }
+.fs-sw { display: inline-block; width: 22px; height: 0; }
+.fire-chart .chart-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .85rem; color: var(--fg); margin: 6px 0 4px; }
+.lg-item { display: inline-flex; align-items: center; gap: 6px; }
+.chart-wrap svg { width: 100%; height: auto; }
+.chart-wrap .tip { width: 170px; font-size: .8rem; }
+/* スマホでの読みやすさ（全ツール共通） */
+.tool-form small { font-size: .85rem; }
+.result-label { font-size: 1rem; }
+.result-note { font-size: .92rem; }
+.result-table { font-size: .95rem; }
+.verdicts li { font-size: .95rem; }
+.v-mark { font-size: .8rem; }
+.breakdown { font-size: .92rem; }
+.kabe-table { font-size: .92rem; }
+.tool-lead { font-size: 1rem; }
+.btn-run { margin-top: 8px; }
+/* トップの楽天モバイル案内：サイトの他のカードと同じ落ち着いた色に */
+.rm-banner { background: var(--card); border: 1px solid var(--line); }
+.rm-banner:hover { border-color: var(--accent); }
+.rm-banner strong { color: var(--accent); }
+/* 大きな数字がはみ出さないように */
+.fs-big, .fs-sub, .result-value { overflow-wrap: anywhere; }
+.result-table td:last-child { white-space: normal; word-break: keep-all; overflow-wrap: break-word; }
+.share-x { margin: 24px 0 0; text-align: center; }
+.btn-x { display: inline-block; flex: none; padding: 8px 20px; background: transparent; color: var(--fg); border: 1px solid var(--line); font-size: .85rem; font-weight: 700; }
+.buy-buttons .btn { padding: 12px 8px; font-size: .9rem; white-space: nowrap; }
+.footer-nav a { display: inline-block; white-space: nowrap; }
+.rm-banner { padding-bottom: 22px; }
+.rm-banner-bottom { margin-top: 28px; }
+.rm-pr { top: auto; bottom: 8px; right: 10px; }
+.post-list { grid-template-columns: minmax(0, 1fr); }
+.post-card, .post-card a { min-width: 0; max-width: 100%; }
+.card-text h2 { overflow-wrap: anywhere; }
+.hayami td, .hayami th { text-align: right; white-space: nowrap; }
+.hayami td:first-child, .hayami th:first-child { text-align: left; }
+.note-s { font-size: .82rem; color: var(--muted); }
+.hayami .hy-sub { font-size: .76rem; color: var(--muted); }
+.blogmura { margin: 28px 0 8px; padding: 14px 16px; text-align: center; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+.blogmura-lead { margin: 0 0 8px; font-size: .88rem; color: var(--muted); }
+.blogmura .im { display: inline-block; vertical-align: middle; }
+.blogmura-text { display: block; font-size: .8rem; margin-top: 4px; }
+
+/* Claude 完全活用マニュアル：目次 */
+.manual-toc { margin: 16px 0 24px; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+.manual-toc p { margin: 0 0 6px; }
+.manual-toc ol { margin: 0; padding-left: 1.6em; line-height: 1.9; }
+.post-body h2[id^="ch"] { scroll-margin-top: 12px; }
+.manual-toc ~ table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.post-body .manual-toc ~ table th, .post-body .manual-toc ~ table td { text-align: left; vertical-align: top; min-width: 6.5em; padding: 8px 8px; border-bottom: 1px solid var(--line); }
+.manual-toc ~ table th { background: var(--card); white-space: nowrap; }
+.post-body pre { overflow-x: auto; max-width: 100%; }
+
+/* 記事の読みやすさ（要点ボックス・ポイント・グラフ・広告カード） */
+.summary { margin: 18px 0; padding: 14px 16px; background: #fffaf0; border: 2px solid #f0c75e; border-radius: 12px; }
+.summary-ttl { margin: 0 0 6px; font-weight: 800; color: #7a5200; }
+.summary ul { margin: 0; padding-left: 1.2em; }
+.summary li { margin: 2px 0; }
+.point, .caution { margin: 18px 0; padding: 12px 14px 12px 14px; border-radius: 10px; }
+.point { background: #edf6f2; border-left: 6px solid var(--accent); }
+.caution { background: #fff3f1; border-left: 6px solid #d0574b; }
+.point p, .caution p { margin: 0; }
+.point-ttl { display: block; font-weight: 800; color: var(--accent); }
+.caution .point-ttl { color: #b23a2e; }
+.bars { margin: 18px 0; padding: 14px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+.bars-ttl { margin: 0 0 10px; font-weight: 800; font-size: .95rem; }
+.bar { display: grid; grid-template-columns: 4.6em 1fr; align-items: center; gap: 8px; margin: 8px 0; font-size: .85rem; }
+.bar-track { background: #f0eee8; border-radius: 6px; overflow: hidden; }
+.bar-fill { display: block; padding: 4px 8px; background: var(--accent); color: #fff; font-weight: 700; white-space: nowrap; border-radius: 6px; }
+.bar-fill.alt { background: #e3a23b; }
+.bars-note { margin: 6px 0 0; font-size: .78rem; color: var(--muted); }
+.offers { padding: 16px; background: var(--card); border: 2px solid var(--accent); border-radius: 14px; box-shadow: 0 4px 14px rgba(0,0,0,.06); }
+.offers h2 { margin: 6px 0 10px; text-align: center; }
+.offer .btn { padding: 14px 16px; border-radius: 999px; box-shadow: 0 3px 0 #1d4a3e; }
+.offer .btn::after { content: " ›"; }
+.offer-banner { display: block; width: fit-content; max-width: 100%; margin: 4px auto 12px; }
+.offer-banner .im { display: block; max-width: 100%; height: auto; margin: 0; border-radius: 0; box-shadow: none; }
+.offer-free { display: inline-block; margin-bottom: 4px; padding: 0 10px; background: #e3a23b; color: #fff; font-size: .75rem; font-weight: 800; border-radius: 999px; }
+/* カテゴリ */
+.topic-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 12px 0 18px; }
+.topic-nav a { display: flex; align-items: center; gap: 6px; padding: 10px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; color: var(--fg); font-weight: 700; font-size: .9rem; text-decoration: none; line-height: 1.4; }
+.topic-nav a span { font-size: 1.15rem; }
+.topic-nav a small { margin-left: auto; padding: 0 7px; background: #f0eee8; border-radius: 999px; color: var(--muted); font-size: .75rem; font-weight: 700; }
+.topic-nav a.on, .topic-nav a:hover { border-color: var(--accent); background: #edf6f2; }
+.more { margin: 8px 0 20px; text-align: right; font-size: .9rem; }
+a.tag { color: var(--muted); text-decoration: none; }
+.eyecatch { display: block; width: 100%; margin: 8px 0 16px; border-radius: 12px; }
+.follow-x { margin: 20px 0; padding: 16px; background: #f3f6f8; border-radius: 12px; text-align: center; font-size: .92rem; }
+.follow-x p { margin: 0 0 10px; }
+.follow-x .btn { display: block; max-width: 360px; margin: 0 auto; background: #111; border-radius: 999px; }
+
+/* 読みもの：Claude Duet 使い分けガイド（サイトの色に合わせた版） */
+.dguide { --dg-in: var(--accent); --dg-out: #b4473c; --dg-in-bg: #edf6f2; --dg-out-bg: #fff3f1; }
+.dguide .lead { color: var(--muted); }
+.dguide .cap { color: var(--muted); margin: 0 0 10px; font-size: .9rem; }
+.dguide .scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.dguide figure { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px; }
+.dguide svg { display: block; width: 100%; min-width: 600px; height: auto; color: var(--fg); font-family: inherit; }
+.dguide .st { fill: var(--fg); } .dguide .stt { fill: var(--card); font-weight: 700; font-size: 18px; }
+.dguide .dm { fill: var(--card); stroke: var(--fg); stroke-width: 2; }
+.dguide .dt { font-size: 17px; font-weight: 700; fill: var(--fg); }
+.dguide .bt { fill: var(--dg-in-bg); stroke: var(--dg-in); stroke-width: 2.5; }
+.dguide .bc { fill: var(--dg-out-bg); stroke: var(--dg-out); stroke-width: 2.5; }
+.dguide .bn { fill: var(--bg); stroke: var(--muted); stroke-width: 2; stroke-dasharray: 6 4; }
+.dguide .big { font-size: 20px; font-weight: 800; fill: var(--fg); } .dguide .sm { font-size: 14px; fill: var(--muted); }
+.dguide .ln { fill: none; stroke: currentColor; stroke-width: 2; }
+.dguide .yes { font-size: 15px; font-weight: 800; fill: var(--dg-in); } .dguide .no { font-size: 15px; font-weight: 800; fill: var(--dg-out); }
+.dguide .roles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 12px; }
+.dguide .role { background: var(--card); border: 1px solid var(--line); border-top: 5px solid var(--dg-in); border-radius: 10px; padding: 12px 14px; line-height: 1.7; }
+.dguide .role.out { border-top-color: var(--dg-out); }
+.dguide .role b { font-size: 1.05rem; display: block; }
+.dguide .role i { font-style: normal; color: var(--dg-in); font-weight: 700; font-size: .85rem; }
+.dguide .role.out i { color: var(--dg-out); }
+.post-body .dguide table { background: var(--card); border: 1px solid var(--line); }
+.post-body .dguide th, .post-body .dguide td { text-align: left; vertical-align: top; padding: 8px 10px; }
+.post-body .dguide th { background: var(--accent); color: #fff; }
+.post-body .dguide td:first-child { font-weight: 700; white-space: nowrap; }
+.dguide td ul { margin: 0; padding-left: 1.2em; }
+.dguide .tip { background: var(--dg-in-bg); border-left: 6px solid var(--accent); border-radius: 10px; padding: 12px 14px; font-weight: 700; margin-top: 22px; }
+
+  .dguide .stack thead { display: none; }
+  .dguide .stack tr { display: grid; padding-block: 8px; border-bottom: 1px solid var(--line); }
+  .post-body .dguide .stack td { display: flow-root; border: 0; padding: 3px 10px 3px 6.5em; white-space: normal; }
+  .dguide .stack td::before { content: attr(data-l); float: left; width: 6em; margin-left: -6em; font-weight: 700; color: var(--accent); }
+
+/* Claude 完全活用マニュアル：2026-12-17 増補版 */
+.manual table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.post-body .manual th, .post-body .manual td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--line); }
+.manual th { background: var(--card); white-space: nowrap; }
+.manual-meta { font-size: .82rem; color: var(--muted); line-height: 1.7; }
+.manual-guide { margin: 16px 0; padding: 12px 16px; border-left: 4px solid var(--accent); background: var(--card); border-radius: 0 10px 10px 0; }
+.manual-guide p { margin: 0 0 6px; }
+.manual-guide ul { margin: 0; padding-left: 1.3em; }
+.manual-toc .toc-part { margin: 12px 0 4px; font-weight: 700; color: var(--accent); font-size: .9rem; }
+.manual .part-head { margin: 44px 0 8px; padding: 10px 14px; background: var(--accent); color: #fff; border-radius: 8px; font-size: 1.15rem; scroll-margin-top: 12px; }
+.manual h3[id^="ch"] { margin-top: 36px; padding-bottom: 6px; border-bottom: 2px solid var(--line); scroll-margin-top: 12px; }
+.manual h4 { margin: 22px 0 6px; }
+.manual .src { font-size: .78rem; color: var(--muted); margin-top: 12px; overflow-wrap: anywhere; }
+.manual .callout { padding: 10px 14px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; font-size: .92rem; }
+.manual .back-toc { text-align: right; font-size: .85rem; margin: 20px 0 0; }
+.manual details { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; margin: 8px 0; }
+.manual summary { cursor: pointer; font-weight: 700; }
+.manual details[open] summary { margin-bottom: 6px; }
+.manual code { overflow-wrap: anywhere; }
+
+/* スマホアプリの画面写真（縦長）を小さめに並べる */
+.app-shots { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin: 1em 0; }
+.app-shots figure { margin: 0; flex: 1 1 0; min-width: 140px; max-width: 260px; }
+.app-shots .im { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
+.app-shots figcaption { font-size: .85rem; color: #666; text-align: center; margin-top: 4px; }
+/* トップの期間限定の締切案内（ふるさと納税など） */
+.deadline-notice { margin: 16px 0 8px; padding: 14px 16px; background: #fffaf0; border: 2px solid #f0c75e; border-radius: 12px; }
+.deadline-ttl { margin: 0 0 4px; font-weight: 800; color: #7a5200; font-size: 1rem; line-height: 1.5; }
+.deadline-ttl-next { margin-top: 14px; padding-top: 12px; border-top: 1px solid #f0c75e; }
+.deadline-txt { margin: 0 0 10px; font-size: .9rem; line-height: 1.7; }
+.deadline-links { display: grid; gap: 8px; }
+.deadline-links .btn { display: block; text-align: center; border-radius: 999px; }
+.deadline-links .btn-sub { background: var(--card); color: var(--accent); border: 1px solid var(--accent); }
+.deadline-more { font-size: .88rem; text-align: center; }
+.deadline-notice summary { cursor: pointer; font-weight: 700; font-size: .9rem; line-height: 1.6; color: #7a5200; }
+.deadline-notice summary span { display: inline-block; margin-right: 8px; padding: 0 8px; border-radius: 999px; background: #7a5200; color: #fff; font-size: .75rem; }
+.deadline-notice[open] summary { margin-bottom: 10px; }
+/* トップ：計算ツールへの細いリンク → 新しい記事 */
+.top-tools { display: flex; align-items: center; gap: 10px; margin: 4px 0 8px; padding: 8px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; color: var(--fg); text-decoration: none; }
+.top-tools:hover, .tool-chips a:hover { border-color: var(--accent); }
+.top-tools .tool-icon { flex: 0 0 34px; height: 34px; border-radius: 8px; background: #eef6f2; color: var(--accent); display: flex; align-items: center; justify-content: center; }
+.top-tools .icon { width: 22px; height: 22px; }
+.top-tools-text { flex: 1; min-width: 0; line-height: 1.5; }
+.top-tools h1 { margin: 0; font-size: .9rem; line-height: 1.5; }
+.top-tools-text > span { display: block; font-size: .8rem; color: var(--accent); font-weight: 700; }
+.top-tools-go { color: var(--accent); font-size: 1.4rem; line-height: 1; }
+.deadline-notice { margin: 8px 0; padding: 7px 12px; border-width: 1px; border-radius: 10px; }
+.new { display: inline-block; margin-right: 6px; padding: 0 6px; border-radius: 3px; background: #b3261e; color: #fff; font-size: .68rem; line-height: 1.6; }
+.tool-chips { list-style: none; margin: 0 0 20px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.tool-chips a { display: block; padding: 6px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 999px; font-size: .88rem; font-weight: 700; line-height: 1.5; text-decoration: none; }
+.site-header{position:static!important}.bd{width:390px}]]></style><svg x="0" y="0" width="390.0" height="980" viewBox="0 0 390 980"><foreignObject x="0" y="0" width="390" height="980"><div xmlns="http://www.w3.org/1999/xhtml" style="height:980px;overflow:hidden;background:#fafaf7"><div style="margin-top:-0px"><div xmlns="http://www.w3.org/1999/xhtml" class="bd">
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-title" href="/">年収400万で4000万貯めた人のお金ツール</a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="/tools/"><svg xmlns="http://www.w3.org/2000/svg" class="nav-ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2"/><rect x="8" y="6" width="8" height="4" rx="1"/><path d="M8.5 14h.01M12 14h.01M15.5 14h.01M8.5 17.5h.01M12 17.5h.01M15.5 17.5h.01"/></svg><span>計算ツール</span></a>
+        <a href="/money/" class="on" aria-current="true"><svg xmlns="http://www.w3.org/2000/svg" class="nav-ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M8.5 7.5 12 12l3.5-4.5M12 12v5.5M9 12.5h6M9 15h6"/></svg><span>お金の記事</span></a>
+        <a href="/reviews/"><svg xmlns="http://www.w3.org/2000/svg" class="nav-ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg><span>買ってよかったもの</span></a>
+        <a href="/profile/"><svg xmlns="http://www.w3.org/2000/svg" class="nav-ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c.8-4 3.8-6 7.5-6s6.7 2 7.5 6"/></svg><span>プロフィール</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article class="post">
+  <p class="pr-label"><span>PR</span>本記事は広告（アフィリエイトリンク）を含みます</p>
+
+
+  <h1 class="post-title">楽天リーベイツとは？使い方・楽天市場との違い・ポイントがつかない原因を公式情報で解説</h1>
+  <p class="post-meta">
+    <b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time><a class="tag" href="/money/kakei/">家計・節約</a>
+  </p>
+  <p class="byline">書いた人：<a href="/profile/" rel="author">qsuke33</a><span class="byline-note">（年収400万円台の会社員。インデックス投資で資産約4,000万円）</span></p>
+  <span class="im" style="background:#ff1eed!important;"/>
+
+  
+
+  
+
+  <div class="post-body">
+    <p><strong>「Appleやユニクロは公式サイトで買いたい。でも楽天ポイントもほしい」と思ったことはありませんか？</strong></p>
+
+<p>それができるのが<strong>楽天リーベイツ</strong>です。いつもの公式サイトで買う前に、リーベイツのページを<strong>1回通るだけ</strong>で、買い物の金額に応じた楽天ポイントがつきます。</p>
+
+<p>ただし、通り方をまちがえるとポイントがつきません。この記事では、使い方と、<strong>ポイントがつかなくなる原因</strong>を、公式のよくある質問をもとにまとめます。</p>
+
+<div class="summary">
+  <p class="summary-ttl">この記事のポイント</p>
+
+  <ul>
+    <li>楽天リーベイツは、<strong>お店の公式サイトの買い物に楽天ポイントがつく</strong>サービス。楽天IDでログインすれば使える</li>
+    <li>ポイントは<strong>税抜の金額×ストアごとの率</strong>。率は日によって変わる</li>
+    <li>楽天市場の<strong>SPUやお買い物マラソンの対象にはならない</strong></li>
+    <li>つかない原因で多いのは、<strong>アプリで買う・先にカートへ入れておく・途中でほかのサイトを通る・日をまたぐ</strong>の4つ</li>
+    <li>初めての人は、30日以内に税抜3,000円以上の買い物をすると<strong>最大500ポイント</strong>の特典がある</li>
+  </ul>
+</div>
+
+<section class="offers">
+  <p class="pr-label"><span>広告・PR</span>このページには広告（アフィリエイトリンク）が含まれています。</p><h2>楽天ポイントを貯めるなら、まず楽天カード</h2><div class="offer"><span class="offer-free">年会費永年無料</span><a class="offer-banner" href="https://hb.afl.rakuten.co.jp/hsc/5b523b4b.1fefda17.5b5236cb.33694431/?link_type=pict&amp;ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJwaWN0IiwiY29sIjoxLCJjYXQiOiIxIiwiYmFuIjozNzM0MjcsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener"><span class="im" style="background:#ff23ea!important;"/></a><a class="btn" href="https://hb.afl.rakuten.co.jp/hsc/5b523b4b.1fefda17.5b5236cb.33694431/?link_type=pict&amp;ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJwaWN0IiwiY29sIjoxLCJjYXQiOiIxIiwiYmFuIjozNzM0MjcsImFtcCI6ZmFsc2V9" target="_blank" rel="sponsored noopener">楽天カードを公式サイトで見る</a><p class="offer-note">入会特典には条件があります。最新の内容は、リンク先の公式サイトで確認してください</p></div></section>
+
+<h2 id="楽天リーベイツの仕組み">楽天リーベイツの仕組み</h2>
+
+<p><span class="im" style="background:#ff28e7!important;"/></p>
+
+<p>リーベイツは、楽天グループが運営する<strong>ポイントサイト</strong>です。リーベイツを通ってお店で買うと、お店からリーベイツへ紹介料（成果報酬）が払われます。その一部が、楽天ポイントとして買った人に戻ります。</p>
+
+<p>買うのは、いつもの<strong>お店の公式サイト</strong>です。商品の値段、送料、保証は、公式サイトで直接買うときのままです。お店が自分のポイントをつけている場合は、それも両方もらえます。</p>
+
+<h2 id="使い方は3ステップ">使い方は3ステップ</h2>
+
+<ol>
+  <li><strong>楽天IDでログインする</strong>：<a href="https://www.rebates.jp/">楽天リーベイツ</a>のサイトかアプリを開き、楽天IDでログインします。初めてログインすると、リーベイツのアカウントができます</li>
+  <li><strong>お店のページで条件を見て「ストアにすすむ」を押す</strong>：率と「ポイントバック対象条件」を確かめてから進みます</li>
+  <li><strong>進んだ先で、そのまま支払いまで終える</strong>：商品はここでカートに入れます</li>
+</ol>
+
+<p>あとは待つだけです。対象の買い物は、マイアカウントの「<strong>獲得予定ポイント</strong>」に出ます。</p>
+
+<h2 id="ポイントはいくらいつもらえる">ポイントはいくら・いつもらえる？</h2>
+
+<p>計算は「<strong>ポイントの対象になる金額 × ストアの率</strong>」です。消費税、送料、クーポンやポイントで払った分は、対象から外れることがあります。</p>
+
+<div class="point"><p><span class="point-ttl">たとえば</span>率が2%のお店で、税込5,500円（税抜5,000円）の商品を送料500円で買うと、対象は税抜の5,000円。もらえるのは<strong>100ポイント</strong>です。</p></div>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>ふつうのポイントバック</th>
+      <th>キャンペーンの特典</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>種類</td>
+      <td><strong>通常ポイント</strong></td>
+      <td><strong>期間限定ポイント</strong></td>
+    </tr>
+    <tr>
+      <td>もらえる時期</td>
+      <td>「獲得予定ポイント」に出た月の翌々月15日ごろ</td>
+      <td>原則、買った日の翌々月（キャンペーンごとに違う）</td>
+    </tr>
+    <tr>
+      <td>使える期間</td>
+      <td>約1年（新しくもらうと延びる）</td>
+      <td>原則180日間</td>
+    </tr>
+  </tbody>
+</table>
+
+<ul>
+  <li>「獲得予定ポイント」に出るまでの日数はお店ごとに違います。たとえばApple公式サイトは<strong>約1か月</strong>、旅行やホテルは<strong>利用したあと</strong>です</li>
+  <li>特典も合わせた合計は、税抜の金額の<strong>20%が上限</strong>です</li>
+  <li>楽天カードで払うと、カードのポイントはこれとは別につきます</li>
+</ul>
+
+<h3 id="初めての人の特典最大500ポイント">初めての人の特典：最大500ポイント</h3>
+
+<p>リーベイツのアカウントを作ってから<strong>30日以内</strong>に、<strong>1回の注文で3,000円以上</strong>（税抜・送料別）の買い物をすると、最大500ポイント（期間限定）がもらえます。1,000円の買い物を3回しても対象になりません。アカウントは、買いたいものが決まってから作るのがおすすめです。</p>
+
+<h2 id="楽天市場との違い">楽天市場との違い</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>楽天リーベイツ</th>
+      <th>楽天市場</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>買う場所</td>
+      <td>お店の公式サイト</td>
+      <td>楽天市場の中のショップ</td>
+    </tr>
+    <tr>
+      <td>ポイントの率</td>
+      <td>お店ごと・日ごとに変わる</td>
+      <td>1%（1倍）＋SPUなど</td>
+    </tr>
+    <tr>
+      <td>ポイントがつく時期</td>
+      <td>早くて買った月の<strong>翌々月</strong></td>
+      <td>通常分は<strong>翌日に反映</strong></td>
+    </tr>
+    <tr>
+      <td>SPU</td>
+      <td><strong>対象外</strong></td>
+      <td>対象</td>
+    </tr>
+    <tr>
+      <td>お買い物マラソン</td>
+      <td><strong>対象外</strong></td>
+      <td>対象</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>同じ商品が楽天市場にもあるなら、両方の値段とポイントを比べる</strong>のが確実です。SPUの倍率が高い人は、楽天市場のほうが得なことがあります。私はSPUが普段9倍なので、日用品や家電は楽天市場が中心です。くわしい組み方は「<a href="/posts/2026/11/28/rakuten-keizaiken/">資産4,000万円の会社員の楽天経済圏</a>」にまとめています。</p>
+
+<p>リーベイツが向いているのは、<strong>楽天市場に公式の店がないブランド</strong>や、<strong>公式サイトだけのセールや限定品</strong>を買うときです。</p>
+
+<h2 id="tsukanai">ポイントがつかない原因と対策</h2>
+
+<p>リーベイツは、ブラウザに残る<strong>Cookie（クッキー）</strong>などの記録で「経由した買い物か」を見分けています。記録が途切れると、ポイントはつきません。</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>原因</th>
+      <th>対策</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>お店のアプリで買った</td>
+      <td>「ストア公式アプリ利用：対象」と書かれたお店のほかは、<strong>ブラウザ</strong>で買う</td>
+    </tr>
+    <tr>
+      <td>先にカートへ入れておいた</td>
+      <td>経由した<strong>あと</strong>でカートに入れる</td>
+    </tr>
+    <tr>
+      <td>ほかのポイントサイト・比較サイト・クーポンサイトも通った</td>
+      <td>最後に通るのは<strong>リーベイツだけ</strong>にする</td>
+    </tr>
+    <tr>
+      <td>経由してから時間がたった、日をまたいだ</td>
+      <td>経由したら<strong>その日のうちに</strong>、続けて支払う</td>
+    </tr>
+    <tr>
+      <td>同じお店で続けて2回買った</td>
+      <td>1回ごとに、リーベイツへ戻ってから進む</td>
+    </tr>
+    <tr>
+      <td>シークレットモードで買った</td>
+      <td>ふつうのモードを使う</td>
+    </tr>
+    <tr>
+      <td>広告ブロックやトラッキング防止が働いた</td>
+      <td>買うときだけ切る</td>
+    </tr>
+    <tr>
+      <td>注文のあとで内容や支払い方法を変えた</td>
+      <td>変えずにすむように、注文の前に確かめる</td>
+    </tr>
+    <tr>
+      <td>対象外の商品だった</td>
+      <td>買う前にストアのページの条件を見る</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="caution"><p><span class="point-ttl">注意</span>条件どおりに買っても、通信やブラウザの状態でポイントがつかないことがある、と公式も案内しています。<strong>ポイントがつかなくても納得できる買い物</strong>にしておきましょう。</p></div>
+
+<h3 id="safariを使っている人">Safariを使っている人</h3>
+
+<p>MacのSafariには「サイト越えトラッキングを防ぐ」という設定があり、オンのままだと経由の記録が残らないことがあります。リーベイツは、Safariの設定の「プライバシー」で<strong>チェックを外す</strong>よう案内しています。買い終わったら元に戻しておくと安心です。</p>
+
+<h3 id="つかなかったときは">つかなかったときは</h3>
+
+<ol>
+  <li>お店のページにある「<strong>獲得予定ポイント反映までの目安</strong>」の期間を待つ</li>
+  <li>過ぎても出なければ、リーベイツの<strong>ポイントの問い合わせフォーム</strong>から連絡する。期限は<strong>買い物から半年以内</strong>（もっと短いお店もあります）</li>
+  <li>注文番号のわかる<strong>注文確認メール</strong>は、ポイントがつくまで残しておく</li>
+</ol>
+
+<p>お店に直接ポイントのことを問い合わせるのは禁止されています。また、「<strong>調査不可ストア</strong>」と書かれたお店は、つかなくても調べてもらえません。</p>
+
+<h2 id="向いている人急がなくてよい人">向いている人・急がなくてよい人</h2>
+
+<p><strong>向いている人</strong></p>
+<ul>
+  <li>Apple、ユニクロ、GUなど、公式サイトで買うことが多い人</li>
+  <li>旅行やホテルを、公式サイトや予約サイトで取る人</li>
+  <li>楽天ポイントをふだんから使っている人</li>
+</ul>
+
+<p><strong>急がなくてよい人</strong></p>
+<ul>
+  <li>買い物のほとんどが楽天市場で済む人</li>
+  <li>お店のアプリのクーポンを使うことが多い人（アプリで買うと対象外になるお店があります。クーポンの割引と比べて、得なほうを選びましょう）</li>
+</ul>
+
+<h2 id="いまならappleの初売りで最大6">いまなら：Appleの初売りで最大6%</h2>
+
+<p>2027年1月2日〜5日の<strong>Appleの初売り</strong>は、リーベイツを経由すると対象製品が3%、<strong>1月1日 23:59までの事前エントリー</strong>で4.5%、楽天カードの分割払いも使うと最大6%になります。くわしい手順と対象外の製品は、次の記事にまとめています。</p>
+
+<ul>
+  <li><a href="/posts/2026/12/27/apple-hatsuuri-rebates/">Appleの初売り2027｜楽天リーベイツで最大6%還元にする手順（事前エントリーは1月1日まで）</a></li>
+</ul>
+
+<h2 id="まとめ公式サイトで買う前に1回だけ通る">まとめ：公式サイトで買う前に、1回だけ通る</h2>
+
+<ul>
+  <li>楽天リーベイツは、<strong>公式サイトの買い物に楽天ポイントを足せる</strong>サービス</li>
+  <li><strong>経由 → カートに入れる → その日のうちに支払う</strong>を、同じブラウザで続けるのがコツ</li>
+  <li>楽天市場にも同じ商品があるなら、SPUのポイントと比べて決める</li>
+  <li>買ったあとは「獲得予定ポイント」を確かめ、出なければ半年以内に問い合わせる</li>
+</ul>
+
+<p>ポイントがつくからといって、いらないものまで買うと損をします。<strong>もともと買うつもりのものを、買う前に1回通す</strong>。この使い方がいちばん得です。</p>
+
+<section class="offers">
+  <p class="pr-label"><span>広告・PR</span>このページには広告（アフィリエイトリンク）が含まれています。</p><h2>ポイントを1枚にまとめるなら楽天カード</h2><div class="offer"><span class="offer-free">年会費永年無料</span><a class="offer-banner" href="https://hb.afl.rakuten.co.jp/hsc/5b523b4b.1fefda17.5b5236cb.33694431/?link_type=pict&amp;ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJwaWN0IiwiY29sIjoxLCJjYXQiOiIxIiwiYmFuIjozNzM0MjcsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener"><span class="im" style="background:#ff23ea!important;"/></a><a class="btn" href="https://hb.afl.rakuten.co.jp/hsc/5b523b4b.1fefda17.5b5236cb.33694431/?link_type=pict&amp;ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJwaWN0IiwiY29sIjoxLCJjYXQiOiIxIiwiYmFuIjozNzM0MjcsImFtcCI6ZmFsc2V9" target="_blank" rel="sponsored noopener">楽天カードを公式サイトで見る</a><p class="offer-note">入会特典には条件があります。最新の内容は、リンク先の公式サイトで確認してください</p></div></section>
+
+<p class="note">参考（公式の情報）：<a href="https://www.rebates.jp/static/guide" target="_blank" rel="noopener">楽天リーベイツ ご利用ガイド</a>／<a href="https://www.rebates.jp/help/faq" target="_blank" rel="noopener">楽天リーベイツ よくある質問</a>／<a href="https://www.rebates.jp/static/rebates-ichiba-difference/" target="_blank" rel="noopener">楽天市場とリーベイツの違い</a>／<a href="https://www.rebates.jp/static/points-back" target="_blank" rel="noopener">楽天リーベイツ ポイントバックサポート制度</a>／<a href="https://www.rebates.jp/safari-alert" target="_blank" rel="noopener">楽天リーベイツ ブラウザの設定</a>／<a href="https://www.rebates.jp/apple-store" target="_blank" rel="noopener">楽天リーベイツ Apple公式サイトのポイントバック条件</a></p>
+
+<p class="note">※2026年12月27日に、公式サイトで確認した内容です。還元率・対象のお店・条件は変わることがあるので、買う前に公式ページで確かめてください。</p>
+
+  </div>
+
+  
+
+  <p class="share-x">
+  <a class="btn btn-x" href="https://x.com/intent/post?text=%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%BC%E3%83%99%E3%82%A4%E3%83%84%E3%81%A8%E3%81%AF%EF%BC%9F%E4%BD%BF%E3%81%84%E6%96%B9%E3%83%BB%E6%A5%BD%E5%A4%A9%E5%B8%82%E5%A0%B4%E3%81%A8%E3%81%AE%E9%81%95%E3%81%84%E3%83%BB%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%81%8C%E3%81%A4%E3%81%8B%E3%81%AA%E3%81%84%E5%8E%9F%E5%9B%A0%E3%82%92%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%81%A7%E8%A7%A3%E8%AA%AC&amp;url=https%3A%2F%2Fqsuke33.com%2Fposts%2F2026%2F12%2F27%2Frakuten-rebates%2F&amp;via=qsuke33" target="_blank" rel="noopener">𝕏 でシェアする</a>
+</p>
+
+  <div class="follow-x">
+  <p><strong>新しい記事や、制度が変わったときのお知らせ</strong>は、Xで投稿しています。</p>
+  <a class="btn" href="https://x.com/qsuke33" target="_blank" rel="noopener">𝕏 @qsuke33 をフォローする</a>
+</div>
+
+  
+<section class="related-posts">
+  <h2>あわせて読みたい</h2>
+  <ul class="post-list"><li class="post-card">
+    <a href="/posts/2026/12/27/apple-hatsuuri-rebates/"><span class="im" style="background:#ff2de4!important;"/><div class="card-text">
+        <h2>Appleの初売り2027｜楽天リーベイツで最大6%還元にする手順（事前エントリーは1月1日まで）</h2>
+        <p class="post-meta"><span><b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time> ・ 家計・節約</span></p>
+      </div>
+    </a>
+  </li><li class="post-card">
+    <a href="/posts/2026/12/22/nenmatsu-koteihi-minaoshi/"><span class="im" style="background:#ff0ff6!important;"/><div class="card-text">
+        <h2>固定費の見直しは年末年始に｜スマホ・電気・サブスクを1日で点検するチェックリスト【2026年】</h2>
+        <p class="post-meta"><span><time datetime="2026-12-22T20:00:00+09:00">2026年12月22日</time> ・ 家計・節約</span></p>
+      </div>
+    </a>
+  </li><li class="post-card">
+    <a href="/posts/2026/12/20/pc-denkidai/"><span class="im" style="background:#ff14f3!important;"/><div class="card-text">
+        <h2>パソコンの電気代はいくら？スマートプラグで実測したら1日約11円｜計算方法と節約のコツ</h2>
+        <p class="post-meta"><span><time datetime="2026-12-20T20:00:00+09:00">2026年12月20日</time> ・ 家計・節約</span></p>
+      </div>
+    </a>
+  </li></ul>
+
+</section>
+  <div class="blogmura">
+  <p class="blogmura-lead">参考になったら、応援クリックしてもらえるとうれしいです</p>
+  <a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener"><span class="im" style="background:#ff19f0!important;width:88px;height:31px;display:inline-block"/></a>
+  <span class="blogmura-text"><a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener">人気ブログランキング</a></span>
+</div>
+
+</article>
+
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="disclosure">
+  Amazonのアソシエイトとして、年収400万で4000万貯めた人のお金ツールは適格販売により収入を得ています。<br/>
+  当サイトは楽天アフィリエイト・A8.netなどのアフィリエイトプログラムに参加しています。
+</p>
+
+      <nav class="footer-nav">
+        <a href="/profile/">プロフィール</a>
+        <a href="/privacy/">プライバシーポリシー</a>
+        <a href="/contact/">お問い合わせ</a>
+        <a href="https://x.com/qsuke33" target="_blank" rel="noopener me">𝕏 @qsuke33</a>
+      </nav>
+      <p class="copyright">© 2026 qsuke33</p>
+    </div>
+  </footer>
+  <!-- Cloudflare Web Analytics（Cookieを使わないアクセス解析） -->
+  
+</div>
+</div></div></foreignObject></svg><svg x="400" y="0" width="390.0" height="980" viewBox="0 0 390 980"><foreignObject x="0" y="0" width="390" height="980"><div xmlns="http://www.w3.org/1999/xhtml" style="height:980px;overflow:hidden;background:#fafaf7"><div style="margin-top:-980px"><div xmlns="http://www.w3.org/1999/xhtml" class="bd">
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-title" href="/">年収400万で4000万貯めた人のお金ツール</a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="/tools/"><svg xmlns="http://www.w3.org/2000/svg" class="nav-ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2"/><rect x="8" y="6" width="8" height="4" rx="1"/><path d="M8.5 14h.01M12 14h.01M15.5 14h.01M8.5 17.5h.01M12 17.5h.01M15.5 17.5h.01"/></svg><span>計算ツール</span></a>
+        <a href="/money/" class="on" aria-current="true"><svg xmlns="http://www.w3.org/2000/svg" class="nav-ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M8.5 7.5 12 12l3.5-4.5M12 12v5.5M9 12.5h6M9 15h6"/></svg><span>お金の記事</span></a>
+        <a href="/reviews/"><svg xmlns="http://www.w3.org/2000/svg" class="nav-ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg><span>買ってよかったもの</span></a>
+        <a href="/profile/"><svg xmlns="http://www.w3.org/2000/svg" class="nav-ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c.8-4 3.8-6 7.5-6s6.7 2 7.5 6"/></svg><span>プロフィール</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article class="post">
+  <p class="pr-label"><span>PR</span>本記事は広告（アフィリエイトリンク）を含みます</p>
+
+
+  <h1 class="post-title">楽天リーベイツとは？使い方・楽天市場との違い・ポイントがつかない原因を公式情報で解説</h1>
+  <p class="post-meta">
+    <b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time><a class="tag" href="/money/kakei/">家計・節約</a>
+  </p>
+  <p class="byline">書いた人：<a href="/profile/" rel="author">qsuke33</a><span class="byline-note">（年収400万円台の会社員。インデックス投資で資産約4,000万円）</span></p>
+  <span class="im" style="background:#ff1eed!important;"/>
+
+  
+
+  
+
+  <div class="post-body">
+    <p><strong>「Appleやユニクロは公式サイトで買いたい。でも楽天ポイントもほしい」と思ったことはありませんか？</strong></p>
+
+<p>それができるのが<strong>楽天リーベイツ</strong>です。いつもの公式サイトで買う前に、リーベイツのページを<strong>1回通るだけ</strong>で、買い物の金額に応じた楽天ポイントがつきます。</p>
+
+<p>ただし、通り方をまちがえるとポイントがつきません。この記事では、使い方と、<strong>ポイントがつかなくなる原因</strong>を、公式のよくある質問をもとにまとめます。</p>
+
+<div class="summary">
+  <p class="summary-ttl">この記事のポイント</p>
+
+  <ul>
+    <li>楽天リーベイツは、<strong>お店の公式サイトの買い物に楽天ポイントがつく</strong>サービス。楽天IDでログインすれば使える</li>
+    <li>ポイントは<strong>税抜の金額×ストアごとの率</strong>。率は日によって変わる</li>
+    <li>楽天市場の<strong>SPUやお買い物マラソンの対象にはならない</strong></li>
+    <li>つかない原因で多いのは、<strong>アプリで買う・先にカートへ入れておく・途中でほかのサイトを通る・日をまたぐ</strong>の4つ</li>
+    <li>初めての人は、30日以内に税抜3,000円以上の買い物をすると<strong>最大500ポイント</strong>の特典がある</li>
+  </ul>
+</div>
+
+<section class="offers">
+  <p class="pr-label"><span>広告・PR</span>このページには広告（アフィリエイトリンク）が含まれています。</p><h2>楽天ポイントを貯めるなら、まず楽天カード</h2><div class="offer"><span class="offer-free">年会費永年無料</span><a class="offer-banner" href="https://hb.afl.rakuten.co.jp/hsc/5b523b4b.1fefda17.5b5236cb.33694431/?link_type=pict&amp;ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJwaWN0IiwiY29sIjoxLCJjYXQiOiIxIiwiYmFuIjozNzM0MjcsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener"><span class="im" style="background:#ff23ea!important;"/></a><a class="btn" href="https://hb.afl.rakuten.co.jp/hsc/5b523b4b.1fefda17.5b5236cb.33694431/?link_type=pict&amp;ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJwaWN0IiwiY29sIjoxLCJjYXQiOiIxIiwiYmFuIjozNzM0MjcsImFtcCI6ZmFsc2V9" target="_blank" rel="sponsored noopener">楽天カードを公式サイトで見る</a><p class="offer-note">入会特典には条件があります。最新の内容は、リンク先の公式サイトで確認してください</p></div></section>
+
+<h2 id="楽天リーベイツの仕組み">楽天リーベイツの仕組み</h2>
+
+<p><span class="im" style="background:#ff28e7!important;"/></p>
+
+<p>リーベイツは、楽天グループが運営する<strong>ポイントサイト</strong>です。リーベイツを通ってお店で買うと、お店からリーベイツへ紹介料（成果報酬）が払われます。その一部が、楽天ポイントとして買った人に戻ります。</p>
+
+<p>買うのは、いつもの<strong>お店の公式サイト</strong>です。商品の値段、送料、保証は、公式サイトで直接買うときのままです。お店が自分のポイントをつけている場合は、それも両方もらえます。</p>
+
+<h2 id="使い方は3ステップ">使い方は3ステップ</h2>
+
+<ol>
+  <li><strong>楽天IDでログインする</strong>：<a href="https://www.rebates.jp/">楽天リーベイツ</a>のサイトかアプリを開き、楽天IDでログインします。初めてログインすると、リーベイツのアカウントができます</li>
+  <li><strong>お店のページで条件を見て「ストアにすすむ」を押す</strong>：率と「ポイントバック対象条件」を確かめてから進みます</li>
+  <li><strong>進んだ先で、そのまま支払いまで終える</strong>：商品はここでカートに入れます</li>
+</ol>
+
+<p>あとは待つだけです。対象の買い物は、マイアカウントの「<strong>獲得予定ポイント</strong>」に出ます。</p>
+
+<h2 id="ポイントはいくらいつもらえる">ポイントはいくら・いつもらえる？</h2>
+
+<p>計算は「<strong>ポイントの対象になる金額 × ストアの率</strong>」です。消費税、送料、クーポンやポイントで払った分は、対象から外れることがあります。</p>
+
+<div class="point"><p><span class="point-ttl">たとえば</span>率が2%のお店で、税込5,500円（税抜5,000円）の商品を送料500円で買うと、対象は税抜の5,000円。もらえるのは<strong>100ポイント</strong>です。</p></div>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>ふつうのポイントバック</th>
+      <th>キャンペーンの特典</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>種類</td>
+      <td><strong>通常ポイント</strong></td>
+      <td><strong>期間限定ポイント</strong></td>
+    </tr>
+    <tr>
+      <td>もらえる時期</td>
+      <td>「獲得予定ポイント」に出た月の翌々月15日ごろ</td>
+      <td>原則、買った日の翌々月（キャンペーンごとに違う）</td>
+    </tr>
+    <tr>
+      <td>使える期間</td>
+      <td>約1年（新しくもらうと延びる）</td>
+      <td>原則180日間</td>
+    </tr>
+  </tbody>
+</table>
+
+<ul>
+  <li>「獲得予定ポイント」に出るまでの日数はお店ごとに違います。たとえばApple公式サイトは<strong>約1か月</strong>、旅行やホテルは<strong>利用したあと</strong>です</li>
+  <li>特典も合わせた合計は、税抜の金額の<strong>20%が上限</strong>です</li>
+  <li>楽天カードで払うと、カードのポイントはこれとは別につきます</li>
+</ul>
+
+<h3 id="初めての人の特典最大500ポイント">初めての人の特典：最大500ポイント</h3>
+
+<p>リーベイツのアカウントを作ってから<strong>30日以内</strong>に、<strong>1回の注文で3,000円以上</strong>（税抜・送料別）の買い物をすると、最大500ポイント（期間限定）がもらえます。1,000円の買い物を3回しても対象になりません。アカウントは、買いたいものが決まってから作るのがおすすめです。</p>
+
+<h2 id="楽天市場との違い">楽天市場との違い</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>楽天リーベイツ</th>
+      <th>楽天市場</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>買う場所</td>
+      <td>お店の公式サイト</td>
+      <td>楽天市場の中のショップ</td>
+    </tr>
+    <tr>
+      <td>ポイントの率</td>
+      <td>お店ごと・日ごとに変わる</td>
+      <td>1%（1倍）＋SPUなど</td>
+    </tr>
+    <tr>
+      <td>ポイントがつく時期</td>
+      <td>早くて買った月の<strong>翌々月</strong></td>
+      <td>通常分は<strong>翌日に反映</strong></td>
+    </tr>
+    <tr>
+      <td>SPU</td>
+      <td><strong>対象外</strong></td>
+      <td>対象</td>
+    </tr>
+    <tr>
+      <td>お買い物マラソン</td>
+      <td><strong>対象外</strong></td>
+      <td>対象</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>同じ商品が楽天市場にもあるなら、両方の値段とポイントを比べる</strong>のが確実です。SPUの倍率が高い人は、楽天市場のほうが得なことがあります。私はSPUが普段9倍なので、日用品や家電は楽天市場が中心です。くわしい組み方は「<a href="/posts/2026/11/28/rakuten-keizaiken/">資産4,000万円の会社員の楽天経済圏</a>」にまとめています。</p>
+
+<p>リーベイツが向いているのは、<strong>楽天市場に公式の店がないブランド</strong>や、<strong>公式サイトだけのセールや限定品</strong>を買うときです。</p>
+
+<h2 id="tsukanai">ポイントがつかない原因と対策</h2>
+
+<p>リーベイツは、ブラウザに残る<strong>Cookie（クッキー）</strong>などの記録で「経由した買い物か」を見分けています。記録が途切れると、ポイントはつきません。</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>原因</th>
+      <th>対策</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>お店のアプリで買った</td>
+      <td>「ストア公式アプリ利用：対象」と書かれたお店のほかは、<strong>ブラウザ</strong>で買う</td>
+    </tr>
+    <tr>
+      <td>先にカートへ入れておいた</td>
+      <td>経由した<strong>あと</strong>でカートに入れる</td>
+    </tr>
+    <tr>
+      <td>ほかのポイントサイト・比較サイト・クーポンサイトも通った</td>
+      <td>最後に通るのは<strong>リーベイツだけ</strong>にする</td>
+    </tr>
+    <tr>
+      <td>経由してから時間がたった、日をまたいだ</td>
+      <td>経由したら<strong>その日のうちに</strong>、続けて支払う</td>
+    </tr>
+    <tr>
+      <td>同じお店で続けて2回買った</td>
+      <td>1回ごとに、リーベイツへ戻ってから進む</td>
+    </tr>
+    <tr>
+      <td>シークレットモードで買った</td>
+      <td>ふつうのモードを使う</td>
+    </tr>
+    <tr>
+      <td>広告ブロックやトラッキング防止が働いた</td>
+      <td>買うときだけ切る</td>
+    </tr>
+    <tr>
+      <td>注文のあとで内容や支払い方法を変えた</td>
+      <td>変えずにすむように、注文の前に確かめる</td>
+    </tr>
+    <tr>
+      <td>対象外の商品だった</td>
+      <td>買う前にストアのページの条件を見る</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="caution"><p><span class="point-ttl">注意</span>条件どおりに買っても、通信やブラウザの状態でポイントがつかないことがある、と公式も案内しています。<strong>ポイントがつかなくても納得できる買い物</strong>にしておきましょう。</p></div>
+
+<h3 id="safariを使っている人">Safariを使っている人</h3>
+
+<p>MacのSafariには「サイト越えトラッキングを防ぐ」という設定があり、オンのままだと経由の記録が残らないことがあります。リーベイツは、Safariの設定の「プライバシー」で<strong>チェックを外す</strong>よう案内しています。買い終わったら元に戻しておくと安心です。</p>
+
+<h3 id="つかなかったときは">つかなかったときは</h3>
+
+<ol>
+  <li>お店のページにある「<strong>獲得予定ポイント反映までの目安</strong>」の期間を待つ</li>
+  <li>過ぎても出なければ、リーベイツの<strong>ポイントの問い合わせフォーム</strong>から連絡する。期限は<strong>買い物から半年以内</strong>（もっと短いお店もあります）</li>
+  <li>注文番号のわかる<strong>注文確認メール</strong>は、ポイントがつくまで残しておく</li>
+</ol>
+
+<p>お店に直接ポイントのことを問い合わせるのは禁止されています。また、「<strong>調査不可ストア</strong>」と書かれたお店は、つかなくても調べてもらえません。</p>
+
+<h2 id="向いている人急がなくてよい人">向いている人・急がなくてよい人</h2>
+
+<p><strong>向いている人</strong></p>
+<ul>
+  <li>Apple、ユニクロ、GUなど、公式サイトで買うことが多い人</li>
+  <li>旅行やホテルを、公式サイトや予約サイトで取る人</li>
+  <li>楽天ポイントをふだんから使っている人</li>
+</ul>
+
+<p><strong>急がなくてよい人</strong></p>
+<ul>
+  <li>買い物のほとんどが楽天市場で済む人</li>
+  <li>お店のアプリのクーポンを使うことが多い人（アプリで買うと対象外になるお店があります。クーポンの割引と比べて、得なほうを選びましょう）</li>
+</ul>
+
+<h2 id="いまならappleの初売りで最大6">いまなら：Appleの初売りで最大6%</h2>
+
+<p>2027年1月2日〜5日の<strong>Appleの初売り</strong>は、リーベイツを経由すると対象製品が3%、<strong>1月1日 23:59までの事前エントリー</strong>で4.5%、楽天カードの分割払いも使うと最大6%になります。くわしい手順と対象外の製品は、次の記事にまとめています。</p>
+
+<ul>
+  <li><a href="/posts/2026/12/27/apple-hatsuuri-rebates/">Appleの初売り2027｜楽天リーベイツで最大6%還元にする手順（事前エントリーは1月1日まで）</a></li>
+</ul>
+
+<h2 id="まとめ公式サイトで買う前に1回だけ通る">まとめ：公式サイトで買う前に、1回だけ通る</h2>
+
+<ul>
+  <li>楽天リーベイツは、<strong>公式サイトの買い物に楽天ポイントを足せる</strong>サービス</li>
+  <li><strong>経由 → カートに入れる → その日のうちに支払う</strong>を、同じブラウザで続けるのがコツ</li>
+  <li>楽天市場にも同じ商品があるなら、SPUのポイントと比べて決める</li>
+  <li>買ったあとは「獲得予定ポイント」を確かめ、出なければ半年以内に問い合わせる</li>
+</ul>
+
+<p>ポイントがつくからといって、いらないものまで買うと損をします。<strong>もともと買うつもりのものを、買う前に1回通す</strong>。この使い方がいちばん得です。</p>
+
+<section class="offers">
+  <p class="pr-label"><span>広告・PR</span>このページには広告（アフィリエイトリンク）が含まれています。</p><h2>ポイントを1枚にまとめるなら楽天カード</h2><div class="offer"><span class="offer-free">年会費永年無料</span><a class="offer-banner" href="https://hb.afl.rakuten.co.jp/hsc/5b523b4b.1fefda17.5b5236cb.33694431/?link_type=pict&amp;ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJwaWN0IiwiY29sIjoxLCJjYXQiOiIxIiwiYmFuIjozNzM0MjcsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener"><span class="im" style="background:#ff23ea!important;"/></a><a class="btn" href="https://hb.afl.rakuten.co.jp/hsc/5b523b4b.1fefda17.5b5236cb.33694431/?link_type=pict&amp;ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJwaWN0IiwiY29sIjoxLCJjYXQiOiIxIiwiYmFuIjozNzM0MjcsImFtcCI6ZmFsc2V9" target="_blank" rel="sponsored noopener">楽天カードを公式サイトで見る</a><p class="offer-note">入会特典には条件があります。最新の内容は、リンク先の公式サイトで確認してください</p></div></section>
+
+<p class="note">参考（公式の情報）：<a href="https://www.rebates.jp/static/guide" target="_blank" rel="noopener">楽天リーベイツ ご利用ガイド</a>／<a href="https://www.rebates.jp/help/faq" target="_blank" rel="noopener">楽天リーベイツ よくある質問</a>／<a href="https://www.rebates.jp/static/rebates-ichiba-difference/" target="_blank" rel="noopener">楽天市場とリーベイツの違い</a>／<a href="https://www.rebates.jp/static/points-back" target="_blank" rel="noopener">楽天リーベイツ ポイントバックサポート制度</a>／<a href="https://www.rebates.jp/safari-alert" target="_blank" rel="noopener">楽天リーベイツ ブラウザの設定</a>／<a href="https://www.rebates.jp/apple-store" target="_blank" rel="noopener">楽天リーベイツ Apple公式サイトのポイントバック条件</a></p>
+
+<p class="note">※2026年12月27日に、公式サイトで確認した内容です。還元率・対象のお店・条件は変わることがあるので、買う前に公式ページで確かめてください。</p>
+
+  </div>
+
+  
+
+  <p class="share-x">
+  <a class="btn btn-x" href="https://x.com/intent/post?text=%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%BC%E3%83%99%E3%82%A4%E3%83%84%E3%81%A8%E3%81%AF%EF%BC%9F%E4%BD%BF%E3%81%84%E6%96%B9%E3%83%BB%E6%A5%BD%E5%A4%A9%E5%B8%82%E5%A0%B4%E3%81%A8%E3%81%AE%E9%81%95%E3%81%84%E3%83%BB%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%81%8C%E3%81%A4%E3%81%8B%E3%81%AA%E3%81%84%E5%8E%9F%E5%9B%A0%E3%82%92%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%81%A7%E8%A7%A3%E8%AA%AC&amp;url=https%3A%2F%2Fqsuke33.com%2Fposts%2F2026%2F12%2F27%2Frakuten-rebates%2F&amp;via=qsuke33" target="_blank" rel="noopener">𝕏 でシェアする</a>
+</p>
+
+  <div class="follow-x">
+  <p><strong>新しい記事や、制度が変わったときのお知らせ</strong>は、Xで投稿しています。</p>
+  <a class="btn" href="https://x.com/qsuke33" target="_blank" rel="noopener">𝕏 @qsuke33 をフォローする</a>
+</div>
+
+  
+<section class="related-posts">
+  <h2>あわせて読みたい</h2>
+  <ul class="post-list"><li class="post-card">
+    <a href="/posts/2026/12/27/apple-hatsuuri-rebates/"><span class="im" style="background:#ff2de4!important;"/><div class="card-text">
+        <h2>Appleの初売り2027｜楽天リーベイツで最大6%還元にする手順（事前エントリーは1月1日まで）</h2>
+        <p class="post-meta"><span><b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time> ・ 家計・節約</span></p>
+      </div>
+    </a>
+  </li><li class="post-card">
+    <a href="/posts/2026/12/22/nenmatsu-koteihi-minaoshi/"><span class="im" style="background:#ff0ff6!important;"/><div class="card-text">
+        <h2>固定費の見直しは年末年始に｜スマホ・電気・サブスクを1日で点検するチェックリスト【2026年】</h2>
+        <p class="post-meta"><span><time datetime="2026-12-22T20:00:00+09:00">2026年12月22日</time> ・ 家計・節約</span></p>
+      </div>
+    </a>
+  </li><li class="post-card">
+    <a href="/posts/2026/12/20/pc-denkidai/"><span class="im" style="background:#ff14f3!important;"/><div class="card-text">
+        <h2>パソコンの電気代はいくら？スマートプラグで実測したら1日約11円｜計算方法と節約のコツ</h2>
+        <p class="post-meta"><span><time datetime="2026-12-20T20:00:00+09:00">2026年12月20日</time> ・ 家計・節約</span></p>
+      </div>
+    </a>
+  </li></ul>
+
+</section>
+  <div class="blogmura">
+  <p class="blogmura-lead">参考になったら、応援クリックしてもらえるとうれしいです</p>
+  <a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener"><span class="im" style="background:#ff19f0!important;width:88px;height:31px;display:inline-block"/></a>
+  <span class="blogmura-text"><a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener">人気ブログランキング</a></span>
+</div>
+
+</article>
+
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="disclosure">
+  Amazonのアソシエイトとして、年収400万で4000万貯めた人のお金ツールは適格販売により収入を得ています。<br/>
+  当サイトは楽天アフィリエイト・A8.netなどのアフィリエイトプログラムに参加しています。
+</p>
+
+      <nav class="footer-nav">
+        <a href="/profile/">プロフィール</a>
+        <a href="/privacy/">プライバシーポリシー</a>
+        <a href="/contact/">お問い合わせ</a>
+        <a href="https://x.com/qsuke33" target="_blank" rel="noopener me">𝕏 @qsuke33</a>
+      </nav>
+      <p class="copyright">© 2026 qsuke33</p>
+    </div>
+  </footer>
+  <!-- Cloudflare Web Analytics（Cookieを使わないアクセス解析） -->
+  
+</div>
+</div></div></foreignObject></svg><svg x="800" y="0" width="390.0" height="980" viewBox="0 0 390 980"><foreignObject x="0" y="0" width="390" height="980"><div xmlns="http://www.w3.org/1999/xhtml" style="height:980px;overflow:hidden;background:#fafaf7"><div style="margin-top:-1960px"><div xmlns="http://www.w3.org/1999/xhtml" class="bd">
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-title" href="/">年収400万で4000万貯めた人のお金ツール</a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="/tools/"><svg xmlns="http://www.w3.org/2000/svg" class="nav-ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2"/><rect x="8" y="6" width="8" height="4" rx="1"/><path d="M8.5 14h.01M12 14h.01M15.5 14h.01M8.5 17.5h.01M12 17.5h.01M15.5 17.5h.01"/></svg><span>計算ツール</span></a>
+        <a href="/money/" class="on" aria-current="true"><svg xmlns="http://www.w3.org/2000/svg" class="nav-ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M8.5 7.5 12 12l3.5-4.5M12 12v5.5M9 12.5h6M9 15h6"/></svg><span>お金の記事</span></a>
+        <a href="/reviews/"><svg xmlns="http://www.w3.org/2000/svg" class="nav-ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg><span>買ってよかったもの</span></a>
+        <a href="/profile/"><svg xmlns="http://www.w3.org/2000/svg" class="nav-ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c.8-4 3.8-6 7.5-6s6.7 2 7.5 6"/></svg><span>プロフィール</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article class="post">
+  <p class="pr-label"><span>PR</span>本記事は広告（アフィリエイトリンク）を含みます</p>
+
+
+  <h1 class="post-title">楽天リーベイツとは？使い方・楽天市場との違い・ポイントがつかない原因を公式情報で解説</h1>
+  <p class="post-meta">
+    <b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time><a class="tag" href="/money/kakei/">家計・節約</a>
+  </p>
+  <p class="byline">書いた人：<a href="/profile/" rel="author">qsuke33</a><span class="byline-note">（年収400万円台の会社員。インデックス投資で資産約4,000万円）</span></p>
+  <span class="im" style="background:#ff1eed!important;"/>
+
+  
+
+  
+
+  <div class="post-body">
+    <p><strong>「Appleやユニクロは公式サイトで買いたい。でも楽天ポイントもほしい」と思ったことはありませんか？</strong></p>
+
+<p>それができるのが<strong>楽天リーベイツ</strong>です。いつもの公式サイトで買う前に、リーベイツのページを<strong>1回通るだけ</strong>で、買い物の金額に応じた楽天ポイントがつきます。</p>
+
+<p>ただし、通り方をまちがえるとポイントがつきません。この記事では、使い方と、<strong>ポイントがつかなくなる原因</strong>を、公式のよくある質問をもとにまとめます。</p>
+
+<div class="summary">
+  <p class="summary-ttl">この記事のポイント</p>
+
+  <ul>
+    <li>楽天リーベイツは、<strong>お店の公式サイトの買い物に楽天ポイントがつく</strong>サービス。楽天IDでログインすれば使える</li>
+    <li>ポイントは<strong>税抜の金額×ストアごとの率</strong>。率は日によって変わる</li>
+    <li>楽天市場の<strong>SPUやお買い物マラソンの対象にはならない</strong></li>
+    <li>つかない原因で多いのは、<strong>アプリで買う・先にカートへ入れておく・途中でほかのサイトを通る・日をまたぐ</strong>の4つ</li>
+    <li>初めての人は、30日以内に税抜3,000円以上の買い物をすると<strong>最大500ポイント</strong>の特典がある</li>
+  </ul>
+</div>
+
+<section class="offers">
+  <p class="pr-label"><span>広告・PR</span>このページには広告（アフィリエイトリンク）が含まれています。</p><h2>楽天ポイントを貯めるなら、まず楽天カード</h2><div class="offer"><span class="offer-free">年会費永年無料</span><a class="offer-banner" href="https://hb.afl.rakuten.co.jp/hsc/5b523b4b.1fefda17.5b5236cb.33694431/?link_type=pict&amp;ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJwaWN0IiwiY29sIjoxLCJjYXQiOiIxIiwiYmFuIjozNzM0MjcsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener"><span class="im" style="background:#ff23ea!important;"/></a><a class="btn" href="https://hb.afl.rakuten.co.jp/hsc/5b523b4b.1fefda17.5b5236cb.33694431/?link_type=pict&amp;ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJwaWN0IiwiY29sIjoxLCJjYXQiOiIxIiwiYmFuIjozNzM0MjcsImFtcCI6ZmFsc2V9" target="_blank" rel="sponsored noopener">楽天カードを公式サイトで見る</a><p class="offer-note">入会特典には条件があります。最新の内容は、リンク先の公式サイトで確認してください</p></div></section>
+
+<h2 id="楽天リーベイツの仕組み">楽天リーベイツの仕組み</h2>
+
+<p><span class="im" style="background:#ff28e7!important;"/></p>
+
+<p>リーベイツは、楽天グループが運営する<strong>ポイントサイト</strong>です。リーベイツを通ってお店で買うと、お店からリーベイツへ紹介料（成果報酬）が払われます。その一部が、楽天ポイントとして買った人に戻ります。</p>
+
+<p>買うのは、いつもの<strong>お店の公式サイト</strong>です。商品の値段、送料、保証は、公式サイトで直接買うときのままです。お店が自分のポイントをつけている場合は、それも両方もらえます。</p>
+
+<h2 id="使い方は3ステップ">使い方は3ステップ</h2>
+
+<ol>
+  <li><strong>楽天IDでログインする</strong>：<a href="https://www.rebates.jp/">楽天リーベイツ</a>のサイトかアプリを開き、楽天IDでログインします。初めてログインすると、リーベイツのアカウントができます</li>
+  <li><strong>お店のページで条件を見て「ストアにすすむ」を押す</strong>：率と「ポイントバック対象条件」を確かめてから進みます</li>
+  <li><strong>進んだ先で、そのまま支払いまで終える</strong>：商品はここでカートに入れます</li>
+</ol>
+
+<p>あとは待つだけです。対象の買い物は、マイアカウントの「<strong>獲得予定ポイント</strong>」に出ます。</p>
+
+<h2 id="ポイントはいくらいつもらえる">ポイントはいくら・いつもらえる？</h2>
+
+<p>計算は「<strong>ポイントの対象になる金額 × ストアの率</strong>」です。消費税、送料、クーポンやポイントで払った分は、対象から外れることがあります。</p>
+
+<div class="point"><p><span class="point-ttl">たとえば</span>率が2%のお店で、税込5,500円（税抜5,000円）の商品を送料500円で買うと、対象は税抜の5,000円。もらえるのは<strong>100ポイント</strong>です。</p></div>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>ふつうのポイントバック</th>
+      <th>キャンペーンの特典</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>種類</td>
+      <td><strong>通常ポイント</strong></td>
+      <td><strong>期間限定ポイント</strong></td>
+    </tr>
+    <tr>
+      <td>もらえる時期</td>
+      <td>「獲得予定ポイント」に出た月の翌々月15日ごろ</td>
+      <td>原則、買った日の翌々月（キャンペーンごとに違う）</td>
+    </tr>
+    <tr>
+      <td>使える期間</td>
+      <td>約1年（新しくもらうと延びる）</td>
+      <td>原則180日間</td>
+    </tr>
+  </tbody>
+</table>
+
+<ul>
+  <li>「獲得予定ポイント」に出るまでの日数はお店ごとに違います。たとえばApple公式サイトは<strong>約1か月</strong>、旅行やホテルは<strong>利用したあと</strong>です</li>
+  <li>特典も合わせた合計は、税抜の金額の<strong>20%が上限</strong>です</li>
+  <li>楽天カードで払うと、カードのポイントはこれとは別につきます</li>
+</ul>
+
+<h3 id="初めての人の特典最大500ポイント">初めての人の特典：最大500ポイント</h3>
+
+<p>リーベイツのアカウントを作ってから<strong>30日以内</strong>に、<strong>1回の注文で3,000円以上</strong>（税抜・送料別）の買い物をすると、最大500ポイント（期間限定）がもらえます。1,000円の買い物を3回しても対象になりません。アカウントは、買いたいものが決まってから作るのがおすすめです。</p>
+
+<h2 id="楽天市場との違い">楽天市場との違い</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>楽天リーベイツ</th>
+      <th>楽天市場</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>買う場所</td>
+      <td>お店の公式サイト</td>
+      <td>楽天市場の中のショップ</td>
+    </tr>
+    <tr>
+      <td>ポイントの率</td>
+      <td>お店ごと・日ごとに変わる</td>
+      <td>1%（1倍）＋SPUなど</td>
+    </tr>
+    <tr>
+      <td>ポイントがつく時期</td>
+      <td>早くて買った月の<strong>翌々月</strong></td>
+      <td>通常分は<strong>翌日に反映</strong></td>
+    </tr>
+    <tr>
+      <td>SPU</td>
+      <td><strong>対象外</strong></td>
+      <td>対象</td>
+    </tr>
+    <tr>
+      <td>お買い物マラソン</td>
+      <td><strong>対象外</strong></td>
+      <td>対象</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>同じ商品が楽天市場にもあるなら、両方の値段とポイントを比べる</strong>のが確実です。SPUの倍率が高い人は、楽天市場のほうが得なことがあります。私はSPUが普段9倍なので、日用品や家電は楽天市場が中心です。くわしい組み方は「<a href="/posts/2026/11/28/rakuten-keizaiken/">資産4,000万円の会社員の楽天経済圏</a>」にまとめています。</p>
+
+<p>リーベイツが向いているのは、<strong>楽天市場に公式の店がないブランド</strong>や、<strong>公式サイトだけのセールや限定品</strong>を買うときです。</p>
+
+<h2 id="tsukanai">ポイントがつかない原因と対策</h2>
+
+<p>リーベイツは、ブラウザに残る<strong>Cookie（クッキー）</strong>などの記録で「経由した買い物か」を見分けています。記録が途切れると、ポイントはつきません。</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>原因</th>
+      <th>対策</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>お店のアプリで買った</td>
+      <td>「ストア公式アプリ利用：対象」と書かれたお店のほかは、<strong>ブラウザ</strong>で買う</td>
+    </tr>
+    <tr>
+      <td>先にカートへ入れておいた</td>
+      <td>経由した<strong>あと</strong>でカートに入れる</td>
+    </tr>
+    <tr>
+      <td>ほかのポイントサイト・比較サイト・クーポンサイトも通った</td>
+      <td>最後に通るのは<strong>リーベイツだけ</strong>にする</td>
+    </tr>
+    <tr>
+      <td>経由してから時間がたった、日をまたいだ</td>
+      <td>経由したら<strong>その日のうちに</strong>、続けて支払う</td>
+    </tr>
+    <tr>
+      <td>同じお店で続けて2回買った</td>
+      <td>1回ごとに、リーベイツへ戻ってから進む</td>
+    </tr>
+    <tr>
+      <td>シークレットモードで買った</td>
+      <td>ふつうのモードを使う</td>
+    </tr>
+    <tr>
+      <td>広告ブロックやトラッキング防止が働いた</td>
+      <td>買うときだけ切る</td>
+    </tr>
+    <tr>
+      <td>注文のあとで内容や支払い方法を変えた</td>
+      <td>変えずにすむように、注文の前に確かめる</td>
+    </tr>
+    <tr>
+      <td>対象外の商品だった</td>
+      <td>買う前にストアのページの条件を見る</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="caution"><p><span class="point-ttl">注意</span>条件どおりに買っても、通信やブラウザの状態でポイントがつかないことがある、と公式も案内しています。<strong>ポイントがつかなくても納得できる買い物</strong>にしておきましょう。</p></div>
+
+<h3 id="safariを使っている人">Safariを使っている人</h3>
+
+<p>MacのSafariには「サイト越えトラッキングを防ぐ」という設定があり、オンのままだと経由の記録が残らないことがあります。リーベイツは、Safariの設定の「プライバシー」で<strong>チェックを外す</strong>よう案内しています。買い終わったら元に戻しておくと安心です。</p>
+
+<h3 id="つかなかったときは">つかなかったときは</h3>
+
+<ol>
+  <li>お店のページにある「<strong>獲得予定ポイント反映までの目安</strong>」の期間を待つ</li>
+  <li>過ぎても出なければ、リーベイツの<strong>ポイントの問い合わせフォーム</strong>から連絡する。期限は<strong>買い物から半年以内</strong>（もっと短いお店もあります）</li>
+  <li>注文番号のわかる<strong>注文確認メール</strong>は、ポイントがつくまで残しておく</li>
+</ol>
+
+<p>お店に直接ポイントのことを問い合わせるのは禁止されています。また、「<strong>調査不可ストア</strong>」と書かれたお店は、つかなくても調べてもらえません。</p>
+
+<h2 id="向いている人急がなくてよい人">向いている人・急がなくてよい人</h2>
+
+<p><strong>向いている人</strong></p>
+<ul>
+  <li>Apple、ユニクロ、GUなど、公式サイトで買うことが多い人</li>
+  <li>旅行やホテルを、公式サイトや予約サイトで取る人</li>
+  <li>楽天ポイントをふだんから使っている人</li>
+</ul>
+
+<p><strong>急がなくてよい人</strong></p>
+<ul>
+  <li>買い物のほとんどが楽天市場で済む人</li>
+  <li>お店のアプリのクーポンを使うことが多い人（アプリで買うと対象外になるお店があります。クーポンの割引と比べて、得なほうを選びましょう）</li>
+</ul>
+
+<h2 id="いまならappleの初売りで最大6">いまなら：Appleの初売りで最大6%</h2>
+
+<p>2027年1月2日〜5日の<strong>Appleの初売り</strong>は、リーベイツを経由すると対象製品が3%、<strong>1月1日 23:59までの事前エントリー</strong>で4.5%、楽天カードの分割払いも使うと最大6%になります。くわしい手順と対象外の製品は、次の記事にまとめています。</p>
+
+<ul>
+  <li><a href="/posts/2026/12/27/apple-hatsuuri-rebates/">Appleの初売り2027｜楽天リーベイツで最大6%還元にする手順（事前エントリーは1月1日まで）</a></li>
+</ul>
+
+<h2 id="まとめ公式サイトで買う前に1回だけ通る">まとめ：公式サイトで買う前に、1回だけ通る</h2>
+
+<ul>
+  <li>楽天リーベイツは、<strong>公式サイトの買い物に楽天ポイントを足せる</strong>サービス</li>
+  <li><strong>経由 → カートに入れる → その日のうちに支払う</strong>を、同じブラウザで続けるのがコツ</li>
+  <li>楽天市場にも同じ商品があるなら、SPUのポイントと比べて決める</li>
+  <li>買ったあとは「獲得予定ポイント」を確かめ、出なければ半年以内に問い合わせる</li>
+</ul>
+
+<p>ポイントがつくからといって、いらないものまで買うと損をします。<strong>もともと買うつもりのものを、買う前に1回通す</strong>。この使い方がいちばん得です。</p>
+
+<section class="offers">
+  <p class="pr-label"><span>広告・PR</span>このページには広告（アフィリエイトリンク）が含まれています。</p><h2>ポイントを1枚にまとめるなら楽天カード</h2><div class="offer"><span class="offer-free">年会費永年無料</span><a class="offer-banner" href="https://hb.afl.rakuten.co.jp/hsc/5b523b4b.1fefda17.5b5236cb.33694431/?link_type=pict&amp;ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJwaWN0IiwiY29sIjoxLCJjYXQiOiIxIiwiYmFuIjozNzM0MjcsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener"><span class="im" style="background:#ff23ea!important;"/></a><a class="btn" href="https://hb.afl.rakuten.co.jp/hsc/5b523b4b.1fefda17.5b5236cb.33694431/?link_type=pict&amp;ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJwaWN0IiwiY29sIjoxLCJjYXQiOiIxIiwiYmFuIjozNzM0MjcsImFtcCI6ZmFsc2V9" target="_blank" rel="sponsored noopener">楽天カードを公式サイトで見る</a><p class="offer-note">入会特典には条件があります。最新の内容は、リンク先の公式サイトで確認してください</p></div></section>
+
+<p class="note">参考（公式の情報）：<a href="https://www.rebates.jp/static/guide" target="_blank" rel="noopener">楽天リーベイツ ご利用ガイド</a>／<a href="https://www.rebates.jp/help/faq" target="_blank" rel="noopener">楽天リーベイツ よくある質問</a>／<a href="https://www.rebates.jp/static/rebates-ichiba-difference/" target="_blank" rel="noopener">楽天市場とリーベイツの違い</a>／<a href="https://www.rebates.jp/static/points-back" target="_blank" rel="noopener">楽天リーベイツ ポイントバックサポート制度</a>／<a href="https://www.rebates.jp/safari-alert" target="_blank" rel="noopener">楽天リーベイツ ブラウザの設定</a>／<a href="https://www.rebates.jp/apple-store" target="_blank" rel="noopener">楽天リーベイツ Apple公式サイトのポイントバック条件</a></p>
+
+<p class="note">※2026年12月27日に、公式サイトで確認した内容です。還元率・対象のお店・条件は変わることがあるので、買う前に公式ページで確かめてください。</p>
+
+  </div>
+
+  
+
+  <p class="share-x">
+  <a class="btn btn-x" href="https://x.com/intent/post?text=%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%BC%E3%83%99%E3%82%A4%E3%83%84%E3%81%A8%E3%81%AF%EF%BC%9F%E4%BD%BF%E3%81%84%E6%96%B9%E3%83%BB%E6%A5%BD%E5%A4%A9%E5%B8%82%E5%A0%B4%E3%81%A8%E3%81%AE%E9%81%95%E3%81%84%E3%83%BB%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%81%8C%E3%81%A4%E3%81%8B%E3%81%AA%E3%81%84%E5%8E%9F%E5%9B%A0%E3%82%92%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%81%A7%E8%A7%A3%E8%AA%AC&amp;url=https%3A%2F%2Fqsuke33.com%2Fposts%2F2026%2F12%2F27%2Frakuten-rebates%2F&amp;via=qsuke33" target="_blank" rel="noopener">𝕏 でシェアする</a>
+</p>
+
+  <div class="follow-x">
+  <p><strong>新しい記事や、制度が変わったときのお知らせ</strong>は、Xで投稿しています。</p>
+  <a class="btn" href="https://x.com/qsuke33" target="_blank" rel="noopener">𝕏 @qsuke33 をフォローする</a>
+</div>
+
+  
+<section class="related-posts">
+  <h2>あわせて読みたい</h2>
+  <ul class="post-list"><li class="post-card">
+    <a href="/posts/2026/12/27/apple-hatsuuri-rebates/"><span class="im" style="background:#ff2de4!important;"/><div class="card-text">
+        <h2>Appleの初売り2027｜楽天リーベイツで最大6%還元にする手順（事前エントリーは1月1日まで）</h2>
+        <p class="post-meta"><span><b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time> ・ 家計・節約</span></p>
+      </div>
+    </a>
+  </li><li class="post-card">
+    <a href="/posts/2026/12/22/nenmatsu-koteihi-minaoshi/"><span class="im" style="background:#ff0ff6!important;"/><div class="card-text">
+        <h2>固定費の見直しは年末年始に｜スマホ・電気・サブスクを1日で点検するチェックリスト【2026年】</h2>
+        <p class="post-meta"><span><time datetime="2026-12-22T20:00:00+09:00">2026年12月22日</time> ・ 家計・節約</span></p>
+      </div>
+    </a>
+  </li><li class="post-card">
+    <a href="/posts/2026/12/20/pc-denkidai/"><span class="im" style="background:#ff14f3!important;"/><div class="card-text">
+        <h2>パソコンの電気代はいくら？スマートプラグで実測したら1日約11円｜計算方法と節約のコツ</h2>
+        <p class="post-meta"><span><time datetime="2026-12-20T20:00:00+09:00">2026年12月20日</time> ・ 家計・節約</span></p>
+      </div>
+    </a>
+  </li></ul>
+
+</section>
+  <div class="blogmura">
+  <p class="blogmura-lead">参考になったら、応援クリックしてもらえるとうれしいです</p>
+  <a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener"><span class="im" style="background:#ff19f0!important;width:88px;height:31px;display:inline-block"/></a>
+  <span class="blogmura-text"><a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener">人気ブログランキング</a></span>
+</div>
+
+</article>
+
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="disclosure">
+  Amazonのアソシエイトとして、年収400万で4000万貯めた人のお金ツールは適格販売により収入を得ています。<br/>
+  当サイトは楽天アフィリエイト・A8.netなどのアフィリエイトプログラムに参加しています。
+</p>
+
+      <nav class="footer-nav">
+        <a href="/profile/">プロフィール</a>
+        <a href="/privacy/">プライバシーポリシー</a>
+        <a href="/contact/">お問い合わせ</a>
+        <a href="https://x.com/qsuke33" target="_blank" rel="noopener me">𝕏 @qsuke33</a>
+      </nav>
+      <p class="copyright">© 2026 qsuke33</p>
+    </div>
+  </footer>
+  <!-- Cloudflare Web Analytics（Cookieを使わないアクセス解析） -->
+  
+</div>
+</div></div></foreignObject></svg><svg x="1200" y="0" width="390.0" height="980" viewBox="0 0 390 980"><foreignObject x="0" y="0" width="390" height="980"><div xmlns="http://www.w3.org/1999/xhtml" style="height:980px;overflow:hidden;background:#fafaf7"><div style="margin-top:-2940px"><div xmlns="http://www.w3.org/1999/xhtml" class="bd">
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-title" href="/">年収400万で4000万貯めた人のお金ツール</a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="/tools/"><svg xmlns="http://www.w3.org/2000/svg" class="nav-ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2"/><rect x="8" y="6" width="8" height="4" rx="1"/><path d="M8.5 14h.01M12 14h.01M15.5 14h.01M8.5 17.5h.01M12 17.5h.01M15.5 17.5h.01"/></svg><span>計算ツール</span></a>
+        <a href="/money/" class="on" aria-current="true"><svg xmlns="http://www.w3.org/2000/svg" class="nav-ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M8.5 7.5 12 12l3.5-4.5M12 12v5.5M9 12.5h6M9 15h6"/></svg><span>お金の記事</span></a>
+        <a href="/reviews/"><svg xmlns="http://www.w3.org/2000/svg" class="nav-ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg><span>買ってよかったもの</span></a>
+        <a href="/profile/"><svg xmlns="http://www.w3.org/2000/svg" class="nav-ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c.8-4 3.8-6 7.5-6s6.7 2 7.5 6"/></svg><span>プロフィール</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article class="post">
+  <p class="pr-label"><span>PR</span>本記事は広告（アフィリエイトリンク）を含みます</p>
+
+
+  <h1 class="post-title">楽天リーベイツとは？使い方・楽天市場との違い・ポイントがつかない原因を公式情報で解説</h1>
+  <p class="post-meta">
+    <b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time><a class="tag" href="/money/kakei/">家計・節約</a>
+  </p>
+  <p class="byline">書いた人：<a href="/profile/" rel="author">qsuke33</a><span class="byline-note">（年収400万円台の会社員。インデックス投資で資産約4,000万円）</span></p>
+  <span class="im" style="background:#ff1eed!important;"/>
+
+  
+
+  
+
+  <div class="post-body">
+    <p><strong>「Appleやユニクロは公式サイトで買いたい。でも楽天ポイントもほしい」と思ったことはありませんか？</strong></p>
+
+<p>それができるのが<strong>楽天リーベイツ</strong>です。いつもの公式サイトで買う前に、リーベイツのページを<strong>1回通るだけ</strong>で、買い物の金額に応じた楽天ポイントがつきます。</p>
+
+<p>ただし、通り方をまちがえるとポイントがつきません。この記事では、使い方と、<strong>ポイントがつかなくなる原因</strong>を、公式のよくある質問をもとにまとめます。</p>
+
+<div class="summary">
+  <p class="summary-ttl">この記事のポイント</p>
+
+  <ul>
+    <li>楽天リーベイツは、<strong>お店の公式サイトの買い物に楽天ポイントがつく</strong>サービス。楽天IDでログインすれば使える</li>
+    <li>ポイントは<strong>税抜の金額×ストアごとの率</strong>。率は日によって変わる</li>
+    <li>楽天市場の<strong>SPUやお買い物マラソンの対象にはならない</strong></li>
+    <li>つかない原因で多いのは、<strong>アプリで買う・先にカートへ入れておく・途中でほかのサイトを通る・日をまたぐ</strong>の4つ</li>
+    <li>初めての人は、30日以内に税抜3,000円以上の買い物をすると<strong>最大500ポイント</strong>の特典がある</li>
+  </ul>
+</div>
+
+<section class="offers">
+  <p class="pr-label"><span>広告・PR</span>このページには広告（アフィリエイトリンク）が含まれています。</p><h2>楽天ポイントを貯めるなら、まず楽天カード</h2><div class="offer"><span class="offer-free">年会費永年無料</span><a class="offer-banner" href="https://hb.afl.rakuten.co.jp/hsc/5b523b4b.1fefda17.5b5236cb.33694431/?link_type=pict&amp;ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJwaWN0IiwiY29sIjoxLCJjYXQiOiIxIiwiYmFuIjozNzM0MjcsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener"><span class="im" style="background:#ff23ea!important;"/></a><a class="btn" href="https://hb.afl.rakuten.co.jp/hsc/5b523b4b.1fefda17.5b5236cb.33694431/?link_type=pict&amp;ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJwaWN0IiwiY29sIjoxLCJjYXQiOiIxIiwiYmFuIjozNzM0MjcsImFtcCI6ZmFsc2V9" target="_blank" rel="sponsored noopener">楽天カードを公式サイトで見る</a><p class="offer-note">入会特典には条件があります。最新の内容は、リンク先の公式サイトで確認してください</p></div></section>
+
+<h2 id="楽天リーベイツの仕組み">楽天リーベイツの仕組み</h2>
+
+<p><span class="im" style="background:#ff28e7!important;"/></p>
+
+<p>リーベイツは、楽天グループが運営する<strong>ポイントサイト</strong>です。リーベイツを通ってお店で買うと、お店からリーベイツへ紹介料（成果報酬）が払われます。その一部が、楽天ポイントとして買った人に戻ります。</p>
+
+<p>買うのは、いつもの<strong>お店の公式サイト</strong>です。商品の値段、送料、保証は、公式サイトで直接買うときのままです。お店が自分のポイントをつけている場合は、それも両方もらえます。</p>
+
+<h2 id="使い方は3ステップ">使い方は3ステップ</h2>
+
+<ol>
+  <li><strong>楽天IDでログインする</strong>：<a href="https://www.rebates.jp/">楽天リーベイツ</a>のサイトかアプリを開き、楽天IDでログインします。初めてログインすると、リーベイツのアカウントができます</li>
+  <li><strong>お店のページで条件を見て「ストアにすすむ」を押す</strong>：率と「ポイントバック対象条件」を確かめてから進みます</li>
+  <li><strong>進んだ先で、そのまま支払いまで終える</strong>：商品はここでカートに入れます</li>
+</ol>
+
+<p>あとは待つだけです。対象の買い物は、マイアカウントの「<strong>獲得予定ポイント</strong>」に出ます。</p>
+
+<h2 id="ポイントはいくらいつもらえる">ポイントはいくら・いつもらえる？</h2>
+
+<p>計算は「<strong>ポイントの対象になる金額 × ストアの率</strong>」です。消費税、送料、クーポンやポイントで払った分は、対象から外れることがあります。</p>
+
+<div class="point"><p><span class="point-ttl">たとえば</span>率が2%のお店で、税込5,500円（税抜5,000円）の商品を送料500円で買うと、対象は税抜の5,000円。もらえるのは<strong>100ポイント</strong>です。</p></div>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>ふつうのポイントバック</th>
+      <th>キャンペーンの特典</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>種類</td>
+      <td><strong>通常ポイント</strong></td>
+      <td><strong>期間限定ポイント</strong></td>
+    </tr>
+    <tr>
+      <td>もらえる時期</td>
+      <td>「獲得予定ポイント」に出た月の翌々月15日ごろ</td>
+      <td>原則、買った日の翌々月（キャンペーンごとに違う）</td>
+    </tr>
+    <tr>
+      <td>使える期間</td>
+      <td>約1年（新しくもらうと延びる）</td>
+      <td>原則180日間</td>
+    </tr>
+  </tbody>
+</table>
+
+<ul>
+  <li>「獲得予定ポイント」に出るまでの日数はお店ごとに違います。たとえばApple公式サイトは<strong>約1か月</strong>、旅行やホテルは<strong>利用したあと</strong>です</li>
+  <li>特典も合わせた合計は、税抜の金額の<strong>20%が上限</strong>です</li>
+  <li>楽天カードで払うと、カードのポイントはこれとは別につきます</li>
+</ul>
+
+<h3 id="初めての人の特典最大500ポイント">初めての人の特典：最大500ポイント</h3>
+
+<p>リーベイツのアカウントを作ってから<strong>30日以内</strong>に、<strong>1回の注文で3,000円以上</strong>（税抜・送料別）の買い物をすると、最大500ポイント（期間限定）がもらえます。1,000円の買い物を3回しても対象になりません。アカウントは、買いたいものが決まってから作るのがおすすめです。</p>
+
+<h2 id="楽天市場との違い">楽天市場との違い</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>楽天リーベイツ</th>
+      <th>楽天市場</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>買う場所</td>
+      <td>お店の公式サイト</td>
+      <td>楽天市場の中のショップ</td>
+    </tr>
+    <tr>
+      <td>ポイントの率</td>
+      <td>お店ごと・日ごとに変わる</td>
+      <td>1%（1倍）＋SPUなど</td>
+    </tr>
+    <tr>
+      <td>ポイントがつく時期</td>
+      <td>早くて買った月の<strong>翌々月</strong></td>
+      <td>通常分は<strong>翌日に反映</strong></td>
+    </tr>
+    <tr>
+      <td>SPU</td>
+      <td><strong>対象外</strong></td>
+      <td>対象</td>
+    </tr>
+    <tr>
+      <td>お買い物マラソン</td>
+      <td><strong>対象外</strong></td>
+      <td>対象</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>同じ商品が楽天市場にもあるなら、両方の値段とポイントを比べる</strong>のが確実です。SPUの倍率が高い人は、楽天市場のほうが得なことがあります。私はSPUが普段9倍なので、日用品や家電は楽天市場が中心です。くわしい組み方は「<a href="/posts/2026/11/28/rakuten-keizaiken/">資産4,000万円の会社員の楽天経済圏</a>」にまとめています。</p>
+
+<p>リーベイツが向いているのは、<strong>楽天市場に公式の店がないブランド</strong>や、<strong>公式サイトだけのセールや限定品</strong>を買うときです。</p>
+
+<h2 id="tsukanai">ポイントがつかない原因と対策</h2>
+
+<p>リーベイツは、ブラウザに残る<strong>Cookie（クッキー）</strong>などの記録で「経由した買い物か」を見分けています。記録が途切れると、ポイントはつきません。</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>原因</th>
+      <th>対策</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>お店のアプリで買った</td>
+      <td>「ストア公式アプリ利用：対象」と書かれたお店のほかは、<strong>ブラウザ</strong>で買う</td>
+    </tr>
+    <tr>
+      <td>先にカートへ入れておいた</td>
+      <td>経由した<strong>あと</strong>でカートに入れる</td>
+    </tr>
+    <tr>
+      <td>ほかのポイントサイト・比較サイト・クーポンサイトも通った</td>
+      <td>最後に通るのは<strong>リーベイツだけ</strong>にする</td>
+    </tr>
+    <tr>
+      <td>経由してから時間がたった、日をまたいだ</td>
+      <td>経由したら<strong>その日のうちに</strong>、続けて支払う</td>
+    </tr>
+    <tr>
+      <td>同じお店で続けて2回買った</td>
+      <td>1回ごとに、リーベイツへ戻ってから進む</td>
+    </tr>
+    <tr>
+      <td>シークレットモードで買った</td>
+      <td>ふつうのモードを使う</td>
+    </tr>
+    <tr>
+      <td>広告ブロックやトラッキング防止が働いた</td>
+      <td>買うときだけ切る</td>
+    </tr>
+    <tr>
+      <td>注文のあとで内容や支払い方法を変えた</td>
+      <td>変えずにすむように、注文の前に確かめる</td>
+    </tr>
+    <tr>
+      <td>対象外の商品だった</td>
+      <td>買う前にストアのページの条件を見る</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="caution"><p><span class="point-ttl">注意</span>条件どおりに買っても、通信やブラウザの状態でポイントがつかないことがある、と公式も案内しています。<strong>ポイントがつかなくても納得できる買い物</strong>にしておきましょう。</p></div>
+
+<h3 id="safariを使っている人">Safariを使っている人</h3>
+
+<p>MacのSafariには「サイト越えトラッキングを防ぐ」という設定があり、オンのままだと経由の記録が残らないことがあります。リーベイツは、Safariの設定の「プライバシー」で<strong>チェックを外す</strong>よう案内しています。買い終わったら元に戻しておくと安心です。</p>
+
+<h3 id="つかなかったときは">つかなかったときは</h3>
+
+<ol>
+  <li>お店のページにある「<strong>獲得予定ポイント反映までの目安</strong>」の期間を待つ</li>
+  <li>過ぎても出なければ、リーベイツの<strong>ポイントの問い合わせフォーム</strong>から連絡する。期限は<strong>買い物から半年以内</strong>（もっと短いお店もあります）</li>
+  <li>注文番号のわかる<strong>注文確認メール</strong>は、ポイントがつくまで残しておく</li>
+</ol>
+
+<p>お店に直接ポイントのことを問い合わせるのは禁止されています。また、「<strong>調査不可ストア</strong>」と書かれたお店は、つかなくても調べてもらえません。</p>
+
+<h2 id="向いている人急がなくてよい人">向いている人・急がなくてよい人</h2>
+
+<p><strong>向いている人</strong></p>
+<ul>
+  <li>Apple、ユニクロ、GUなど、公式サイトで買うことが多い人</li>
+  <li>旅行やホテルを、公式サイトや予約サイトで取る人</li>
+  <li>楽天ポイントをふだんから使っている人</li>
+</ul>
+
+<p><strong>急がなくてよい人</strong></p>
+<ul>
+  <li>買い物のほとんどが楽天市場で済む人</li>
+  <li>お店のアプリのクーポンを使うことが多い人（アプリで買うと対象外になるお店があります。クーポンの割引と比べて、得なほうを選びましょう）</li>
+</ul>
+
+<h2 id="いまならappleの初売りで最大6">いまなら：Appleの初売りで最大6%</h2>
+
+<p>2027年1月2日〜5日の<strong>Appleの初売り</strong>は、リーベイツを経由すると対象製品が3%、<strong>1月1日 23:59までの事前エントリー</strong>で4.5%、楽天カードの分割払いも使うと最大6%になります。くわしい手順と対象外の製品は、次の記事にまとめています。</p>
+
+<ul>
+  <li><a href="/posts/2026/12/27/apple-hatsuuri-rebates/">Appleの初売り2027｜楽天リーベイツで最大6%還元にする手順（事前エントリーは1月1日まで）</a></li>
+</ul>
+
+<h2 id="まとめ公式サイトで買う前に1回だけ通る">まとめ：公式サイトで買う前に、1回だけ通る</h2>
+
+<ul>
+  <li>楽天リーベイツは、<strong>公式サイトの買い物に楽天ポイントを足せる</strong>サービス</li>
+  <li><strong>経由 → カートに入れる → その日のうちに支払う</strong>を、同じブラウザで続けるのがコツ</li>
+  <li>楽天市場にも同じ商品があるなら、SPUのポイントと比べて決める</li>
+  <li>買ったあとは「獲得予定ポイント」を確かめ、出なければ半年以内に問い合わせる</li>
+</ul>
+
+<p>ポイントがつくからといって、いらないものまで買うと損をします。<strong>もともと買うつもりのものを、買う前に1回通す</strong>。この使い方がいちばん得です。</p>
+
+<section class="offers">
+  <p class="pr-label"><span>広告・PR</span>このページには広告（アフィリエイトリンク）が含まれています。</p><h2>ポイントを1枚にまとめるなら楽天カード</h2><div class="offer"><span class="offer-free">年会費永年無料</span><a class="offer-banner" href="https://hb.afl.rakuten.co.jp/hsc/5b523b4b.1fefda17.5b5236cb.33694431/?link_type=pict&amp;ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJwaWN0IiwiY29sIjoxLCJjYXQiOiIxIiwiYmFuIjozNzM0MjcsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener"><span class="im" style="background:#ff23ea!important;"/></a><a class="btn" href="https://hb.afl.rakuten.co.jp/hsc/5b523b4b.1fefda17.5b5236cb.33694431/?link_type=pict&amp;ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJwaWN0IiwiY29sIjoxLCJjYXQiOiIxIiwiYmFuIjozNzM0MjcsImFtcCI6ZmFsc2V9" target="_blank" rel="sponsored noopener">楽天カードを公式サイトで見る</a><p class="offer-note">入会特典には条件があります。最新の内容は、リンク先の公式サイトで確認してください</p></div></section>
+
+<p class="note">参考（公式の情報）：<a href="https://www.rebates.jp/static/guide" target="_blank" rel="noopener">楽天リーベイツ ご利用ガイド</a>／<a href="https://www.rebates.jp/help/faq" target="_blank" rel="noopener">楽天リーベイツ よくある質問</a>／<a href="https://www.rebates.jp/static/rebates-ichiba-difference/" target="_blank" rel="noopener">楽天市場とリーベイツの違い</a>／<a href="https://www.rebates.jp/static/points-back" target="_blank" rel="noopener">楽天リーベイツ ポイントバックサポート制度</a>／<a href="https://www.rebates.jp/safari-alert" target="_blank" rel="noopener">楽天リーベイツ ブラウザの設定</a>／<a href="https://www.rebates.jp/apple-store" target="_blank" rel="noopener">楽天リーベイツ Apple公式サイトのポイントバック条件</a></p>
+
+<p class="note">※2026年12月27日に、公式サイトで確認した内容です。還元率・対象のお店・条件は変わることがあるので、買う前に公式ページで確かめてください。</p>
+
+  </div>
+
+  
+
+  <p class="share-x">
+  <a class="btn btn-x" href="https://x.com/intent/post?text=%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%BC%E3%83%99%E3%82%A4%E3%83%84%E3%81%A8%E3%81%AF%EF%BC%9F%E4%BD%BF%E3%81%84%E6%96%B9%E3%83%BB%E6%A5%BD%E5%A4%A9%E5%B8%82%E5%A0%B4%E3%81%A8%E3%81%AE%E9%81%95%E3%81%84%E3%83%BB%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%81%8C%E3%81%A4%E3%81%8B%E3%81%AA%E3%81%84%E5%8E%9F%E5%9B%A0%E3%82%92%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%81%A7%E8%A7%A3%E8%AA%AC&amp;url=https%3A%2F%2Fqsuke33.com%2Fposts%2F2026%2F12%2F27%2Frakuten-rebates%2F&amp;via=qsuke33" target="_blank" rel="noopener">𝕏 でシェアする</a>
+</p>
+
+  <div class="follow-x">
+  <p><strong>新しい記事や、制度が変わったときのお知らせ</strong>は、Xで投稿しています。</p>
+  <a class="btn" href="https://x.com/qsuke33" target="_blank" rel="noopener">𝕏 @qsuke33 をフォローする</a>
+</div>
+
+  
+<section class="related-posts">
+  <h2>あわせて読みたい</h2>
+  <ul class="post-list"><li class="post-card">
+    <a href="/posts/2026/12/27/apple-hatsuuri-rebates/"><span class="im" style="background:#ff2de4!important;"/><div class="card-text">
+        <h2>Appleの初売り2027｜楽天リーベイツで最大6%還元にする手順（事前エントリーは1月1日まで）</h2>
+        <p class="post-meta"><span><b class="new">NEW</b><time datetime="2026-12-27T00:00:00+09:00">2026年12月27日</time> ・ 家計・節約</span></p>
+      </div>
+    </a>
+  </li><li class="post-card">
+    <a href="/posts/2026/12/22/nenmatsu-koteihi-minaoshi/"><span class="im" style="background:#ff0ff6!important;"/><div class="card-text">
+        <h2>固定費の見直しは年末年始に｜スマホ・電気・サブスクを1日で点検するチェックリスト【2026年】</h2>
+        <p class="post-meta"><span><time datetime="2026-12-22T20:00:00+09:00">2026年12月22日</time> ・ 家計・節約</span></p>
+      </div>
+    </a>
+  </li><li class="post-card">
+    <a href="/posts/2026/12/20/pc-denkidai/"><span class="im" style="background:#ff14f3!important;"/><div class="card-text">
+        <h2>パソコンの電気代はいくら？スマートプラグで実測したら1日約11円｜計算方法と節約のコツ</h2>
+        <p class="post-meta"><span><time datetime="2026-12-20T20:00:00+09:00">2026年12月20日</time> ・ 家計・節約</span></p>
+      </div>
+    </a>
+  </li></ul>
+
+</section>
+  <div class="blogmura">
+  <p class="blogmura-lead">参考になったら、応援クリックしてもらえるとうれしいです</p>
+  <a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener"><span class="im" style="background:#ff19f0!important;width:88px;height:31px;display:inline-block"/></a>
+  <span class="blogmura-text"><a href="https://blog.with2.net/link/?id=2143801" target="_blank" rel="noopener">人気ブログランキング</a></span>
+</div>
+
+</article>
+
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="disclosure">
+  Amazonのアソシエイトとして、年収400万で4000万貯めた人のお金ツールは適格販売により収入を得ています。<br/>
+  当サイトは楽天アフィリエイト・A8.netなどのアフィリエイトプログラムに参加しています。
+</p>
+
+      <nav class="footer-nav">
+        <a href="/profile/">プロフィール</a>
+        <a href="/privacy/">プライバシーポリシー</a>
+        <a href="/contact/">お問い合わせ</a>
+        <a href="https://x.com/qsuke33" target="_blank" rel="noopener me">𝕏 @qsuke33</a>
+      </nav>
+      <p class="copyright">© 2026 qsuke33</p>
+    </div>
+  </footer>
+  <!-- Cloudflare Web Analytics（Cookieを使わないアクセス解析） -->
+  
+</div>
+</div></div></foreignObject></svg></svg>
