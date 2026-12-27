@@ -394,7 +394,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 .new { display: inline-block; margin-right: 6px; padding: 0 6px; border-radius: 3px; background: #b3261e; color: #fff; font-size: .68rem; line-height: 1.6; }
 .tool-chips { list-style: none; margin: 0 0 20px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .tool-chips a { display: block; padding: 6px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 999px; font-size: .88rem; font-weight: 700; line-height: 1.5; text-decoration: none; }
-.site-header{position:static!important}.bd{width:390px}]]></style><svg x="0" y="0" width="390.0" height="980" viewBox="0 0 390 980"><foreignObject x="0" y="0" width="390" height="980"><div xmlns="http://www.w3.org/1999/xhtml" style="height:980px;overflow:hidden;background:#fafaf7"><div style="margin-top:-7840px"><div xmlns="http://www.w3.org/1999/xhtml" class="bd">
+.site-header{position:static!important}.bd{width:390px}]]></style><svg x="0" y="0" width="468.0" height="980" viewBox="0 0 390 816"><foreignObject x="0" y="0" width="390" height="816"><div xmlns="http://www.w3.org/1999/xhtml" style="height:816px;overflow:hidden;background:#fafaf7"><div style="margin-top:-6528px"><div xmlns="http://www.w3.org/1999/xhtml" class="bd">
   <header class="site-header">
     <div class="wrap">
       <a class="site-title" href="/">年収400万で4000万貯めた人のお金ツール</a>
@@ -488,7 +488,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 <table>
   <thead>
     <tr>
-      <th>税抜価格</th>
+      <th>税抜（円）</th>
       <th>経由（3%）</th>
       <th>＋事前（4.5%）</th>
       <th>＋分割（最大6%）</th>
@@ -496,31 +496,31 @@ a.tag { color: var(--muted); text-decoration: none; }
   </thead>
   <tbody>
     <tr>
-      <td>5万円</td>
+      <td>5万</td>
       <td>1,500pt</td>
       <td>2,250pt</td>
       <td>3,000pt</td>
     </tr>
     <tr>
-      <td>10万円</td>
+      <td>10万</td>
       <td>3,000pt</td>
       <td>4,500pt</td>
       <td>6,000pt</td>
     </tr>
     <tr>
-      <td>15万円</td>
+      <td>15万</td>
       <td>4,500pt</td>
       <td>6,750pt</td>
       <td>9,000pt</td>
     </tr>
     <tr>
-      <td>20万円</td>
+      <td>20万</td>
       <td>6,000pt</td>
       <td>9,000pt</td>
       <td>12,000pt</td>
     </tr>
     <tr>
-      <td>30万円</td>
+      <td>30万</td>
       <td>9,000pt</td>
       <td>13,500pt</td>
       <td>16,500pt</td>
@@ -544,85 +544,85 @@ a.tag { color: var(--muted); text-decoration: none; }
   <thead>
     <tr>
       <th>対象製品</th>
-      <th>金額</th>
+      <th>金額（円）</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>iPhone 17／iPhone 16</td>
-      <td>12,000円</td>
+      <td>12,000</td>
     </tr>
     <tr>
       <td>iPhone 17e</td>
-      <td>8,000円</td>
+      <td>8,000</td>
     </tr>
     <tr>
       <td>iPhone Air</td>
-      <td>16,000円</td>
+      <td>16,000</td>
     </tr>
     <tr>
       <td>MacBook Air（M5）／14インチMacBook Pro（M6）</td>
-      <td>32,000円</td>
+      <td>32,000</td>
     </tr>
     <tr>
       <td>14インチMacBook Pro（M5 Pro・M5 Max）</td>
-      <td>40,000円</td>
+      <td>40,000</td>
     </tr>
     <tr>
       <td>16インチMacBook Pro、PROLED XDRディスプレイ搭載の14・16インチMacBook Pro</td>
-      <td>48,000円</td>
+      <td>48,000</td>
     </tr>
     <tr>
       <td>iMac</td>
-      <td>28,000円</td>
+      <td>28,000</td>
     </tr>
     <tr>
       <td>Mac mini</td>
-      <td>16,000円</td>
+      <td>16,000</td>
     </tr>
     <tr>
       <td>iPad Pro（M5）</td>
-      <td>20,000円</td>
+      <td>20,000</td>
     </tr>
     <tr>
       <td>iPad Air（M4）</td>
-      <td>16,000円</td>
+      <td>16,000</td>
     </tr>
     <tr>
       <td>iPad mini</td>
-      <td>12,000円</td>
+      <td>12,000</td>
     </tr>
     <tr>
       <td>Apple Watch Ultra 4</td>
-      <td>16,000円</td>
+      <td>16,000</td>
     </tr>
     <tr>
       <td>Apple Watch Series 12／SE 3</td>
-      <td>8,000円</td>
+      <td>8,000</td>
     </tr>
     <tr>
       <td>AirPods Max 2</td>
-      <td>12,000円</td>
+      <td>12,000</td>
     </tr>
     <tr>
       <td>AirPods Pro 3</td>
-      <td>8,000円</td>
+      <td>8,000</td>
     </tr>
     <tr>
       <td>AirPods 5</td>
-      <td>4,000円</td>
+      <td>4,000</td>
     </tr>
     <tr>
       <td>HomePod</td>
-      <td>8,000円</td>
+      <td>8,000</td>
     </tr>
     <tr>
       <td>HomePod mini 2</td>
-      <td>4,000円</td>
+      <td>4,000</td>
     </tr>
     <tr>
       <td>iPad Air・iPad Pro用Magic Keyboard／Apple Pencil Pro</td>
-      <td>4,000円</td>
+      <td>4,000</td>
     </tr>
   </tbody>
 </table>
@@ -854,7 +854,7 @@ a.tag { color: var(--muted); text-decoration: none; }
   <!-- Cloudflare Web Analytics（Cookieを使わないアクセス解析） -->
   
 </div>
-</div></div></foreignObject></svg><svg x="400" y="0" width="390.0" height="980" viewBox="0 0 390 980"><foreignObject x="0" y="0" width="390" height="980"><div xmlns="http://www.w3.org/1999/xhtml" style="height:980px;overflow:hidden;background:#fafaf7"><div style="margin-top:-8820px"><div xmlns="http://www.w3.org/1999/xhtml" class="bd">
+</div></div></foreignObject></svg><svg x="478" y="0" width="468.0" height="980" viewBox="0 0 390 816"><foreignObject x="0" y="0" width="390" height="816"><div xmlns="http://www.w3.org/1999/xhtml" style="height:816px;overflow:hidden;background:#fafaf7"><div style="margin-top:-7344px"><div xmlns="http://www.w3.org/1999/xhtml" class="bd">
   <header class="site-header">
     <div class="wrap">
       <a class="site-title" href="/">年収400万で4000万貯めた人のお金ツール</a>
@@ -948,7 +948,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 <table>
   <thead>
     <tr>
-      <th>税抜価格</th>
+      <th>税抜（円）</th>
       <th>経由（3%）</th>
       <th>＋事前（4.5%）</th>
       <th>＋分割（最大6%）</th>
@@ -956,31 +956,31 @@ a.tag { color: var(--muted); text-decoration: none; }
   </thead>
   <tbody>
     <tr>
-      <td>5万円</td>
+      <td>5万</td>
       <td>1,500pt</td>
       <td>2,250pt</td>
       <td>3,000pt</td>
     </tr>
     <tr>
-      <td>10万円</td>
+      <td>10万</td>
       <td>3,000pt</td>
       <td>4,500pt</td>
       <td>6,000pt</td>
     </tr>
     <tr>
-      <td>15万円</td>
+      <td>15万</td>
       <td>4,500pt</td>
       <td>6,750pt</td>
       <td>9,000pt</td>
     </tr>
     <tr>
-      <td>20万円</td>
+      <td>20万</td>
       <td>6,000pt</td>
       <td>9,000pt</td>
       <td>12,000pt</td>
     </tr>
     <tr>
-      <td>30万円</td>
+      <td>30万</td>
       <td>9,000pt</td>
       <td>13,500pt</td>
       <td>16,500pt</td>
@@ -1004,85 +1004,85 @@ a.tag { color: var(--muted); text-decoration: none; }
   <thead>
     <tr>
       <th>対象製品</th>
-      <th>金額</th>
+      <th>金額（円）</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>iPhone 17／iPhone 16</td>
-      <td>12,000円</td>
+      <td>12,000</td>
     </tr>
     <tr>
       <td>iPhone 17e</td>
-      <td>8,000円</td>
+      <td>8,000</td>
     </tr>
     <tr>
       <td>iPhone Air</td>
-      <td>16,000円</td>
+      <td>16,000</td>
     </tr>
     <tr>
       <td>MacBook Air（M5）／14インチMacBook Pro（M6）</td>
-      <td>32,000円</td>
+      <td>32,000</td>
     </tr>
     <tr>
       <td>14インチMacBook Pro（M5 Pro・M5 Max）</td>
-      <td>40,000円</td>
+      <td>40,000</td>
     </tr>
     <tr>
       <td>16インチMacBook Pro、PROLED XDRディスプレイ搭載の14・16インチMacBook Pro</td>
-      <td>48,000円</td>
+      <td>48,000</td>
     </tr>
     <tr>
       <td>iMac</td>
-      <td>28,000円</td>
+      <td>28,000</td>
     </tr>
     <tr>
       <td>Mac mini</td>
-      <td>16,000円</td>
+      <td>16,000</td>
     </tr>
     <tr>
       <td>iPad Pro（M5）</td>
-      <td>20,000円</td>
+      <td>20,000</td>
     </tr>
     <tr>
       <td>iPad Air（M4）</td>
-      <td>16,000円</td>
+      <td>16,000</td>
     </tr>
     <tr>
       <td>iPad mini</td>
-      <td>12,000円</td>
+      <td>12,000</td>
     </tr>
     <tr>
       <td>Apple Watch Ultra 4</td>
-      <td>16,000円</td>
+      <td>16,000</td>
     </tr>
     <tr>
       <td>Apple Watch Series 12／SE 3</td>
-      <td>8,000円</td>
+      <td>8,000</td>
     </tr>
     <tr>
       <td>AirPods Max 2</td>
-      <td>12,000円</td>
+      <td>12,000</td>
     </tr>
     <tr>
       <td>AirPods Pro 3</td>
-      <td>8,000円</td>
+      <td>8,000</td>
     </tr>
     <tr>
       <td>AirPods 5</td>
-      <td>4,000円</td>
+      <td>4,000</td>
     </tr>
     <tr>
       <td>HomePod</td>
-      <td>8,000円</td>
+      <td>8,000</td>
     </tr>
     <tr>
       <td>HomePod mini 2</td>
-      <td>4,000円</td>
+      <td>4,000</td>
     </tr>
     <tr>
       <td>iPad Air・iPad Pro用Magic Keyboard／Apple Pencil Pro</td>
-      <td>4,000円</td>
+      <td>4,000</td>
     </tr>
   </tbody>
 </table>
@@ -1314,7 +1314,7 @@ a.tag { color: var(--muted); text-decoration: none; }
   <!-- Cloudflare Web Analytics（Cookieを使わないアクセス解析） -->
   
 </div>
-</div></div></foreignObject></svg><svg x="800" y="0" width="390.0" height="980" viewBox="0 0 390 980"><foreignObject x="0" y="0" width="390" height="980"><div xmlns="http://www.w3.org/1999/xhtml" style="height:980px;overflow:hidden;background:#fafaf7"><div style="margin-top:-9800px"><div xmlns="http://www.w3.org/1999/xhtml" class="bd">
+</div></div></foreignObject></svg><svg x="956" y="0" width="468.0" height="980" viewBox="0 0 390 816"><foreignObject x="0" y="0" width="390" height="816"><div xmlns="http://www.w3.org/1999/xhtml" style="height:816px;overflow:hidden;background:#fafaf7"><div style="margin-top:-8160px"><div xmlns="http://www.w3.org/1999/xhtml" class="bd">
   <header class="site-header">
     <div class="wrap">
       <a class="site-title" href="/">年収400万で4000万貯めた人のお金ツール</a>
@@ -1408,7 +1408,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 <table>
   <thead>
     <tr>
-      <th>税抜価格</th>
+      <th>税抜（円）</th>
       <th>経由（3%）</th>
       <th>＋事前（4.5%）</th>
       <th>＋分割（最大6%）</th>
@@ -1416,31 +1416,31 @@ a.tag { color: var(--muted); text-decoration: none; }
   </thead>
   <tbody>
     <tr>
-      <td>5万円</td>
+      <td>5万</td>
       <td>1,500pt</td>
       <td>2,250pt</td>
       <td>3,000pt</td>
     </tr>
     <tr>
-      <td>10万円</td>
+      <td>10万</td>
       <td>3,000pt</td>
       <td>4,500pt</td>
       <td>6,000pt</td>
     </tr>
     <tr>
-      <td>15万円</td>
+      <td>15万</td>
       <td>4,500pt</td>
       <td>6,750pt</td>
       <td>9,000pt</td>
     </tr>
     <tr>
-      <td>20万円</td>
+      <td>20万</td>
       <td>6,000pt</td>
       <td>9,000pt</td>
       <td>12,000pt</td>
     </tr>
     <tr>
-      <td>30万円</td>
+      <td>30万</td>
       <td>9,000pt</td>
       <td>13,500pt</td>
       <td>16,500pt</td>
@@ -1464,85 +1464,85 @@ a.tag { color: var(--muted); text-decoration: none; }
   <thead>
     <tr>
       <th>対象製品</th>
-      <th>金額</th>
+      <th>金額（円）</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>iPhone 17／iPhone 16</td>
-      <td>12,000円</td>
+      <td>12,000</td>
     </tr>
     <tr>
       <td>iPhone 17e</td>
-      <td>8,000円</td>
+      <td>8,000</td>
     </tr>
     <tr>
       <td>iPhone Air</td>
-      <td>16,000円</td>
+      <td>16,000</td>
     </tr>
     <tr>
       <td>MacBook Air（M5）／14インチMacBook Pro（M6）</td>
-      <td>32,000円</td>
+      <td>32,000</td>
     </tr>
     <tr>
       <td>14インチMacBook Pro（M5 Pro・M5 Max）</td>
-      <td>40,000円</td>
+      <td>40,000</td>
     </tr>
     <tr>
       <td>16インチMacBook Pro、PROLED XDRディスプレイ搭載の14・16インチMacBook Pro</td>
-      <td>48,000円</td>
+      <td>48,000</td>
     </tr>
     <tr>
       <td>iMac</td>
-      <td>28,000円</td>
+      <td>28,000</td>
     </tr>
     <tr>
       <td>Mac mini</td>
-      <td>16,000円</td>
+      <td>16,000</td>
     </tr>
     <tr>
       <td>iPad Pro（M5）</td>
-      <td>20,000円</td>
+      <td>20,000</td>
     </tr>
     <tr>
       <td>iPad Air（M4）</td>
-      <td>16,000円</td>
+      <td>16,000</td>
     </tr>
     <tr>
       <td>iPad mini</td>
-      <td>12,000円</td>
+      <td>12,000</td>
     </tr>
     <tr>
       <td>Apple Watch Ultra 4</td>
-      <td>16,000円</td>
+      <td>16,000</td>
     </tr>
     <tr>
       <td>Apple Watch Series 12／SE 3</td>
-      <td>8,000円</td>
+      <td>8,000</td>
     </tr>
     <tr>
       <td>AirPods Max 2</td>
-      <td>12,000円</td>
+      <td>12,000</td>
     </tr>
     <tr>
       <td>AirPods Pro 3</td>
-      <td>8,000円</td>
+      <td>8,000</td>
     </tr>
     <tr>
       <td>AirPods 5</td>
-      <td>4,000円</td>
+      <td>4,000</td>
     </tr>
     <tr>
       <td>HomePod</td>
-      <td>8,000円</td>
+      <td>8,000</td>
     </tr>
     <tr>
       <td>HomePod mini 2</td>
-      <td>4,000円</td>
+      <td>4,000</td>
     </tr>
     <tr>
       <td>iPad Air・iPad Pro用Magic Keyboard／Apple Pencil Pro</td>
-      <td>4,000円</td>
+      <td>4,000</td>
     </tr>
   </tbody>
 </table>
@@ -1774,7 +1774,7 @@ a.tag { color: var(--muted); text-decoration: none; }
   <!-- Cloudflare Web Analytics（Cookieを使わないアクセス解析） -->
   
 </div>
-</div></div></foreignObject></svg><svg x="1200" y="0" width="390.0" height="980" viewBox="0 0 390 980"><foreignObject x="0" y="0" width="390" height="980"><div xmlns="http://www.w3.org/1999/xhtml" style="height:980px;overflow:hidden;background:#fafaf7"><div style="margin-top:-10780px"><div xmlns="http://www.w3.org/1999/xhtml" class="bd">
+</div></div></foreignObject></svg><svg x="1434" y="0" width="468.0" height="980" viewBox="0 0 390 816"><foreignObject x="0" y="0" width="390" height="816"><div xmlns="http://www.w3.org/1999/xhtml" style="height:816px;overflow:hidden;background:#fafaf7"><div style="margin-top:-8976px"><div xmlns="http://www.w3.org/1999/xhtml" class="bd">
   <header class="site-header">
     <div class="wrap">
       <a class="site-title" href="/">年収400万で4000万貯めた人のお金ツール</a>
@@ -1868,7 +1868,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 <table>
   <thead>
     <tr>
-      <th>税抜価格</th>
+      <th>税抜（円）</th>
       <th>経由（3%）</th>
       <th>＋事前（4.5%）</th>
       <th>＋分割（最大6%）</th>
@@ -1876,31 +1876,31 @@ a.tag { color: var(--muted); text-decoration: none; }
   </thead>
   <tbody>
     <tr>
-      <td>5万円</td>
+      <td>5万</td>
       <td>1,500pt</td>
       <td>2,250pt</td>
       <td>3,000pt</td>
     </tr>
     <tr>
-      <td>10万円</td>
+      <td>10万</td>
       <td>3,000pt</td>
       <td>4,500pt</td>
       <td>6,000pt</td>
     </tr>
     <tr>
-      <td>15万円</td>
+      <td>15万</td>
       <td>4,500pt</td>
       <td>6,750pt</td>
       <td>9,000pt</td>
     </tr>
     <tr>
-      <td>20万円</td>
+      <td>20万</td>
       <td>6,000pt</td>
       <td>9,000pt</td>
       <td>12,000pt</td>
     </tr>
     <tr>
-      <td>30万円</td>
+      <td>30万</td>
       <td>9,000pt</td>
       <td>13,500pt</td>
       <td>16,500pt</td>
@@ -1924,85 +1924,85 @@ a.tag { color: var(--muted); text-decoration: none; }
   <thead>
     <tr>
       <th>対象製品</th>
-      <th>金額</th>
+      <th>金額（円）</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>iPhone 17／iPhone 16</td>
-      <td>12,000円</td>
+      <td>12,000</td>
     </tr>
     <tr>
       <td>iPhone 17e</td>
-      <td>8,000円</td>
+      <td>8,000</td>
     </tr>
     <tr>
       <td>iPhone Air</td>
-      <td>16,000円</td>
+      <td>16,000</td>
     </tr>
     <tr>
       <td>MacBook Air（M5）／14インチMacBook Pro（M6）</td>
-      <td>32,000円</td>
+      <td>32,000</td>
     </tr>
     <tr>
       <td>14インチMacBook Pro（M5 Pro・M5 Max）</td>
-      <td>40,000円</td>
+      <td>40,000</td>
     </tr>
     <tr>
       <td>16インチMacBook Pro、PROLED XDRディスプレイ搭載の14・16インチMacBook Pro</td>
-      <td>48,000円</td>
+      <td>48,000</td>
     </tr>
     <tr>
       <td>iMac</td>
-      <td>28,000円</td>
+      <td>28,000</td>
     </tr>
     <tr>
       <td>Mac mini</td>
-      <td>16,000円</td>
+      <td>16,000</td>
     </tr>
     <tr>
       <td>iPad Pro（M5）</td>
-      <td>20,000円</td>
+      <td>20,000</td>
     </tr>
     <tr>
       <td>iPad Air（M4）</td>
-      <td>16,000円</td>
+      <td>16,000</td>
     </tr>
     <tr>
       <td>iPad mini</td>
-      <td>12,000円</td>
+      <td>12,000</td>
     </tr>
     <tr>
       <td>Apple Watch Ultra 4</td>
-      <td>16,000円</td>
+      <td>16,000</td>
     </tr>
     <tr>
       <td>Apple Watch Series 12／SE 3</td>
-      <td>8,000円</td>
+      <td>8,000</td>
     </tr>
     <tr>
       <td>AirPods Max 2</td>
-      <td>12,000円</td>
+      <td>12,000</td>
     </tr>
     <tr>
       <td>AirPods Pro 3</td>
-      <td>8,000円</td>
+      <td>8,000</td>
     </tr>
     <tr>
       <td>AirPods 5</td>
-      <td>4,000円</td>
+      <td>4,000</td>
     </tr>
     <tr>
       <td>HomePod</td>
-      <td>8,000円</td>
+      <td>8,000</td>
     </tr>
     <tr>
       <td>HomePod mini 2</td>
-      <td>4,000円</td>
+      <td>4,000</td>
     </tr>
     <tr>
       <td>iPad Air・iPad Pro用Magic Keyboard／Apple Pencil Pro</td>
-      <td>4,000円</td>
+      <td>4,000</td>
     </tr>
   </tbody>
 </table>

@@ -52,13 +52,13 @@ thumb: /assets/images/thumbs/apple-hatsuuri-rebates-sq.png
 
 ### いくら戻るかの早見表 {#hayami}
 
-| 税抜価格 | 経由（3%） | ＋事前（4.5%） | ＋分割（最大6%） |
+| 税抜（円） | 経由（3%） | ＋事前（4.5%） | ＋分割（最大6%） |
 |---|---|---|---|
-| 5万円 | 1,500pt | 2,250pt | 3,000pt |
-| 10万円 | 3,000pt | 4,500pt | 6,000pt |
-| 15万円 | 4,500pt | 6,750pt | 9,000pt |
-| 20万円 | 6,000pt | 9,000pt | 12,000pt |
-| 30万円 | 9,000pt | 13,500pt | 16,500pt |
+| 5万 | 1,500pt | 2,250pt | 3,000pt |
+| 10万 | 3,000pt | 4,500pt | 6,000pt |
+| 15万 | 4,500pt | 6,750pt | 9,000pt |
+| 20万 | 6,000pt | 9,000pt | 12,000pt |
+| 30万 | 9,000pt | 13,500pt | 16,500pt |
 
 30万円の買い物では分割払いの分が上限に当たるので、6%ではなく5.5%になります。楽天カードで払うと、カードのポイント（100円で1ポイント）もこれとは別につきます。
 
@@ -72,27 +72,27 @@ thumb: /assets/images/thumbs/apple-hatsuuri-rebates-sq.png
 
 Appleの初売りは、対象製品を買うと**Apple Gift Card**がもらえるセールです。リーベイツのよくある質問でも、ギフトカードの金額にかかわらず、対象製品の税抜価格に応じてポイントがつくと案内されています。
 
-| 対象製品 | 金額 |
+| 対象製品 | 金額（円） |
 |---|---|
-| iPhone 17／iPhone 16 | 12,000円 |
-| iPhone 17e | 8,000円 |
-| iPhone Air | 16,000円 |
-| MacBook Air（M5）／14インチMacBook Pro（M6） | 32,000円 |
-| 14インチMacBook Pro（M5 Pro・M5 Max） | 40,000円 |
-| 16インチMacBook Pro、PROLED XDRディスプレイ搭載の14・16インチMacBook Pro | 48,000円 |
-| iMac | 28,000円 |
-| Mac mini | 16,000円 |
-| iPad Pro（M5） | 20,000円 |
-| iPad Air（M4） | 16,000円 |
-| iPad mini | 12,000円 |
-| Apple Watch Ultra 4 | 16,000円 |
-| Apple Watch Series 12／SE 3 | 8,000円 |
-| AirPods Max 2 | 12,000円 |
-| AirPods Pro 3 | 8,000円 |
-| AirPods 5 | 4,000円 |
-| HomePod | 8,000円 |
-| HomePod mini 2 | 4,000円 |
-| iPad Air・iPad Pro用Magic Keyboard／Apple Pencil Pro | 4,000円 |
+| iPhone 17／iPhone 16 | 12,000 |
+| iPhone 17e | 8,000 |
+| iPhone Air | 16,000 |
+| MacBook Air（M5）／14インチMacBook Pro（M6） | 32,000 |
+| 14インチMacBook Pro（M5 Pro・M5 Max） | 40,000 |
+| 16インチMacBook Pro、PROLED XDRディスプレイ搭載の14・16インチMacBook Pro | 48,000 |
+| iMac | 28,000 |
+| Mac mini | 16,000 |
+| iPad Pro（M5） | 20,000 |
+| iPad Air（M4） | 16,000 |
+| iPad mini | 12,000 |
+| Apple Watch Ultra 4 | 16,000 |
+| Apple Watch Series 12／SE 3 | 8,000 |
+| AirPods Max 2 | 12,000 |
+| AirPods Pro 3 | 8,000 |
+| AirPods 5 | 4,000 |
+| HomePod | 8,000 |
+| HomePod mini 2 | 4,000 |
+| iPad Air・iPad Pro用Magic Keyboard／Apple Pencil Pro | 4,000 |
 
 ほかに、Beatsの3製品（4,000〜12,000円）も対象です。対象のiPhone（17・17e・16・Air）を買った人には、だるまのデザインの**AirTag**もつきます（全体で11万5,000個、なくなり次第終了）。
 
