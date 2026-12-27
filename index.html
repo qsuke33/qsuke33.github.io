@@ -53,21 +53,11 @@ layout: default
 
 {%- assign money = site.posts | where: "section", "money" -%}
 {%- assign reviews = site.posts | where_exp: "p", "p.section != 'money'" -%}
-{%- comment %} お金の記事もレビューも混ぜて、新しい順。いちばん新しい1本だけ大きく出す。「NEW」は公開から3日以内（見る人の端末の時計で判定） {%- endcomment %}
-{%- assign latest_n = 8 -%}
-{%- assign latest = site.posts | slice: 0, latest_n -%}
-{%- assign lead = latest | first -%}
+{%- comment %} お金の記事もレビューも混ぜて、新しい順。画像の大きさは全部そろえる（オーナー 2026-12-27「イラストがでかいとしょぼいから、全部揃えて」）。「NEW」は公開から3日以内（見る人の端末の時計で判定） {%- endcomment %}
+{%- assign latest = site.posts | slice: 0, 8 -%}
 <h2 class="section-title">新しい記事</h2>
-<a class="lead-card" href="{{ lead.url | relative_url }}">
-  <img src="{{ lead.image | relative_url }}" alt="" width="1200" height="630">
-  <span class="lead-text">
-    <h2>{{ lead.title }}</h2>
-    <span class="post-meta"><time datetime="{{ lead.date | date_to_xmlschema }}">{{ lead.date | date: '%Y年%-m月%-d日' }}</time>{% if lead.topic %}{% assign tp = site.data.topics | where: 'key', lead.topic | first %} ・ {{ tp.name }}{% elsif lead.category %} ・ {{ lead.category }}{% endif %}</span>
-  </span>
-</a>
-{%- assign rest = latest | slice: 1, latest_n %}
-{% include post-list.html posts=rest %}
-<script>(function(){var t=document.querySelectorAll(".lead-card time,.post-card time"),n=Date.now();for(var i=0;i<t.length;i++){var d=n-Date.parse(t[i].getAttribute("datetime"));if(d>=0&&d<3*864e5){var b=document.createElement("b");b.className="new";b.textContent="NEW";t[i].parentNode.insertBefore(b,t[i]);}}})();</script>
+{% include post-list.html posts=latest %}
+<script>(function(){var t=document.querySelectorAll(".post-card time"),n=Date.now();for(var i=0;i<t.length;i++){var d=n-Date.parse(t[i].getAttribute("datetime"));if(d>=0&&d<3*864e5){var b=document.createElement("b");b.className="new";b.textContent="NEW";t[i].parentNode.insertBefore(b,t[i]);}}})();</script>
 <p class="more"><a href="{{ '/money/' | relative_url }}">お金の記事をすべて見る（{{ money.size }}本）›</a></p>
 {% include topic-nav.html %}
 
