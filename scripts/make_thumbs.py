@@ -6,7 +6,7 @@
   thumb_sub: "2026年分の確定申告"          # 上に小さく出す文字（任意）
   thumb_color: "#1d5b8f"                   # 背景色（任意。なければカテゴリの色）
   thumb_icon: "medical"                    # イラスト（任意）：medical / gift / chart / phone / coins / chat / doc / house
-  #   / cart / card / piggy / wallet / megaphone / calendar / bars_up / bars_down
+  #   / cart / card / piggy / wallet / megaphone / calendar / bars_up / bars_down / plug / daruma / bag
   thumb_layout: "split"                    # 柄（任意）。なければ記事の順番で自動（LAYOUTS を参照）
 
 出力（記事のファイル名からスラッグを取る）：
@@ -221,7 +221,29 @@ def icon(d, kind, x, y, size, bg):
         d.rectangle(R(71, 46, 76, 58), fill=white)
         d.rectangle(R(84, 46, 89, 58), fill=white)
         d.line([P(80, 86), P(80, 98)], fill=white, width=lw * 2)
-
+    elif kind == "daruma":
+        # だるま（初売り・新年の話）と、ポイントのコイン
+        d.ellipse(R(8, 8, 86, 94), fill="#d8342c", outline=white, width=lw)
+        d.ellipse(R(22, 24, 72, 66), fill="#ffe9d2")
+        for cx in (37, 57):
+            d.ellipse(R(cx - 8, 36, cx + 8, 52), fill=white, outline=dark, width=lw)
+            d.ellipse(R(cx - 3.5, 41, cx + 3.5, 48), fill=dark)
+        d.arc(R(24, 24, 46, 44), 200, 320, fill=dark, width=lw * 2)
+        d.arc(R(48, 24, 70, 44), 220, 340, fill=dark, width=lw * 2)
+        d.arc(R(38, 48, 56, 62), 20, 160, fill="#d8342c", width=lw * 2)
+        for xx in (34, 47, 60):
+            d.line([P(xx, 72), P(xx, 88)], fill=ACCENT, width=lw * 2)
+        d.ellipse(R(62, 58, 100, 96), fill=ACCENT, outline=white, width=lw)
+        d.text(P(81, 77), "P", font=font(int(size * 0.22)), fill=dark, anchor="mm")
+    elif kind == "bag":
+        # 買い物の紙袋と、もどってくるポイント（ポイントサイトの話）
+        d.arc(R(26, 4, 62, 48), 180, 360, fill=white, width=lw * 2)
+        d.polygon([P(10, 26), P(78, 26), P(84, 94), P(4, 94)], fill=white)
+        d.polygon([P(10, 26), P(78, 26), P(79, 38), P(9, 38)], fill="#cfd8e0")
+        d.arc(R(20, 46, 60, 86), 200, 120, fill=bg, width=lw * 2)
+        d.polygon([P(18, 48), P(34, 58), P(16, 68)], fill=bg)
+        d.ellipse(R(56, 50, 100, 94), fill=ACCENT, outline=white, width=lw)
+        d.text(P(78, 72), "P", font=font(int(size * 0.26)), fill=dark, anchor="mm")
 
 def render_classic(w, h, lines, sub, color, kind):
     W, H = w * SS, h * SS
