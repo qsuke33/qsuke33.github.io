@@ -9,7 +9,7 @@ thumb_icon: "medical"
 thumb_sub: "2026年分の確定申告"
 image: /assets/images/thumbs/iryohi-kojo-yarikata.png
 thumb: /assets/images/thumbs/iryohi-kojo-yarikata-sq.png
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 {%- assign aff = site.affiliate -%}
 {%- assign rakuten_search = "https://search.rakuten.co.jp/search/mall/%E3%82%BB%E3%83%AB%E3%83%95%E3%83%A1%E3%83%87%E3%82%A3%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E7%A8%8E%E5%88%B6%E5%AF%BE%E8%B1%A1/" -%}
@@ -84,7 +84,7 @@ last_modified_at: 2026-12-24
 
 - 対象の市販薬（パッケージに「セルフメディケーション税控除対象」のマークがあるもの）の購入額から**1万2,000円を引いた額**を控除できます（上限8万8,000円）。
 - 健康診断や予防接種など、健康のための取り組みをしていることが条件です。
-- **医療費控除とはどちらか一方しか使えません**。どちらが得かは、計算ツールで比べられます。
+- **医療費控除とはどちらか一方しか使えません**。申告したあとは**もう一方に変えられない**ので、出す前に[どちらが得かを比べて]({{ '/tools/iryohi/' | relative_url }}#erabi)おきましょう。
 
 ドラッグストアのレシートには、対象の薬に印が付いていることが多いので、捨てずにとっておきましょう。通販で買うときも、商品ページの「セルフメディケーション税制対象」の表示が目印です。
 

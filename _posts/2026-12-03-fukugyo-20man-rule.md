@@ -10,7 +10,7 @@ thumb_icon: "coins"
 thumb_sub: "確定申告いる？いらない？"
 image: /assets/images/thumbs/fukugyo-20man-rule.png
 thumb: /assets/images/thumbs/fukugyo-20man-rule-sq.png
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 **「副業の収入が少しあるけど、確定申告っているの？」と迷っていませんか？**
@@ -81,6 +81,8 @@ last_modified_at: 2026-12-26
 - 医療費控除を受けるとき（→[医療費控除のやり方]({{ '/posts/2026/12/03/iryohi-kojo-yarikata/' | relative_url }})）
 - ふるさと納税の寄付先が6自治体以上、またはワンストップ特例を出していないとき（→[ワンストップ特例と確定申告どっち？]({{ '/posts/2026/12/03/furusato-onestop-kakuteishinkoku/' | relative_url }})）
 - 住宅ローン控除の1年目
+
+医療費控除のためだけに申告するなら、**医療費控除で戻る所得税**と、**副業の所得を書いて増える所得税**を先に比べましょう。増えるほうが多ければ、確定申告をしても所得税では得になりません。それぞれ[医療費控除シミュレーター]({{ '/tools/iryohi/' | relative_url }})と[副業の税金シミュレーター]({{ '/tools/fukugyo/' | relative_url }})で計算できます。
 
 ## 確定申告をしたほうが得なこともある
 
