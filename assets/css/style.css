@@ -396,3 +396,11 @@ a.tag { color: var(--muted); text-decoration: none; }
 .new { display: inline-block; margin-right: 6px; padding: 0 6px; border-radius: 3px; background: #b3261e; color: #fff; font-size: .68rem; line-height: 1.6; }
 .tool-chips { list-style: none; margin: 0 0 20px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .tool-chips a { display: block; padding: 6px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 999px; font-size: .88rem; font-weight: 700; line-height: 1.5; text-decoration: none; }
+
+/* 図面の絵柄の図（2026-12-28。scripts/zumen/ で作る）と、くわしい表をたたむ部品 */
+.post-body img[src*="/zu/"], .eyecatch[src*="/zu/"] { border-radius: 0; }
+.fold { margin: 14px 0; padding: 10px 14px; background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.fold summary { cursor: pointer; font-weight: 700; font-size: .95rem; color: var(--accent); }
+.fold[open] summary { margin-bottom: 6px; }
+.post-body .t-left td:nth-child(n+2), .post-body .t-left th:nth-child(n+2) { text-align: left; }
+.post-body .t-left td:first-child { min-width: 7.5em; }

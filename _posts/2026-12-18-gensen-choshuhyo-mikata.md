@@ -7,83 +7,44 @@ description: "年末調整のあとにもらう2026年分の源泉徴収票の�
 thumb_text: "源泉徴収票|ここを見る"
 thumb_icon: "doc"
 thumb_sub: "2026年分・年末調整のあと"
-image: /assets/images/thumbs/gensen-choshuhyo-mikata.png
-thumb: /assets/images/thumbs/gensen-choshuhyo-mikata-sq.png
-last_modified_at: 2026-12-25
+image: /assets/images/zu/gensen-choshuhyo-mikata/eye.png
+thumb: /assets/images/zu/gensen-choshuhyo-mikata/sq.png
+last_modified_at: 2026-12-28
 ---
 
-**「年末調整のあとに源泉徴収票をもらったけど、数字が多すぎてどこを見ればいいかわからない」ということはありませんか？**
+源泉徴収票は、**上の段の4つの数字**を見れば足ります。いちばん右の「源泉徴収税額」が、**2026年に払った所得税**（復興特別所得税を含む）です。
 
-結論から書くと、源泉徴収票は**上の段の4つの数字**だけ見ればほぼ足ります。「支払金額」から「給与所得控除後の金額」を出し、「所得控除の額の合計額」を引いて税率をかけたものが「源泉徴収税額」、つまり**その年に払った所得税**です。
+![国税庁の源泉徴収票の用紙。上の段に、1支払金額、2給与所得控除後の金額、3所得控除の額の合計額、4源泉徴収税額が左から並ぶ](/assets/images/zu/gensen-choshuhyo-mikata/yoshi.png)
 
-<div class="summary" markdown="1">
-<p class="summary-ttl">この記事のポイント</p>
+| 番号 | 何の金額か |
+|---|---|
+| **① 支払金額** | 2026年中に支払いが確定した給与の総額（額面の年収） |
+| **② 給与所得控除後の金額** | ①から給与所得控除を引いた金額 |
+| **③ 所得控除の額の合計額** | 社会保険料・基礎控除・扶養控除などの合計 |
+| **④ 源泉徴収税額** | 年末調整後の、1年分の所得税 |
+{: .t-left}
 
-- 見るのは**支払金額・給与所得控除後の金額・所得控除の額の合計額・源泉徴収税額**の4つ
-- 源泉徴収税額＝2026年に払った**所得税（復興特別所得税を含む）**
-- 2026年分は改正で**基礎控除などが引き上げ**。12月の年末調整でまとめて反映
-- 医療費控除やふるさと納税（6自治体以上）などは、**源泉徴収票を使って確定申告**
-</div>
+②と③が**空欄**なら、その会社では年末調整をしていません（確定申告で精算します）。
 
-自分の年収で、手取りや税金の内訳をざっくり知りたい人はシミュレーターが早いです。
-
-<p class="cta-inline"><a class="btn" href="{{ '/tools/tedori/' | relative_url }}">手取りと税金を計算する（無料・2026年の税制対応）</a></p>
+<p class="cta-inline"><a class="btn" href="{{ '/tools/tedori/' | relative_url }}">自分の年収で税金と手取りを計算する（無料）</a></p>
 
 {% include offers.html key="ideco" title="2027年の所得税を減らすなら" %}
 
-## 源泉徴収票はいつもらえる？
+## 年収400万円なら、所得税は約5.8万円
 
-会社は、源泉徴収票を**翌年の1月31日まで**に本人へ渡すことになっています（年の途中で退職した人は、退職から1か月以内）。12月の給与で年末調整をした会社なら、12月〜1月に受け取る人が多いはずです。
+![1万円札400枚の厚さ40ミリのうち、給与所得控除が124万円、所得控除が約163万円、税率がかかる分は約113万円。所得税は約5.8万円で厚さ0.6ミリ](/assets/images/zu/gensen-choshuhyo-mikata/satsu.png)
 
-紙ではなく、給与明細のサイトやアプリで受け取る会社もあります。
+年収400万円から控除を引くと、税率がかかるのは**約113万円分だけ**です。天引きされるお金の大半は、税金ではなく社会保険料です（→[年収400万円の手取り]({% post_url 2026-12-05-nenshu400-tedori %})）。
 
-## まず見る4つの数字
-
-源泉徴収票の上の段には、横に4つの金額が並んでいます。左から順にこう読みます。
-
-| 欄 | 書いてあるもの |
-|---|---|
-| **支払金額** | 2026年中に支払いが確定した給与の総額（いわゆる額面の年収） |
-| **給与所得控除後の金額** | 支払金額から給与所得控除を引いた金額（＝給与所得） |
-| **所得控除の額の合計額** | 社会保険料・基礎控除・扶養控除・生命保険料控除などの合計 |
-| **源泉徴収税額** | 年末調整後の、2026年分の所得税と復興特別所得税の合計 |
-
-<div class="point"><p><span class="point-ttl">ポイント</span>「給与所得控除後の金額」と「所得控除の額の合計額」は、<strong>年末調整をした人の源泉徴収票にだけ</strong>書かれます。ここが空欄なら、その会社では年末調整をしていない（確定申告で精算する）ということです。</p></div>
-
-### 所得控除の額の合計額に入るもの
-
-この欄は、次の控除の合計です。
-
-- 社会保険料控除（健康保険・厚生年金・雇用保険など）
-- 小規模企業共済等掛金控除（**iDeCoの掛金**もここ）
-- 生命保険料控除・地震保険料控除
-- 配偶者控除または配偶者特別控除、扶養控除、特定親族特別控除
-- 障害者控除・寡婦控除・ひとり親控除・勤労学生控除
-- 基礎控除
-
-医療費控除・寄附金控除（ふるさと納税）・雑損控除は年末調整では引けないので、**この合計には入りません**。これらを使う人は確定申告が必要です（ふるさと納税はワンストップ特例を使えば不要）。
-
-## 下の段で確かめたいところ
-
-上の4つのほかに、年末調整の申告書に書いた内容が反映されているかを確かめましょう。
-
-- **社会保険料等の金額**：給与から引かれた社会保険料と、iDeCoなどの小規模企業共済等掛金の合計。iDeCoの分は内訳として小さく書かれます
-- **生命保険料の控除額・地震保険料の控除額**：保険料控除申告書に書いた分
-- **住宅借入金等特別控除の額**：住宅ローン控除の2年目以降の人。1年目は確定申告なので、ここには出ません
-- **控除対象配偶者・扶養親族の数**：扶養控除等申告書のとおりか
-
-<div class="caution"><p><span class="point-ttl">チェック</span>iDeCoや生命保険の証明書を出したのに金額が入っていないときは、早めに会社の担当者に聞きましょう。間に合わなかった分は、確定申告で控除を受けられます。</p></div>
-
-## 年収400万円の場合の計算例
-
-独身・40歳未満・ボーナスなし、ほかの控除はなしという条件で、源泉徴収票の4つの数字がどうつながるかを計算してみます（社会保険料は協会けんぽの平均料率などで出した目安です）。
+<details class="fold" markdown="1">
+<summary>計算の内訳と税率を見る</summary>
 
 | 欄・計算 | 金額 |
 |---|---|
 | 支払金額 | 4,000,000円 |
 | 給与所得控除（400万円×20%＋44万円） | −1,240,000円 |
 | **給与所得控除後の金額** | **2,760,000円** |
-| 社会保険料（健康保険・厚生年金・雇用保険） | 約588,600円 |
+| 社会保険料（協会けんぽの平均料率などの目安） | 約588,600円 |
 | 基礎控除（2026年分） | 1,040,000円 |
 | **所得控除の額の合計額** | **約1,628,600円** |
 | 課税される所得（1,000円未満切り捨て） | 約1,131,000円 |
@@ -91,63 +52,76 @@ last_modified_at: 2026-12-25
 | 復興特別所得税（所得税の2.1%） | 約1,187円 |
 | **源泉徴収税額（100円未満切り捨て）** | **約57,700円** |
 
-<div class="bars">
-<p class="bars-ttl">年収400万円から税金がかかる所得になるまで</p>
-<div class="bar"><span>支払金額</span><span class="bar-track"><span class="bar-fill" style="width:100%">400万円</span></span></div>
-<div class="bar"><span>給与所得</span><span class="bar-track"><span class="bar-fill" style="width:69%">276万円</span></span></div>
-<div class="bar"><span>課税所得</span><span class="bar-track"><span class="bar-fill alt" style="width:28%">約113万円</span></span></div>
-<p class="bars-note">独身・40歳未満・ボーナスなしの目安。課税所得にだけ税率がかかります</p>
-</div>
+独身・40歳未満・ボーナスなし、ほかの控除はなしの場合です。税率は、課税される所得が195万円未満なら5%、195万円以上330万円未満なら10%（控除額97,500円）、330万円以上695万円未満なら20%（控除額427,500円）と上がります。
 
-<div class="point"><p><span class="point-ttl">ポイント</span>年収400万円でも、税率がかかるのは<strong>約113万円分だけ</strong>。所得税は年6万円弱で、天引きされるお金の大半は社会保険料です。税金と手取りの全体は<a href="{% post_url 2026-12-05-nenshu400-tedori %}">年収400万円の手取りはいくら？</a>にまとめています。</p></div>
+</details>
 
-所得税の税率は、課税される所得が195万円未満なら5%、195万円以上330万円未満なら10%（控除額97,500円）、330万円以上695万円未満なら20%（控除額427,500円）と、所得が多いほど上がります。
+## 下の段で、控除のもれを確かめる
+
+![源泉徴収票の下の段。5扶養の人数、6社会保険料等の金額、7生命保険料と地震保険料の控除額、8住宅借入金等特別控除の額の場所](/assets/images/zu/gensen-choshuhyo-mikata/shita.png)
+
+- **⑤ 扶養の人数**：配偶者の欄も合わせて、申告書に書いたとおりか
+- **⑥ 社会保険料等**：iDeCoの掛金もここ（内訳として小さく書かれます）
+- **⑦ 生命保険料・地震保険料**：申告書に書いた分があるか
+- **⑧ 住宅ローン控除**：2年目以降の人だけ。1年目は確定申告です
+
+証明書を出したのに入っていないときは、早めに会社へ。間に合わなければ、確定申告で控除を受けられます。
+
+<details class="fold" markdown="1">
+<summary>③の合計に入る控除・入らない控除を見る</summary>
+
+- **入る**：社会保険料、小規模企業共済等掛金（iDeCo）、生命保険料、地震保険料、配偶者・配偶者特別、扶養、特定親族特別、障害者、寡婦、ひとり親、勤労学生、基礎
+- **入らない**：医療費控除、寄附金控除（ふるさと納税）、雑損控除。使うなら確定申告が必要です（ふるさと納税はワンストップ特例を使えば不要）
+
+</details>
+
+## もらえる時期と、申告の期限
+
+![源泉徴収票をもらうのは翌年1月31日まで。還付申告は2027年1月1日から2031年12月31日までの5年間。申告の義務がある人は2027年2月16日から3月15日まで](/assets/images/zu/gensen-choshuhyo-mikata/jiku.png)
+
+- **もらえる時期**：翌年1月31日まで（途中で退職した人は退職から1か月以内）。アプリやサイトで渡す会社もあります
+- **還付申告**（税金が戻るだけの申告）：2027年1月1日から5年間。確定申告の期間を待たずに出せます。さかのぼれる年は[期限の一覧]({% post_url 2026-12-24-ideco-kakutei-shinkoku %}#sakanobori)へ
+- **申告の義務がある人**（副業の所得が20万円超など）：2027年2月16日〜3月15日
+
+## 確定申告をする人は、捨てずに保管
+
+次の人は、源泉徴収票を使って確定申告をします。申告書には①・④・⑥などの数字をそのまま入力します。
+
+1. **医療費控除**を受ける人（→[やり方]({% post_url 2026-12-03-iryohi-kojo-yarikata %})・[いくら戻るか計算]({{ '/tools/iryohi/' | relative_url }})）
+2. **ふるさと納税**の寄付先が6自治体以上か、ワンストップ特例を出していない人（→[どっち？]({% post_url 2026-12-03-furusato-onestop-kakuteishinkoku %})）
+3. **住宅ローン控除**の1年目の人
+4. **副業の所得**が20万円を超えた人（→[20万円ルール]({% post_url 2026-12-03-fukugyo-20man-rule %})）
+5. **iDeCoや保険の証明書**が年末調整に間に合わなかった人（→[やり方]({% post_url 2026-12-24-ideco-kakutei-shinkoku %})）
+
+<div class="caution"><p><span class="point-ttl">④が0円の人</span>還付申告をしても、戻る所得税はありません。戻るのは④の金額までです。</p></div>
 
 ## 2026年分で変わったところ
 
-2026年（令和8年）分は、税制改正で次のように変わりました（令和8年12月1日施行、令和8年分から適用）。
+- **基礎控除**：合計所得489万円以下の人は**104万円**に
+- **扶養に入れる条件**：給与だけなら年収**136万円以下**に（合計所得62万円以下）。アルバイト収入で外れていた家族も、扶養に入れることがあります
+- **月々の天引き**が変わるのは2027年1月から。2026年の差は、12月の年末調整でまとめて精算
+
+<details class="fold" markdown="1">
+<summary>改正の数字をくわしく見る</summary>
 
 | 項目 | 2026年分 |
 |---|---|
 | 基礎控除 | 合計所得489万円以下は**104万円**、489万円超655万円以下は67万円、655万円超2,350万円以下は62万円 |
 | 給与所得控除の最低額 | 65万円 → **74万円**（年収220万円以下の人に関係） |
 | 扶養親族などの所得の条件 | 合計所得58万円以下 → **62万円以下**（給与だけなら年収136万円以下） |
+{: .t-left}
 
-毎月の給与から引かれる源泉徴収の税額表が変わるのは**2027年1月から**です。2026年は1〜11月が改正前の天引きのままなので、その差は**12月の年末調整でまとめて精算**されます。
+令和8年12月1日施行、令和8年分から適用です。
 
-<div class="point"><p><span class="point-ttl">ポイント</span>家族のアルバイト収入などで扶養から外れていた人も、条件の引き上げで扶養に入れることがあります。年末調整の申告書に書いた内容と源泉徴収票の扶養の数を見比べておきましょう。</p></div>
+</details>
 
-## 源泉徴収票を使って確定申告が必要な人
+## 来年の税金を減らすなら
 
-会社員は年末調整で手続きが終わる人がほとんどですが、次の人は源泉徴収票をもとに確定申告をします（2026年分の確定申告は、2027年2月16日から3月15日まで）。
-
-1. **医療費控除を受ける人**：家族分も合わせて医療費が多かった年。やり方は[医療費控除のやり方]({% post_url 2026-12-03-iryohi-kojo-yarikata %})、いくら戻るかは[医療費控除シミュレーター]({{ '/tools/iryohi/' | relative_url }})で計算できます
-2. **ふるさと納税で確定申告が必要な人**：寄付先が6自治体以上、またはワンストップ特例を出していない人。[ワンストップ特例と確定申告どっち？]({% post_url 2026-12-03-furusato-onestop-kakuteishinkoku %})
-3. **住宅ローン控除の1年目の人**
-4. **副業の所得が20万円を超えた人**：[副業の20万円ルール]({% post_url 2026-12-03-fukugyo-20man-rule %})
-5. **iDeCoや保険の証明書が年末調整に間に合わなかった人**：[iDeCoの確定申告のやり方]({% post_url 2026-12-24-ideco-kakutei-shinkoku %})
-
-確定申告書を作るときは、源泉徴収票の「支払金額」「源泉徴収税額」「社会保険料等の金額」などをそのまま入力します。**源泉徴収票はなくさずに保管**しておきましょう。
-
-### 税金が戻るだけの申告なら、1月1日から出せる
-
-確定申告をする義務がない会社員が、医療費控除などで払いすぎた所得税を返してもらう申告を「還付申告」といいます。還付申告は**確定申告の期間（2月16日〜3月15日）を待たずに**出せます。
-
-- 2026年分は**2027年1月1日から5年間**出せます
-- 副業の所得が20万円を超えたなど、**確定申告をする義務がある人**は、3月15日までに申告します
-
-<div class="point"><p><span class="point-ttl">ポイント</span>まず源泉徴収票の「源泉徴収税額」を見ましょう。戻るのは、ここに書かれた所得税の範囲までです。<strong>0円なら、還付申告をしても戻る所得税はありません</strong>。</p></div>
-
-年末調整で出し忘れたiDeCoの掛金も、この申告で取り戻せます（→[さかのぼれる年と期限の一覧]({% post_url 2026-12-24-ideco-kakutei-shinkoku %}#sakanobori)）。
-
-## まとめ：4つの数字を見れば、来年の節税も見えてくる
-
-源泉徴収票は、まず**支払金額 → 給与所得控除後の金額 → 所得控除の額の合計額 → 源泉徴収税額**の順に見れば、1年分の所得税がどう決まったかがわかります。
-
-会社員が自分で所得税を減らす代表的な方法は、「所得控除の額の合計額」を増やすことです。iDeCoの掛金は全額がこの合計に入るので、来年の源泉徴収票の数字を変えたい人は、掛金でどれだけ税金が減るかを一度計算してみてください。
+③を増やすと、④が減ります。iDeCoの掛金は**全額が③に入ります**。
 
 <p class="cta-inline"><a class="btn" href="{{ '/tools/ideco/' | relative_url }}">iDeCoでいくら節税できるか計算する</a></p>
 
 {% include offers.html key="ideco" title="iDeCoを始めるなら" %}
 
-<p class="note">参考（公式の情報）：<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2030.htm" target="_blank" rel="noopener">国税庁「No.2030 還付申告」</a>、<a href="https://www.nta.go.jp/publication/pamph/hotei/tebikihtml/index.htm" target="_blank" rel="noopener">国税庁「令和8年分 給与所得の源泉徴収票等の法定調書の作成と提出の手引」</a>（各欄の記載要領）、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hotei/7411.htm" target="_blank" rel="noopener">国税庁「No.7411 「給与所得の源泉徴収票」の提出範囲と提出枚数等」</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1410.htm" target="_blank" rel="noopener">国税庁「No.1410 給与所得控除」</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2260.htm" target="_blank" rel="noopener">国税庁「No.2260 所得税の税率」</a>、<a href="https://www.nta.go.jp/users/gensen/2026kiso/index.htm" target="_blank" rel="noopener">国税庁「令和8年度税制改正による所得税の基礎控除の引上げ等について」</a>、<a href="https://www.nta.go.jp/publication/pamph/shotoku/0026004-015.pdf" target="_blank" rel="noopener">国税庁「令和8年度税制改正（個人所得課税）の資料」</a>、<a href="https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/nencho_all.pdf" target="_blank" rel="noopener">国税庁「令和8年分 年末調整のしかた」</a>、<a href="https://www.nta.go.jp/information/other/data/r08/kakushin_kaijo/index.htm" target="_blank" rel="noopener">国税庁「令和8年分確定申告期の確定申告会場のお知らせ」</a></p>
+<p class="note">参考（公式の情報）：<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2030.htm" target="_blank" rel="noopener">国税庁「No.2030 還付申告」</a>、<a href="https://www.nta.go.jp/publication/pamph/hotei/tebikihtml/index.htm" target="_blank" rel="noopener">国税庁「令和8年分 給与所得の源泉徴収票等の法定調書の作成と提出の手引」</a>（各欄の記載要領）、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hotei/7411.htm" target="_blank" rel="noopener">国税庁「No.7411 「給与所得の源泉徴収票」の提出範囲と提出枚数等」</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1410.htm" target="_blank" rel="noopener">国税庁「No.1410 給与所得控除」</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2260.htm" target="_blank" rel="noopener">国税庁「No.2260 所得税の税率」</a>、<a href="https://www.nta.go.jp/users/gensen/2026kiso/index.htm" target="_blank" rel="noopener">国税庁「令和8年度税制改正による所得税の基礎控除の引上げ等について」</a>、<a href="https://www.nta.go.jp/publication/pamph/shotoku/0026004-015.pdf" target="_blank" rel="noopener">国税庁「令和8年度税制改正（個人所得課税）の資料」</a>、<a href="https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/nencho_all.pdf" target="_blank" rel="noopener">国税庁「令和8年分 年末調整のしかた」</a>、<a href="https://www.nta.go.jp/information/other/data/r08/kakushin_kaijo/index.htm" target="_blank" rel="noopener">国税庁「令和8年分確定申告期の確定申告会場のお知らせ」</a>。用紙の画像：<a href="https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/hotei/23100051.htm" target="_blank" rel="noopener">国税庁「F1-1 給与所得の源泉徴収票」</a>の受給者交付用を加工して作成。お札の厚さ：<a href="https://www.boj.or.jp/about/education/oshiete/money/c15.htm" target="_blank" rel="noopener">日本銀行</a></p>
+
