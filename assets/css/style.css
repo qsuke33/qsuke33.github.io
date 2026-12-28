@@ -381,7 +381,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 .deadline-links .btn-sub { background: var(--card); color: var(--accent); border: 1px solid var(--accent); }
 .deadline-more { font-size: .88rem; text-align: center; }
 .deadline-notice summary { cursor: pointer; font-weight: 700; font-size: .9rem; line-height: 1.6; color: #7a5200; }
-.deadline-notice summary span { display: inline-block; margin-right: 8px; padding: 0 8px; border-radius: 999px; background: #7a5200; color: #fff; font-size: .75rem; }
+.deadline-notice summary span, .deadline-link span { display: inline-block; margin-right: 8px; padding: 0 8px; border-radius: 999px; background: #7a5200; color: #fff; font-size: .75rem; }
 .deadline-notice[open] summary { margin-bottom: 10px; }
 /* トップ：計算ツールへの細いリンク → 新しい記事 */
 .top-tools { display: flex; align-items: center; gap: 10px; margin: 4px 0 8px; padding: 8px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; color: var(--fg); text-decoration: none; }
@@ -393,6 +393,7 @@ a.tag { color: var(--muted); text-decoration: none; }
 .top-tools-text > span { display: block; font-size: .8rem; color: var(--accent); font-weight: 700; }
 .top-tools-go { color: var(--accent); font-size: 1.4rem; line-height: 1; }
 .deadline-notice { margin: 8px 0; padding: 7px 12px; border-width: 1px; border-radius: 10px; }
+.deadline-link { display: block; font-weight: 700; font-size: .9rem; line-height: 1.6; color: #7a5200; text-decoration: none; }
 .new { display: inline-block; margin-right: 6px; padding: 0 6px; border-radius: 3px; background: #b3261e; color: #fff; font-size: .68rem; line-height: 1.6; }
 .tool-chips { list-style: none; margin: 0 0 20px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .tool-chips a { display: block; padding: 6px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 999px; font-size: .88rem; font-weight: 700; line-height: 1.5; text-decoration: none; }

@@ -50,6 +50,14 @@ layout: default
 <script>(function(){var e=document.getElementById("deadline-onestop"),n=Date.now();if(e&&n>=Date.parse(e.getAttribute("data-from"))&&n<Date.parse(e.getAttribute("data-until")))e.hidden=false;})();</script>
 {%- endif %}
 {%- endif %}
+{%- comment %} Amazon初売りの案内。2027年1月7日の終了まで出し、1月8日0時に消える（日付は見る人の端末で判定） {%- endcomment %}
+{%- if build_day <= 20270107 %}
+{%- assign hatsuuri = site.posts | where: "slug", "amazon-hatsuuri" | first -%}
+{%- if hatsuuri %}
+<a class="deadline-notice deadline-link" id="deadline-amazon" href="{{ hatsuuri.url | relative_url }}" data-until="2027-01-08T00:00:00+09:00"><span>1月3日〜7日</span>Amazon初売りのポイント条件 ›</a>
+<script>(function(){var e=document.getElementById("deadline-amazon");if(e&&Date.now()>=Date.parse(e.getAttribute("data-until")))e.style.display="none";})();</script>
+{%- endif %}
+{%- endif %}
 
 {%- assign money = site.posts | where: "section", "money" -%}
 {%- assign reviews = site.posts | where_exp: "p", "p.section != 'money'" -%}
