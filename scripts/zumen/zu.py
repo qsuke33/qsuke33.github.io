@@ -46,12 +46,14 @@ def balloon(x,y,n,tx=None,ty=None,r=23,c=RED):
         d=math.hypot(tx-x,ty-y);o+=L(x+(tx-x)*r/d,y+(ty-y)*r/d,tx,ty,2.4,c)+f'<circle cx="{tx}" cy="{ty}" r="5.5" fill="{c}"/>'
     return o+f'<circle cx="{x}" cy="{y}" r="{r}" fill="#fff" stroke="{c}" stroke-width="3"/>'+T(x,y+10.5,n,30,'middle',700,c)
 def hatch(id,ang,gap,c=INK,w=1.3): return f'<pattern id="{id}" width="{gap}" height="{gap}" patternUnits="userSpaceOnUse" patternTransform="rotate({ang})"><line x1="0" y1="0" x2="0" y2="{gap}" stroke="{c}" stroke-width="{w}"/></pattern>'
+def tw(s,sz): return sum(1 if ord(c)>0x2fff or c in '〜→％・（）「」' else .5 for c in s)*sz  # おおよその文字幅
 def sheet(w,h,body,cells,defs='',big=False):
     """枠と表題欄（図名・条件・出典など）。cells=[(幅の割合, 見出し, 本文)]。big はサムネ用の大きい文字"""
     th,a1,a2,y1,y2=(118,28,38,40,92) if big else (80,21,26,27,60)
     o=R(4,4,w-8,h-8,3.4,INK,'#fff'); y=h-4-th; o+=L(4,y,w-4,y,2.4); x=4; tot=sum(c[0] for c in cells)
     for i,(k,a,b) in enumerate(cells):
         cw=(w-8)*k/tot
+        if tw(b,a2)+16>cw: print(f'※表題欄からはみ出す：{b}（文字 {tw(b,a2):.0f}＋16 > 枠 {cw:.0f}）')
         if i:o+=L(x,y,x,h-4,1.6)
         o+=T(x+12,y+y1,a,a1,c=THIN)+T(x+12,y+y2,b,a2,w=700 if i==0 else 400); x+=cw
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}"><defs>{defs}</defs>{o}{body}</svg>'
