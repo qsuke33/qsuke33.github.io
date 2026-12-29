@@ -118,6 +118,8 @@ main.wrap { padding-top: 20px; padding-bottom: 40px; }
 .tool-list strong { display: block; color: var(--accent); }
 .tool-list span { font-size: .85rem; color: var(--muted); }
 .tool-form select { width: 100%; max-width: 360px; padding: 8px 10px; font-size: 1rem; border: 1px solid var(--line); border-radius: 6px; background: #fff; color: var(--fg); font-weight: 400; }
+.tool-form .tool-more { display: grid; gap: 14px; }
+.tool-form .tool-more[hidden] { display: none; }
 .verdicts { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; text-align: left; }
 .verdicts li { padding: 10px 12px; border-radius: 8px; font-size: .9rem; line-height: 1.6; background: #eef6f2; }
 .verdicts li.v-over { background: #fdecea; }

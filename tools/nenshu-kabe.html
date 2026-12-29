@@ -1,13 +1,13 @@
 ---
 layout: default
-title: 年収の壁 早見表・判定ツール【2026年（令和8年）最新】178万・136万・130万円
-description: 2026年（令和8年）の「年収の壁」を一覧と判定ツールで確認できます。所得税178万円、配偶者控除136万円、配偶者特別控除169万円、特定親族特別控除159万・197万円、社会保険130万円（19〜22歳は150万円）、106万円の壁の撤廃に対応。
+title: 年収の壁 早見表・判定ツール【2027年・2026年対応】178万・136万・130万円
+description: 2027年（令和9年）と2026年の「年収の壁」を、一覧と判定ツールで確認できます。所得税178万円、配偶者控除136万円、社会保険130万円（19〜22歳は150万円）。2027年10月から従業員36人以上の会社に広がるパートの社会保険（週20時間以上）が、自分に当てはまるかもわかります。
 permalink: /tools/nenshu-kabe/
 ---
 <article class="page tool">
   <nav class="crumbs"><a href="{{ '/' | relative_url }}">ホーム</a> › <a href="{{ '/tools/' | relative_url }}">計算ツール</a></nav>
-  <h1 class="post-title">年収の壁 早見表・判定ツール（2026年版）</h1>
-  <p class="tool-lead">パート・アルバイトで働く人の<strong>年収（給与収入）を入れると、2026年（令和8年）のどの「壁」を超えるか</strong>がわかります。令和8年度税制改正で、所得税の壁は178万円、配偶者控除の壁は136万円に上がりました。</p>
+  <h1 class="post-title">年収の壁 早見表・判定ツール（2027年・2026年）</h1>
+  <p class="tool-lead">パート・アルバイトで働く人の<strong>年収（給与収入）を入れると、どの「壁」を超えるか</strong>がわかります。税金の壁（178万円・136万円など）は、<strong>2027年も2026年と同じ</strong>です。変わるのは社会保険で、<strong>2027年10月から、従業員36人以上の会社で週20時間以上働く人</strong>（学生を除く）も勤務先の社会保険に入ります。</p>
 
   <form id="calc" class="tool-form">
     <label>働く人の年収（給与・1〜12月の見込み）
@@ -21,7 +21,27 @@ permalink: /tools/nenshu-kabe/
       </select>
     </label>
     <label class="check"><input id="age60" type="checkbox"> 働く人が60歳以上</label>
-    <label class="check"><input id="ten20" type="checkbox"> 週20時間以上働いている（勤務先の社会保険に加入する可能性あり）</label>
+    <label>契約上の働く時間（残業は原則入れない）
+      <select id="hours">
+        <option value="u20">週20時間未満</option>
+        <option value="20">週20時間以上（フルタイムの4分の3未満）</option>
+        <option value="34">フルタイムの4分の3以上（週30時間くらいから）</option>
+      </select>
+    </label>
+    <div id="more20" class="tool-more" hidden>
+      <label>勤務先の従業員数
+        <select id="size">
+          <option value="51">51人以上</option>
+          <option value="36">36〜50人</option>
+          <option value="21">21〜35人</option>
+          <option value="11">11〜20人</option>
+          <option value="1">10人以下</option>
+          <option value="0">わからない</option>
+        </select>
+        <small>会社全体で、厚生年金に入っている人（フルタイムと、その4分の3以上働く人）の数です。</small>
+      </label>
+      <label class="check"><input id="gakusei" type="checkbox"> 働く人は学生（休学中・定時制・通信制は除く）</label>
+    </div>
     <button type="submit" class="btn btn-run">判定する</button>
   </form>
 
@@ -35,13 +55,35 @@ permalink: /tools/nenshu-kabe/
   <p class="tool-banner"><a href="{{ '/tools/tedori/' | relative_url }}">年収から手取りを計算する（手取り計算シミュレーター）</a></p>
 
   <div class="post-body">
-    <h2>2026年（令和8年）の年収の壁 一覧</h2>
+    <h2 id="shaho2027">2027年に変わるのは、パートの社会保険</h2>
+    <p>週20時間以上働く人が勤務先の社会保険（厚生年金・健康保険）に入る会社が、<strong>2027年10月から「36人以上」</strong>に広がります。年収が130万円より少なくても加入し、家族の扶養からは外れます。</p>
     <div class="table-scroll">
-    <table class="kabe-table">
+    <table class="kabe-table t-left">
+      <thead><tr><th>勤務先の従業員数</th><th>週20時間以上の人が加入する時期</th></tr></thead>
+      <tbody>
+        <tr><td>51人以上</td><td>すでに対象</td></tr>
+        <tr><td><strong>36〜50人</strong></td><td><strong>2027年10月から</strong></td></tr>
+        <tr><td>21〜35人</td><td>2029年10月から</td></tr>
+        <tr><td>11〜20人</td><td>2032年10月から</td></tr>
+        <tr><td>10人以下</td><td>2035年10月から</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <ul>
+      <li><strong>対象になる人</strong>：契約上の働く時間が週20時間以上で、2か月を超えて働く見込みがあり、学生ではない人です（休学中・定時制・通信制の学生などは対象）。働く時間がフルタイムの4分の3以上の人は、従業員数や学生かどうかに関係なく、原則として今も加入の対象です。</li>
+      <li><strong>従業員数の数え方</strong>：会社全体で厚生年金に入っている人（フルタイムと、その4分の3以上働く人）の数です。</li>
+      <li><strong>もっと早く入る場合</strong>：従業員数が足りない会社でも、働く人と会社が合意して先に加入していることがあります。</li>
+      <li><strong>保険料が3年間軽くなる制度</strong>：2027年10月に新しく対象になる会社が年金事務所に申し出ると、週20時間以上（フルタイムの4分の3未満）で月収13万円未満の人の保険料が通算3年間軽くなります。日本年金機構の例では、月収8万8,000円の人の負担は<strong>月12,500円から、1・2年目は6,250円、3年目は9,375円</strong>です。申し出は会社がするので、使うかどうかは勤務先に確かめましょう。</li>
+    </ul>
+
+    <h2 id="hayami">2027年・2026年の年収の壁 一覧</h2>
+    <p>税金の壁は、2027年分（令和9年分）も2026年分（令和8年分）も同じ金額です。</p>
+    <div class="table-scroll">
+    <table class="kabe-table t-left">
       <thead><tr><th>年収</th><th>何が起きる？</th><th>対象</th></tr></thead>
       <tbody>
-        <tr><td>自治体により<br>約100〜120万円</td><td>働く本人に<strong>住民税</strong>がかかり始める（金額は自治体と扶養の状況で異なる）</td><td>本人</td></tr>
-        <tr><td>週20時間以上</td><td>勤務先の<strong>社会保険（厚生年金・健康保険）に加入</strong>。「月8.8万円（年106万円）以上」という賃金の条件は、2026年10月1日になくなりました。今は従業員51人以上の会社などが対象で（学生は対象外）、この人数の条件も段階的に縮小されます</td><td>本人</td></tr>
+        <tr><td>112〜119万円<br>（自治体による）</td><td>働く本人に<strong>住民税</strong>がかかり始める。扶養する家族がいない人の場合で、東京23区などは119万円、ほかに115.5万円・112万円の自治体がある</td><td>本人</td></tr>
+        <tr><td>週20時間以上</td><td>勤務先の<strong>社会保険（厚生年金・健康保険）に加入</strong>。今は従業員51人以上の会社、<strong>2027年10月からは36人以上の会社</strong>が対象（学生は対象外）。「月8.8万円（年106万円）以上」という賃金の条件は、2026年10月1日になくなりました</td><td>本人</td></tr>
         <tr><td><strong>130万円</strong></td><td>家族の<strong>社会保険の扶養から外れる</strong>（自分で国民年金・国民健康保険などに加入）。19〜22歳（配偶者を除く）は150万円、60歳以上は180万円</td><td>本人</td></tr>
         <tr><td><strong>136万円</strong></td><td>家族が<strong>配偶者控除・扶養控除</strong>を受けられなくなる（配偶者は配偶者特別控除に切り替わる）。2025年は123万円</td><td>家族</td></tr>
         <tr><td>159万円</td><td>19〜22歳の子の<strong>特定親族特別控除</strong>が満額（63万円）でなくなり、段階的に減る</td><td>家族</td></tr>
@@ -63,12 +105,13 @@ permalink: /tools/nenshu-kabe/
 
     <h2>注意点</h2>
     <ul>
+      <li>178万円と136万円は、2026年分と2027年分だけの上乗せを含む金額です。今の法律のままなら、<strong>2028年分は所得税が168万円、配偶者控除・扶養控除が131万円</strong>になる計算です（物価に合わせて2年ごとに見直すことになっているので、変わる可能性があります）。</li>
       <li>この表は、給与収入だけの人を前提にした目安です。給与以外の所得（事業・年金など）がある場合は計算が異なります。</li>
       <li>配偶者控除・配偶者特別控除は、控除を受ける側（家族）の合計所得が1,000万円（年収約1,195万円）を超えると受けられません。</li>
       <li>税制は毎年のように改正されます。最終的には勤務先や税務署・お住まいの自治体で確認してください。</li>
     </ul>
-    <p class="updated">最終更新：2026年12月22日</p>
-    <p class="note">参考（公式の情報）：<a href="https://www.nenkin.go.jp/oshirase/taisetu/jigyosho/2026/202610/100104.html" target="_blank" rel="noopener">日本年金機構「短時間労働者に係る賃金要件が撤廃されました」</a>、<a href="https://www.nenkin.go.jp/oshirase/taisetu/jigyosho/2026/202605/0501.html" target="_blank" rel="noopener">日本年金機構「労働契約内容による年間収入での被扶養者の認定」</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1191.htm" target="_blank" rel="noopener">国税庁 No.1191 配偶者控除</a></p>
+    <p class="updated">最終更新：2026年12月29日</p>
+    <p class="note">参考（公式の情報）：<a href="https://www.mhlw.go.jp/tekiyoukakudai/seido/tanjikan" target="_blank" rel="noopener">厚生労働省「パート・アルバイトの方への社会保険の適用について」</a>、<a href="https://www.nenkin.go.jp/tokusetsu/santei.files/tirashi_tyouseiseido.pdf" target="_blank" rel="noopener">日本年金機構「短時間労働者の社会保険料負担を支援する制度」（PDF）</a>、<a href="https://www.nta.go.jp/publication/pamph/gensen/2026kaisei.pdf" target="_blank" rel="noopener">国税庁「源泉所得税の改正のあらまし」（令和8年4月、PDF）</a>、<a href="https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2026/08taikou_01.htm" target="_blank" rel="noopener">財務省「令和8年度税制改正の大綱」</a>、<a href="https://www.city.sendai.jp/shiminze-kikaku/kurashi/tetsuzuki/zekin/kojin/kaisei/r8.html" target="_blank" rel="noopener">仙台市（住民税119万円）</a>、<a href="https://www.city.kagoshima.lg.jp/soumu/zeimu/shiminzei/8_zeiseikaisei.html" target="_blank" rel="noopener">鹿児島市（同115.5万円）</a>、<a href="https://www.city.kameoka.kyoto.jp/soshiki/20/3102.html" target="_blank" rel="noopener">亀岡市（同112万円）</a>、<a href="https://www.nenkin.go.jp/oshirase/taisetu/jigyosho/2026/202610/100104.html" target="_blank" rel="noopener">日本年金機構「短時間労働者に係る賃金要件が撤廃されました」</a>、<a href="https://www.nenkin.go.jp/oshirase/taisetu/jigyosho/2026/202605/0501.html" target="_blank" rel="noopener">日本年金機構「労働契約内容による年間収入での被扶養者の認定」</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1191.htm" target="_blank" rel="noopener">国税庁 No.1191 配偶者控除</a></p>
   </div>
   {% include related-tools.html %}
 </article>
@@ -76,19 +119,29 @@ permalink: /tools/nenshu-kabe/
 <script>
 (function () {
   var $ = function (id) { return document.getElementById(id); };
-  function item(state, text) {
-    return '<li class="v-' + state + '"><span class="v-mark">' + (state === 'over' ? '超えている' : state === 'ok' ? 'OK' : '注意') + '</span>' + text + '</li>';
+  function item(state, text, mark) {
+    return '<li class="v-' + state + '"><span class="v-mark">' + (mark || (state === 'over' ? '超えている' : state === 'ok' ? 'OK' : '注意')) + '</span>' + text + '</li>';
   }
   function calc() {
     var v = parseFloat($('income').value); if (!isFinite(v) || v < 0) v = 0;
-    var who = $('who').value, ten20 = $('ten20').checked;
+    var who = $('who').value, hours = $('hours').value, size = $('size').value, gakusei = $('gakusei').checked;
     var out = [];
 
-    if (ten20) out.push(item('warn', '週20時間以上なので、勤務先の社会保険に加入する可能性があります（会社の規模などの条件あり）。'));
+    // 社会保険：勤務先で加入する（join）なら、130万円の扶養の判定はしない
     var shaho = $('age60').checked && who !== 'student' ? 180 : who === 'student' ? 150 : 130;
-    out.push(v >= shaho
-      ? item('over', '社会保険の扶養（' + shaho + '万円）を超えています。自分で社会保険に加入する必要があります。')
-      : item('ok', '社会保険の扶養（' + shaho + '万円）の範囲内です' + (shaho - v <= 10 ? '（あと' + Math.round((shaho - v) * 10) / 10 + '万円）' : '') + '。'));
+    var join = hours === '34' || (hours === '20' && !gakusei && size === '51');
+    var START = { '36': ['36〜50人', '2027年10月'], '21': ['21〜35人', '2029年10月'], '11': ['11〜20人', '2032年10月'], '1': ['10人以下', '2035年10月'] };
+    var later = hours === '20' && !gakusei ? START[size] : null;
+    if (join) {
+      out.push(item('warn', '勤務先の社会保険に加入する対象です。年収が' + shaho + '万円より少なくても加入し、家族の扶養からは外れます。', '加入'));
+    } else {
+      out.push(v >= shaho
+        ? item('over', '社会保険の扶養の条件（' + shaho + '万円未満）を超えています。自分で国民年金・国民健康保険などに加入する必要があります。')
+        : item('ok', '社会保険の扶養（' + shaho + '万円）の範囲内です' + (shaho - v <= 10 ? '（あと' + Math.round((shaho - v) * 10) / 10 + '万円）' : '') + '。'));
+      if (later) out.push(item('warn', '<strong>' + later[1] + 'から</strong>、年収に関係なく勤務先の社会保険に加入する対象になります（従業員' + later[0] + 'の会社）。家族の扶養からは外れます。'));
+      else if (hours === '20' && gakusei) out.push(item('ok', '学生なので、週20時間以上でも勤務先の社会保険の対象外です。'));
+      else if (hours === '20') out.push(item('warn', '勤務先の従業員数を確かめましょう。51人以上なら今すでに、36〜50人なら2027年10月から、年収に関係なく勤務先の社会保険に加入します。'));
+    }
 
     if (who === 'spouse') {
       if (v <= 136) out.push(item('ok', '家族は配偶者控除（38万円）を受けられます。'));
@@ -107,11 +160,17 @@ permalink: /tools/nenshu-kabe/
 
     out.push(v > 178 ? item('over', '本人に所得税がかかります（178万円超）。')
       : item('ok', '本人に所得税はかかりません（178万円以下）。'));
-    out.push(v > 100 ? item('warn', '本人に住民税がかかる可能性があります（約100〜120万円から。自治体により異なる）。')
-      : item('ok', '住民税はかからないことが多い年収です（自治体により異なる）。'));
+    var minor = who === 'child' && v <= 209 ? 'ただし、翌年の1月1日に18歳未満なら、年収209万円まではかかりません。' : '';
+    out.push(v > 119 ? item('over', '本人に住民税がかかります（119万円超）。' + minor)
+      : v > 112 ? item('warn', '本人に住民税がかかる可能性があります（112万円・115.5万円・119万円のどれを超えるとかかるかは、自治体により異なる）。' + minor)
+      : item('ok', '本人に住民税はかかりません（112万円以下）。'));
 
     $('verdicts').innerHTML = out.join('');
   }
+  function toggle() { $('more20').hidden = $('hours').value !== '20'; }
+  $('hours').addEventListener('change', toggle);
+  $('who').addEventListener('change', function () { $('gakusei').checked = $('who').value === 'student'; });
+  toggle();
   $('calc').addEventListener('submit', function (e) {
     e.preventDefault();
     if (document.activeElement) document.activeElement.blur();
