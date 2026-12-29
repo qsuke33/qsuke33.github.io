@@ -3,6 +3,7 @@ title: "Amazon初売り2027はいつから？ポイントアップのエント�
 category: ポイント活用
 section: money
 topic: kakei
+last_modified_at: 2026-12-29
 description: "2027年のAmazon初売りは1月3日（日）9時から7日（木）23:59まで。ポイントアップキャンペーンは12月29日からエントリーでき、期間中に合計1万円（税込）以上の買い物で、上限5,000ポイントの上乗せがあります。日程、もらう手順、還元率ごとの早見表、対象外の注意をAmazonの公式発表で確かめてまとめました。"
 thumb_text: "Amazon初売り|1/3 9時から"
 thumb_color: "#1f5a5c"
@@ -35,9 +36,10 @@ thumb: /assets/images/thumbs/amazon-hatsuuri-sq.png
 
 | 内容 | 期間 |
 |---|---|
-| エントリー | 12月29日（火）0:00〜1月7日（木）23:59 |
-| セール | 1月3日（日）9:00〜1月7日（木）23:59 |
-| 福袋 | 1月3日（日）9:00〜（なくなり次第終了） |
+| エントリー | 12月29日（火）0:00<br>〜1月7日（木）23:59 |
+| セール | 1月3日（日）9:00<br>〜1月7日（木）23:59 |
+| 福袋 | 1月3日（日）9:00から<br>（なくなり次第終了） |
+{: .t-left}
 
 ポイントアップの対象になる買い物の期間は、セールと同じです。**1月3日の9時より前に買った分は、対象に入りません**。
 
@@ -101,8 +103,46 @@ thumb: /assets/images/thumbs/amazon-hatsuuri-sq.png
 | プレミアムブランド | ダイソン、デロンギ、SK-II など |
 | 新春プロ厳選の逸品家電 | PC、テレビ、冷蔵庫、調理家電 |
 | 暮らしが変わる家電 | ロボット掃除機、洗濯乾燥機、イヤホン |
+{: .t-left}
 
 <p class="cta-inline"><a class="btn btn-amazon" href="https://www.amazon.co.jp/fukubukuro{% if site.affiliate.amazon_tag != "" %}?tag={{ site.affiliate.amazon_tag }}{% endif %}" target="_blank" rel="sponsored noopener">Amazonの福袋のページを見る</a></p>
+
+## 私が買って使っている物（レビューあり）
+
+買い替えや買い足しを考えていた人向けに、写真つきのレビューを書いた物から4つ選びました。**初売りで安くなるか、ポイントアップの対象になるかは、品ごとに違います**。買う前に、商品のページと[キャンペーンのページ](https://www.amazon.co.jp/events/pointupcampaign/{% if site.affiliate.amazon_tag != "" %}?tag={{ site.affiliate.amazon_tag }}{% endif %}){:target="_blank" rel="sponsored noopener"}で確かめてください。
+
+<div class="pick">
+<img src="{{ '/assets/images/posts/tapo-p110m/1.jpg' | relative_url }}" alt="Tapo P110M 本体と2個入りの箱" loading="lazy" width="112" height="112">
+<div>
+<p class="pick-who">家電の電気代を知りたい、切り忘れをなくしたい</p>
+<p>コンセントに挿すスマートプラグ。スマホで電源を切れて、つないだ機器の電気代の目安もわかります。電気ストーブなどの電熱器具には使えません。</p>
+<p class="pick-links"><a href="{{ '/posts/2026/12/20/tapo-p110m/' | relative_url }}">Tapo P110Mのレビュー</a><a href="https://www.amazon.co.jp/dp/B0C9PYJZJ7/{% if site.affiliate.amazon_tag != "" %}?tag={{ site.affiliate.amazon_tag }}{% endif %}" target="_blank" rel="sponsored noopener">Amazonで見る</a></p>
+</div>
+</div>
+<div class="pick">
+<img src="{{ '/assets/images/posts/xiaomi-monitor-light/7.jpg' | relative_url }}" alt="モニターの上に掛けて点灯したXiaomiのライト" loading="lazy" width="112" height="112">
+<div>
+<p class="pick-who">夜のパソコンで手元が暗い</p>
+<p>モニターの上に掛けるライト。机にスタンドを置かずにすみます。厚さ32mmまでのデスクトップ用モニター向けです。</p>
+<p class="pick-links"><a href="{{ '/posts/2026/11/29/xiaomi-monitor-light/' | relative_url }}">Xiaomiライトのレビュー</a><a href="https://www.amazon.co.jp/dp/B08W2C5W59/{% if site.affiliate.amazon_tag != "" %}?tag={{ site.affiliate.amazon_tag }}{% endif %}" target="_blank" rel="sponsored noopener">Amazonで見る</a></p>
+</div>
+</div>
+<div class="pick">
+<img src="{{ '/assets/images/posts/lg-40u990a/6.jpg' | relative_url }}" alt="LG 40U990A-Wにウィンドウを3つ並べたところ" loading="lazy" width="112" height="112">
+<div>
+<p class="pick-who">画面が狭くて、ウィンドウの切り替えが多い</p>
+<p>39.7インチの横長モニター。1枚の画面にウィンドウを3つ並べられます。買う前に、机の幅と奥行きを測っておきましょう。</p>
+<p class="pick-links"><a href="{{ '/posts/2026/12/02/lg-40u990a/' | relative_url }}">LG 40U990A-Wのレビュー</a><a href="https://www.amazon.co.jp/dp/B0FJKNH2M6/{% if site.affiliate.amazon_tag != "" %}?tag={{ site.affiliate.amazon_tag }}{% endif %}" target="_blank" rel="sponsored noopener">Amazonで見る</a></p>
+</div>
+</div>
+<div class="pick">
+<img src="{{ '/assets/images/posts/bambu-a1-mini/1.jpg' | relative_url }}" alt="棚の上に置いたBambu Lab A1 mini" loading="lazy" width="112" height="112">
+<div>
+<p class="pick-who">3Dプリンターを始めてみたい</p>
+<p>水平出しなどの調整を自動でしてくれる機種。本体は幅347×奥行315×高さ365mmで、まわりにも少し余裕が要ります。</p>
+<p class="pick-links"><a href="{{ '/posts/2026/12/18/bambu-a1-mini/' | relative_url }}">Bambu Lab A1 miniのレビュー</a><a href="https://www.amazon.co.jp/dp/B0CRYJBKQQ/{% if site.affiliate.amazon_tag != "" %}?tag={{ site.affiliate.amazon_tag }}{% endif %}" target="_blank" rel="sponsored noopener">Amazonで見る</a></p>
+</div>
+</div>
 
 ## Apple製品を買うなら、Appleの初売りが先
 

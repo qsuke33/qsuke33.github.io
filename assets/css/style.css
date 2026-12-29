@@ -405,3 +405,11 @@ a.tag { color: var(--muted); text-decoration: none; }
 .fold[open] summary { margin-bottom: 6px; }
 .post-body .t-left td:nth-child(n+2), .post-body .t-left th:nth-child(n+2) { text-align: left; }
 .post-body .t-left td:first-child { min-width: 7.5em; }
+
+/* 写真と短い説明で、レビュー済みの物を並べる（Amazon初売りの記事） */
+.pick { display: flex; gap: 14px; align-items: flex-start; padding: 14px 0; border-top: 1px solid var(--line); }
+.pick > img { flex: 0 0 112px; width: 112px; height: 112px; margin: 0; object-fit: cover; border-radius: 4px; }
+.pick > div { flex: 1; min-width: 0; }
+.pick p { margin: 0 0 4px; font-size: .92rem; line-height: 1.7; }
+.pick .pick-who { font-weight: 700; font-size: 1rem; line-height: 1.5; }
+.pick .pick-links { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 6px 0 0; font-weight: 700; }
