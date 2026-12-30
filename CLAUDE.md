@@ -110,7 +110,7 @@
 - front matter に `description`（120字前後。商品名・型番・主な特徴・「実際の写真でレビュー」）を必ず入れる。
 - 見出し（結論・よいところ）にも商品名を入れる。型番・英語名・カタカナ表記（例：Xiaomi／シャオミ）も本文に入れる。
 - 写真の alt は1枚ずつ内容を書く（例：「〇〇を電球色で点灯したところ」）。同じ alt を使い回さない。
-- 記事どうしを内部リンクでつなぐ（「あわせて読みたい」は自動）。Search Console は設定済み：旧アドレス用は `_config.yml` の webmaster_verifications、新アドレス https://qsuke33.com/ 用（qsuke99 アカウント、2026-12-10 確認済み）は `_layouts/default.html` の google-site-verification メタタグ。どちらも消さない（消すと所有権の確認が外れる）。
+- 記事どうしを内部リンクでつなぐ。「あわせて読みたい」は、先頭の2本を `_data/related.yml` で選び、3本目は同じカテゴリの新しい記事が自動で入る（書いていない記事は3本とも自動。計算ツールの下の3本も同じファイル。2026-12-30）。新しい記事を出したら1行足し、期限のあるセールの記事は `ended` に最終日を書く。Search Console は設定済み：旧アドレス用は `_config.yml` の webmaster_verifications、新アドレス https://qsuke33.com/ 用（qsuke99 アカウント、2026-12-10 確認済み）は `_layouts/default.html` の google-site-verification メタタグ。どちらも消さない（消すと所有権の確認が外れる）。
 
 ## X（旧Twitter）の運用ルール（オーナーの指示、2026-11-29）
 

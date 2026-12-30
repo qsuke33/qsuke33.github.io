@@ -1,4 +1,16 @@
 {%- comment -%} 計算ツールのページ下部に、他のツールへのリンクを表示する（今いるページは除く） {%- endcomment -%}
+{%- comment -%} ツールに合う記事は _data/related.yml の tools で選ぶ（2026-12-30。ツールを使った人が、続きの手続きや制度の記事へ進めるように） {%- endcomment -%}
+{%- assign tool_posts = "" | split: "" -%}
+{%- for s in site.data.related.tools[page.url] -%}
+  {%- assign tp = site.posts | where: "slug", s | first -%}
+  {%- if tp -%}{%- assign tool_posts = tool_posts | push: tp -%}{%- endif -%}
+{%- endfor -%}
+{%- if tool_posts.size > 0 %}
+<section class="related-posts">
+  <h2>あわせて読みたい</h2>
+  {% include post-list.html posts=tool_posts %}
+</section>
+{%- endif %}
 {% include blogmura.html lead="このツールが役に立ったら、応援クリックしてもらえるとうれしいです" %}
 <section class="related-tools">
   <h2>ほかの計算ツール</h2>

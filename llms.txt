@@ -14,7 +14,7 @@ sitemap: false
 - 運営者のプロフィール: {{ '/profile/' | absolute_url }}
 - 計算はすべてブラウザの中で行い、入力内容は送信しません。
 
-## 計算ツール（2026年・令和8年の制度に対応、無料）
+## 計算ツール（2026年・令和8年の制度に対応。手取りと年収の壁は2027年にも対応。無料）
 {% for t in site.data.tools %}
 - [{{ t.name }}]({{ t.url | absolute_url }}): {{ t.summary }}
 {%- endfor %}

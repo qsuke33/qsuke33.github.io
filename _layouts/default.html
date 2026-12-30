@@ -11,6 +11,8 @@
   {%- else %}
   {% seo %}
   {%- endif %}
+  {%- comment -%} 検索結果や Discover で、記事の画像を大きく出してよいと伝える（Google 公式の設定。2026-12-30） {%- endcomment %}
+  <meta name="robots" content="max-image-preview:large">
   <meta name="google-site-verification" content="pJcn_YIa20-zCRCse1PiOUXfebgoDL8W5MZMF-TLFuc" />
   {% feed_meta %}
 </head>

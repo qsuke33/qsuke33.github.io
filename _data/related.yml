@@ -1,0 +1,57 @@
+# 「あわせて読みたい」（記事の下）と計算ツールの下に出す記事。
+# 記事のスラッグ（_posts のファイル名の日付を除いた部分）で書く。
+# - posts：記事ごとに、次に読むと役に立つ記事を2本。3本目は、同じカテゴリの新しい記事が自動で入る。
+#   ここに書いていない新しい記事は、3本とも自動（同じカテゴリの新しい順）になる。
+# - tools：ツールごとに3本。
+# - ended：終わったセールの記事。書いた日の翌日からは、自動の枠にも手で選んだ枠にも出さない（記事は残る）。
+ended:
+  apple-hatsuuri-rebates: 20270101
+  amazon-hatsuuri: 20270107
+posts:
+  shisan-4000man: [nisa-nenshi-yarukoto, rakuten-keizaiken]
+  filament-case: [bambu-petg-matte, bambu-a1-mini]
+  rakuten-keizaiken: [rakuten-rebates, nenkaihi-muryo-card]
+  rakuten-tsushinhi: [nenmatsu-koteihi-minaoshi, kabunushi-yutai-moraikata]
+  xiaomi-monitor-light: [lg-40u990a, boox-picco]
+  boox-picco: [xiaomi-monitor-light, tapo-p110m]
+  lg-40u990a: [xiaomi-monitor-light, pc-denkidai]
+  fukugyo-20man-rule: [gensen-choshuhyo-mikata, iryohi-kojo-yarikata]
+  furusato-onestop-kakuteishinkoku: [furusato-nenmatsu, iryohi-kojo-yarikata]
+  iryohi-kojo-yarikata: [ideco-kakutei-shinkoku, gensen-choshuhyo-mikata]
+  furusato-nenmatsu: [furusato-onestop-kakuteishinkoku, nenshu400-tedori]
+  ideco-jogen-hikiage: [ideco-kakutei-shinkoku, nisa-nenshi-yarukoto]
+  ideco-nenmatsu-chosei: [ideco-kakutei-shinkoku, gensen-choshuhyo-mikata]
+  nenshu400-tedori: [gensen-choshuhyo-mikata, nenmatsu-koteihi-minaoshi]
+  jutaku-loan-full-loan-toushi: [nenshu400-jutaku-loan, shisan-4000man]
+  jutaku-loan-kojo-nenmatsu: [nenshu400-jutaku-loan, gensen-choshuhyo-mikata]
+  nenshu400-jutaku-loan: [jutaku-loan-full-loan-toushi, nenshu400-tedori]
+  nisa-sbi-rakuten: [nisa-nenshi-yarukoto, kabunushi-yutai-moraikata]
+  teppay-jre-bank: [welkatsu-toushi-point, nenkaihi-muryo-card]
+  welkatsu-toushi-point: [teppay-jre-bank, nisa-sbi-rakuten]
+  bambu-petg-matte: [bambu-a1-mini, filament-case]
+  bambu-a1-mini: [bambu-petg-matte, tapo-p110m]
+  gensen-choshuhyo-mikata: [iryohi-kojo-yarikata, nenshu400-tedori]
+  kabunushi-yutai-moraikata: [rakuten-tsushinhi, nisa-sbi-rakuten]
+  nenkaihi-muryo-card: [rakuten-keizaiken, teppay-jre-bank]
+  zeisei-kaisei-taiko-2027: [2027-1gatsu-kawaru-okane, nisa-nenshi-yarukoto]
+  pc-denkidai: [tapo-p110m, nenmatsu-koteihi-minaoshi]
+  tapo-p110m: [pc-denkidai, bambu-a1-mini]
+  kodomo-nisa: [nisa-nenshi-yarukoto, nisa-sbi-rakuten]
+  nenmatsu-koteihi-minaoshi: [rakuten-tsushinhi, pc-denkidai]
+  ideco-kakutei-shinkoku: [iryohi-kojo-yarikata, ideco-jogen-hikiage]
+  nisa-nenshi-yarukoto: [nisa-sbi-rakuten, kodomo-nisa]
+  amazon-hatsuuri: [nenkaihi-muryo-card, tapo-p110m]
+  apple-hatsuuri-rebates: [rakuten-rebates, rakuten-keizaiken]
+  rakuten-rebates: [rakuten-keizaiken, nenkaihi-muryo-card]
+  2027-1gatsu-kawaru-okane: [zeisei-kaisei-taiko-2027, kodomo-nisa]
+tools:
+  /tools/tedori/: [nenshu400-tedori, gensen-choshuhyo-mikata, 2027-1gatsu-kawaru-okane]
+  /tools/fukugyo/: [fukugyo-20man-rule, gensen-choshuhyo-mikata, iryohi-kojo-yarikata]
+  /tools/nenshu-kabe/: [2027-1gatsu-kawaru-okane, gensen-choshuhyo-mikata, nenshu400-tedori]
+  /tools/furusato/: [furusato-onestop-kakuteishinkoku, furusato-nenmatsu, iryohi-kojo-yarikata]
+  /tools/ideco/: [ideco-jogen-hikiage, ideco-kakutei-shinkoku, nisa-nenshi-yarukoto]
+  /tools/fire/: [shisan-4000man, nisa-nenshi-yarukoto, nisa-sbi-rakuten]
+  /tools/iryohi/: [iryohi-kojo-yarikata, ideco-kakutei-shinkoku, gensen-choshuhyo-mikata]
+  /tools/loan/: [nenshu400-jutaku-loan, jutaku-loan-full-loan-toushi, jutaku-loan-kojo-nenmatsu]
+  /tools/taishokukin/: [ideco-jogen-hikiage, shisan-4000man, nisa-nenshi-yarukoto]
+  /rakuten-mobile/: [rakuten-tsushinhi, rakuten-keizaiken, nenmatsu-koteihi-minaoshi]
