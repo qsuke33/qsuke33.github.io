@@ -38,6 +38,7 @@ posts:
   pc-denkidai: [tapo-p110m, nenmatsu-koteihi-minaoshi]
   tapo-p110m: [pc-denkidai, bambu-a1-mini]
   hakko-fx600: [bambu-a1-mini, bambu-petg-matte]
+  ergotron-lx: [lg-40u990a, xiaomi-monitor-light]
   kodomo-nisa: [nisa-nenshi-yarukoto, nisa-sbi-rakuten]
   nenmatsu-koteihi-minaoshi: [rakuten-tsushinhi, pc-denkidai]
   ideco-kakutei-shinkoku: [iryohi-kojo-yarikata, ideco-jogen-hikiage]
