@@ -92,6 +92,7 @@ last_modified_at: 2026-12-28
 3. **[住宅ローン控除の1年目]({% post_url 2026-12-31-jutaku-loan-kojo-1nenme %})**の人
 4. **副業の所得**が20万円を超えた人（→[20万円ルール]({% post_url 2026-12-03-fukugyo-20man-rule %})）
 5. **iDeCoや保険の証明書**が年末調整に間に合わなかった人（→[やり方]({% post_url 2026-12-24-ideco-kakutei-shinkoku %})）
+6. **2026年の途中で転職・退職した人**で、合算の年末調整が済んでいない人（→[見分け方]({% post_url 2027-01-01-tenshoku-kakutei-shinkoku %})）
 
 <div class="caution"><p><span class="point-ttl">④が0円の人</span>還付申告をしても、戻る所得税はありません。戻るのは④の金額までです。</p></div>
 

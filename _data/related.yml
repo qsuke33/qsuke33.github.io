@@ -47,6 +47,7 @@ posts:
   apple-hatsuuri-rebates: [rakuten-rebates, rakuten-keizaiken]
   rakuten-rebates: [rakuten-keizaiken, nenkaihi-muryo-card]
   2027-1gatsu-kawaru-okane: [zeisei-kaisei-taiko-2027, kodomo-nisa]
+  tenshoku-kakutei-shinkoku: [gensen-choshuhyo-mikata, ideco-kakutei-shinkoku]
 tools:
   /tools/tedori/: [nenshu400-tedori, gensen-choshuhyo-mikata, 2027-1gatsu-kawaru-okane]
   /tools/fukugyo/: [fukugyo-20man-rule, gensen-choshuhyo-mikata, iryohi-kojo-yarikata]
