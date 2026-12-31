@@ -1,7 +1,7 @@
 # 「あわせて読みたい」（記事の下）と計算ツールの下に出す記事。
 # 記事のスラッグ（_posts のファイル名の日付を除いた部分）で書く。
 # - posts：記事ごとに、次に読むと役に立つ記事を2本。3本目は、同じカテゴリの新しい記事が自動で入る。
-#   ここに書いていない新しい記事は、3本とも自動（同じカテゴリの新しい順）になる。
+#   3本書いた記事は、書いた3本がそのまま出る。ここに書いていない新しい記事は、3本とも自動（同じカテゴリの新しい順）になる。
 # - tools：ツールごとに3本。
 # - ended：終わったセールの記事。書いた日の翌日からは、自動の枠にも手で選んだ枠にも出さない（記事は残る）。
 ended:
@@ -12,9 +12,9 @@ posts:
   filament-case: [bambu-petg-matte, bambu-a1-mini]
   rakuten-keizaiken: [rakuten-rebates, nenkaihi-muryo-card]
   rakuten-tsushinhi: [nenmatsu-koteihi-minaoshi, kabunushi-yutai-moraikata]
-  xiaomi-monitor-light: [lg-40u990a, boox-picco]
+  xiaomi-monitor-light: [lg-40u990a, ergotron-lx, boox-picco]
   boox-picco: [xiaomi-monitor-light, tapo-p110m]
-  lg-40u990a: [xiaomi-monitor-light, pc-denkidai]
+  lg-40u990a: [ergotron-lx, xiaomi-monitor-light, pc-denkidai]
   fukugyo-20man-rule: [gensen-choshuhyo-mikata, iryohi-kojo-yarikata]
   furusato-onestop-kakuteishinkoku: [furusato-nenmatsu, iryohi-kojo-yarikata]
   iryohi-kojo-yarikata: [ideco-kakutei-shinkoku, gensen-choshuhyo-mikata]
