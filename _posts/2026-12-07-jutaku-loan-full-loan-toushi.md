@@ -90,6 +90,7 @@ thumb: /assets/images/thumbs/jutaku-loan-full-loan-toushi-sq.png
 
 1年目の申告が終わると、**2年目以降の分の申告書が税務署からまとめて届きます**。あとは毎年1枚ずつ、勤め先の年末調整で出すだけです。
 
+- [住宅ローン控除1年目の確定申告のやり方]({% post_url 2026-12-31-jutaku-loan-kojo-1nenme %})
 - [住宅ローン控除の年末調整のやり方【2年目以降】]({{ '/posts/2026/12/07/jutaku-loan-kojo-nenmatsu/' | relative_url }})
 
 ## まとめ：控除と金利の差を見て、お金の置き場所を決める

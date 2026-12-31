@@ -3,7 +3,7 @@
 2026-12-28 オーナー「イラストはAIっぽい画一的な感じを排除」「断然Aの方向で」。お金を**測れる物**として、製図の約束ごとで描く。
 
 ## 動かし方
-1. 道具を広げる（作業環境ごとに1回）：`tar xzf /mnt/project-files/tools/zumen-tools.tgz -C ~`。図を描く Chromium と、公開と同じ Jekyll が入っていて、入れ直しは要らない（リポジトリには入れない）。Duet の共有フォルダがない環境では、npm の `@sparticuz/chromium`・`playwright-core` を `~/zumen-tools/node` に入れれば図は描ける
+1. 道具を広げる（作業環境ごとに1回）：`tar xzf /mnt/project-files/tools/zumen-tools.tgz -C ~`。図を描く Chromium と、公開と同じ Jekyll が入っていて、入れ直しは要らない（リポジトリには入れない）。Duet の共有フォルダがない環境では、npm の `@sparticuz/chromium`・`playwright-core` を `~/zumen-tools/node` に入れれば図は描ける（Playwright と Chromium が最初から入っているクラウド環境なら、`node_modules/playwright-core` を入っているものへのリンクに、`@sparticuz/chromium` を `executablePath` が `/opt/pw-browsers/chromium` を返すだけの小さな代わりにすれば、入れ直しは要らない）
 2. `figs/<記事のスラッグ>.py` を書く（手本：`figs/gensen-choshuhyo-mikata.py`）
 3. `python3 scripts/zumen/figs/<スラッグ>.py` → `assets/images/zu/<スラッグ>/` に PNG ができる
 4. front matter：`image: /assets/images/zu/<スラッグ>/eye.png`（1200×630）、`thumb: …/sq.png`（480×480）。`thumb_text` は画像の説明文に使うので残す
@@ -46,4 +46,6 @@
 | 勾配図（坂の急さ） | 毎月の額で、いつ・いくらに届くか |
 | 建具表（壁・錠つきの扉・開いた扉） | 年齢や条件で、できることが変わる話 |
 | 伸縮する筒 | 上限・枠が前より広がった話 |
+| 升（入る量） | 「払った税金の分まで」など、受け皿の大きさで決まる額 |
+| 立面図＋部品番号 | 書類が、家のどの部分を証明するか |
 - 新しい描き方を作ったら、この表に足す。

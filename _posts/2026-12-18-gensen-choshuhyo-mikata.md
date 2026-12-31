@@ -89,7 +89,7 @@ last_modified_at: 2026-12-28
 
 1. **医療費控除**を受ける人（→[やり方]({% post_url 2026-12-03-iryohi-kojo-yarikata %})・[いくら戻るか計算]({{ '/tools/iryohi/' | relative_url }})）
 2. **ふるさと納税**の寄付先が6自治体以上か、ワンストップ特例を出していない人（→[どっち？]({% post_url 2026-12-03-furusato-onestop-kakuteishinkoku %})）
-3. **住宅ローン控除**の1年目の人
+3. **[住宅ローン控除の1年目]({% post_url 2026-12-31-jutaku-loan-kojo-1nenme %})**の人
 4. **副業の所得**が20万円を超えた人（→[20万円ルール]({% post_url 2026-12-03-fukugyo-20man-rule %})）
 5. **iDeCoや保険の証明書**が年末調整に間に合わなかった人（→[やり方]({% post_url 2026-12-24-ideco-kakutei-shinkoku %})）
 
