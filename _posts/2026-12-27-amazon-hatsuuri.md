@@ -3,7 +3,7 @@ title: "Amazon初売り2027はいつから？ポイントアップのエント�
 category: ポイント活用
 section: money
 topic: kakei
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 description: "2027年のAmazon初売りは1月3日（日）9時から7日（木）23:59まで。ポイントアップキャンペーンは12月29日からエントリーでき、期間中に合計1万円（税込）以上の買い物で、上限5,000ポイントの上乗せがあります。日程、もらう手順、還元率ごとの早見表、対象外の注意をAmazonの公式発表で確かめてまとめました。"
 thumb_text: "Amazon初売り|1/3 9時から"
 thumb_color: "#1f5a5c"
@@ -109,7 +109,7 @@ thumb: /assets/images/thumbs/amazon-hatsuuri-sq.png
 
 ## 私が買って使っている物（レビューあり）
 
-買い替えや買い足しを考えていた人向けに、写真つきのレビューを書いた物から4つ選びました。**初売りで安くなるか、ポイントアップの対象になるかは、品ごとに違います**。買う前に、商品のページと[キャンペーンのページ](https://www.amazon.co.jp/events/pointupcampaign/{% if site.affiliate.amazon_tag != "" %}?tag={{ site.affiliate.amazon_tag }}{% endif %}){:target="_blank" rel="sponsored noopener"}で確かめてください。
+買い替えや買い足しを考えていた人向けに、写真つきのレビューを書いた物から6つ選びました。**初売りで安くなるか、ポイントアップの対象になるかは、品ごとに違います**。買う前に、商品のページと[キャンペーンのページ](https://www.amazon.co.jp/events/pointupcampaign/{% if site.affiliate.amazon_tag != "" %}?tag={{ site.affiliate.amazon_tag }}{% endif %}){:target="_blank" rel="sponsored noopener"}で確かめてください。
 
 <div class="pick">
 <img src="{{ '/assets/images/posts/tapo-p110m/1.jpg' | relative_url }}" alt="Tapo P110M 本体と2個入りの箱" loading="lazy" width="112" height="112">
@@ -136,11 +136,27 @@ thumb: /assets/images/thumbs/amazon-hatsuuri-sq.png
 </div>
 </div>
 <div class="pick">
+<img src="{{ '/assets/images/posts/ergotron-lx/1.jpg' | relative_url }}" alt="エルゴトロン LXの白い腕で、モニターを裏から支えているところ" loading="lazy" width="112" height="112">
+<div>
+<p class="pick-who">モニターの下の机を空けたい</p>
+<p>机の奥にはさんで付けるモニターアーム。前に買った1台は、10年くらい使っても壊れていません。付けられるのは、スタンドなしで3.2〜11.3kgのモニターです。</p>
+<p class="pick-links"><a href="{{ '/posts/2026/12/31/ergotron-lx/' | relative_url }}">エルゴトロン LXのレビュー</a><a href="https://www.amazon.co.jp/dp/B01FW15TV6/{% if site.affiliate.amazon_tag != "" %}?tag={{ site.affiliate.amazon_tag }}{% endif %}" target="_blank" rel="sponsored noopener">Amazonで見る</a></p>
+</div>
+</div>
+<div class="pick">
 <img src="{{ '/assets/images/posts/bambu-a1-mini/1.jpg' | relative_url }}" alt="棚の上に置いたBambu Lab A1 mini" loading="lazy" width="112" height="112">
 <div>
 <p class="pick-who">3Dプリンターを始めてみたい</p>
 <p>水平出しなどの調整を自動でしてくれる機種。本体は幅347×奥行315×高さ365mmで、まわりにも少し余裕が要ります。</p>
 <p class="pick-links"><a href="{{ '/posts/2026/12/18/bambu-a1-mini/' | relative_url }}">Bambu Lab A1 miniのレビュー</a><a href="https://www.amazon.co.jp/dp/B0CRYJBKQQ/{% if site.affiliate.amazon_tag != "" %}?tag={{ site.affiliate.amazon_tag }}{% endif %}" target="_blank" rel="sponsored noopener">Amazonで見る</a></p>
+</div>
+</div>
+<div class="pick">
+<img src="{{ '/assets/images/posts/hakko-fx600/1.jpg' | relative_url }}" alt="青いグリップの白光 FX600-02と、こて台" loading="lazy" width="112" height="112">
+<div>
+<p class="pick-who">3Dプリントした部品に、ねじ穴を付けたい</p>
+<p>200〜500℃をダイヤルで合わせられるはんだこて。私はM3の金属のねじ穴を埋め込むのに使いました。こて台は別売りです。</p>
+<p class="pick-links"><a href="{{ '/posts/2026/12/30/hakko-fx600/' | relative_url }}">白光 FX600-02のレビュー</a><a href="https://www.amazon.co.jp/dp/B006MQD7M4/{% if site.affiliate.amazon_tag != "" %}?tag={{ site.affiliate.amazon_tag }}{% endif %}" target="_blank" rel="sponsored noopener">Amazonで見る</a></p>
 </div>
 </div>
 
