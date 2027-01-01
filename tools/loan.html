@@ -37,11 +37,12 @@ permalink: /tools/loan/
 
   {% include offers.html key="loan" title="住宅ローンを比べるなら" %}
   <p class="tool-banner"><a href="{{ '/posts/2026/12/07/nenshu400-jutaku-loan/' | relative_url }}">くわしく読む：年収400万円で住宅ローンはいくら借りられる？</a></p>
-  <p class="tool-banner"><a href="{{ '/posts/2026/12/07/jutaku-loan-kojo-nenmatsu/' | relative_url }}">くわしく読む：住宅ローン控除の年末調整のやり方（2年目以降）</a>／<a href="{{ '/posts/2026/12/31/jutaku-loan-kojo-1nenme/' | relative_url }}">1年目の確定申告のやり方</a></p>
+  <p class="tool-banner"><a href="{{ '/posts/2026/12/07/jutaku-loan-kojo-nenmatsu/' | relative_url }}">くわしく読む：住宅ローン控除の年末調整のやり方（2年目以降）</a></p>
+  <p class="tool-banner"><a href="{{ '/posts/2026/12/31/jutaku-loan-kojo-1nenme/' | relative_url }}">くわしく読む：住宅ローン控除1年目の確定申告のやり方</a></p>
   <section class="post-body">
     <h2>金利が上がったら？（元利均等・同じ条件で比較）</h2>
     <div class="table-scroll">
-      <table class="kabe-table"><thead><tr><th>金利</th><th>毎月の返済額</th><th>総返済額</th><th>今の条件との差（総額）</th></tr></thead><tbody id="ratetable"></tbody></table>
+      <table class="kabe-table hayami"><thead><tr><th>金利</th><th>毎月の<br>返済額（円）</th><th>総返済額<br>（万円）</th><th>今との差<br>（万円）</th></tr></thead><tbody id="ratetable"></tbody></table>
     </div>
     <p>変動金利は、半年ごとに金利が見直されるのが一般的です。ただし多くの銀行では、返済額は5年間変わらず、上がるときも前の1.25倍までという決まり（5年ルール・125%ルール）があります。返済額が変わらなくても、内訳の利息が増えて元金の減りが遅くなります。</p>
 
@@ -66,6 +67,7 @@ permalink: /tools/loan/
 (function () {
   var $ = function (id) { return document.getElementById(id); };
   var num = function (id) { var v = parseFloat($(id).value); return isFinite(v) && v > 0 ? v : 0; };
+  var fmt = function (v, k) { return Math.round(v / (k || 1)).toLocaleString('ja-JP'); };
   var yen = function (v) { return Math.round(v).toLocaleString('ja-JP') + '円'; };
 
   function annuity(P, r, n) {
@@ -101,7 +103,7 @@ permalink: /tools/loan/
     var steps = [0, 0.5, 1, 1.5, 2];
     $('ratetable').innerHTML = steps.map(function (d) {
       var rr = r + d / 100, a = annuity(P, rr, n);
-      return '<tr><td>' + (rr * 100).toFixed(2) + '%' + (d ? '（+' + d + '%）' : '（今の条件）') + '</td><td>' + yen(a.first) + '</td><td>' + yen(a.total) + '</td><td>' + (d ? '+' + yen(a.total - base.total) : '—') + '</td></tr>';
+      return '<tr><td>' + (rr * 100).toFixed(2) + '%' + '<br><span class="hy-sub">' + (d ? '+' + d + '%' : '今の条件') + '</span></td><td>' + fmt(a.first) + '</td><td>' + fmt(a.total, 10000) + '</td><td>' + (d ? '+' + fmt(a.total - base.total, 10000) : '—') + '</td></tr>';
     }).join('');
   }
 

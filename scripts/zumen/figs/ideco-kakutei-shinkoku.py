@@ -22,7 +22,7 @@ def dan():
     b+=T(188,452,'2段：反映ずみ',29,'middle',700)+T(188,484,'上の段がiDeCoの掛金',23,'middle')
     b+=T(532,452,'1段：反映なし',29,'middle',700,RED)+T(532,484,'取り戻す手続きをする',23,'middle')
     b+=f'<rect x="52" y="300" width="272" height="44" rx="20" fill="none" stroke="{RED}" stroke-width="3.4"/><rect x="396" y="300" width="272" height="44" rx="20" fill="none" stroke="{RED}" stroke-width="3.4" stroke-dasharray="10 7"/>'
-    return sheet(W,H,b,[(31,'図名','2段か、1段か'),(51,'条件','月2.3万円の例・数字は見本'),(18,'出典','国税庁')])
+    return sheet(W,H,b,[(31,'図名','反映の見分け方'),(51,'条件','月2.3万円の例・数字は見本'),(18,'出典','国税庁')])
 # 2 分岐器：会社でやり直すか、確定申告か（上から見た線路）
 def rail(pts,g=15,c=INK,wd=4.4,ties=True):
     b='';lines=[[],[]]

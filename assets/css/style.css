@@ -258,6 +258,11 @@ main.wrap { padding-top: 20px; padding-bottom: 40px; }
 .post-card, .post-card a { min-width: 0; max-width: 100%; }
 .card-text h2 { overflow-wrap: anywhere; }
 .hayami td, .hayami th { text-align: right; white-space: nowrap; }
+.hayami td:last-child, .kabe-wrap td:last-child { color: inherit; }
+.kabe-wrap td:first-child, .kabe-wrap td:last-child { white-space: normal; }
+.kabe-wrap th { white-space: nowrap; }
+.tan-i { margin: 0 0 4px; text-align: right; }
+@media (max-width: 430px) { .post-body .hayami th, .post-body .hayami td { padding-left: 3px; padding-right: 3px; } .hayami th { font-size: .82rem; } }
 .hayami td:first-child, .hayami th:first-child { text-align: left; }
 .note-s { font-size: .82rem; color: var(--muted); }
 .hayami .hy-sub { font-size: .76rem; color: var(--muted); }
