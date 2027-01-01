@@ -420,3 +420,24 @@ a.tag { color: var(--muted); text-decoration: none; }
 .pick p { margin: 0 0 4px; font-size: .92rem; line-height: 1.7; }
 .pick .pick-who { font-weight: 700; font-size: 1rem; line-height: 1.5; }
 .pick .pick-links { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 6px 0 0; font-weight: 700; }
+
+/* 見出し・表・箇条書き・写真の説明を見分けやすく（2027-01-01。共通の見た目。ここより上の同じ部品の指定より優先） */
+/* 見出し：大見出しは図面の外枠と同じ墨の線、小見出しは左に印。自分の本文に近づけ、前の話からは離す */
+.post-body h2 { margin: 2.5em 0 .7em; padding-bottom: 6px; border-bottom: 2px solid var(--fg); line-height: 1.5; }
+.post-body h3 { margin: 2.1em 0 .5em; padding-left: 10px; border-left: 4px solid var(--accent); line-height: 1.5; }
+.post-body h2 + h3 { margin-top: 1.1em; }
+.post-body h2 + p, .post-body h3 + p { margin-top: 0; }
+.post-body .offers h2, .post-body .card-text h2 { margin: 6px 0 10px; padding: 0; border: 0; font-size: 1.05rem; }
+.post-body .card-text h2 { margin: 2px 0 4px; font-size: 1rem; line-height: 1.5; }
+/* 表：見出しの行に色を敷き、数字はけたの幅をそろえる */
+.post-body table, .result-table, .breakdown table { font-variant-numeric: tabular-nums; }
+.post-body th, .kabe-table th { background: #ecebe4; border-bottom: 1px solid var(--fg); line-height: 1.5; }
+.post-body th, .post-body td { padding: 8px 6px; }
+.post-body td { line-height: 1.6; }
+/* 箇条書き：行の間より、項目の間を広く。左の空きは詰める */
+.post-body ul, .post-body ol { padding-left: 1.5em; }
+.post-body li + li, .post-body li > ul { margin-top: .5em; }
+/* 写真の説明：写真の左端にそろえて、写真のすぐ下に */
+.post-body .caption { margin: -10px 0 24px; text-align: left; line-height: 1.6; }
+/* 広告のボタンと説明の間に空いていた、計測用の1pxの画像の余白をなくす */
+.offer img[width="1"] { margin: 0; height: 1px; }
