@@ -434,9 +434,9 @@ a.tag { color: var(--muted); text-decoration: none; }
 .post-body th, .kabe-table th { background: #ecebe4; border-bottom: 1px solid var(--fg); line-height: 1.5; }
 .post-body th, .post-body td { padding: 8px 6px; }
 .post-body td { line-height: 1.6; }
-/* 箇条書き：行の間より、項目の間を広く。左の空きは詰める */
-.post-body ul, .post-body ol { padding-left: 1.5em; }
-.post-body li + li, .post-body li > ul { margin-top: .5em; }
+/* 箇条書き：行の間より、項目の間を広く。左の空きは詰める。クラスのない箇条書きだけ（記事やツールの一覧のカードには効かせない） */
+.post-body ul:where(:not([class])), .post-body ol:where(:not([class])) { padding-left: 1.5em; }
+.post-body :where(ul, ol):where(:not([class])) > li + li, ul.post-body > li + li, ol.post-body > li + li, .post-body li > ul:where(:not([class])) { margin-top: .5em; }
 /* 写真の説明：写真の左端にそろえて、写真のすぐ下に */
 .post-body .caption { margin: -10px 0 24px; text-align: left; line-height: 1.6; }
 /* 広告のボタンと説明の間に空いていた、計測用の1pxの画像の余白をなくす */
