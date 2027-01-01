@@ -253,6 +253,16 @@ def icon(d, kind, x, y, size, bg):
         d.text(P(50, 62.5), "福", font=font(int(size * 0.32), 900), fill="#d8342c", anchor="mm")
         for px, py, r in ((4, 14, 3.2), (20, 5, 2.4), (80, 8, 3.2), (96, 20, 2.4), (97, 48, 2.8), (3, 52, 2.6)):
             d.ellipse(R(px - r, py - r, px + r, py + r), fill=ACCENT)
+    elif kind == "books":
+        # 積んだ本3冊と、いちばん上に開いた本（本のセールの話）
+        for x0, y0, x1, y1, c in ((8, 78, 92, 94, red), (14, 62, 86, 78, ACCENT), (6, 46, 80, 62, "#5aa9d6")):
+            d.rounded_rectangle(R(x0, y0, x1, y1), radius=size * 0.03, fill=c, outline=white, width=lw)
+            d.rectangle(R(x0 + 10, y0 + 2, x0 + 14, y1 - 2), fill=white)
+        d.polygon([P(46, 16), P(14, 8), P(14, 36), P(46, 44)], fill=white)
+        d.polygon([P(46, 16), P(78, 8), P(78, 36), P(46, 44)], fill="#dfe6ec")
+        for yy in (17, 24, 31):
+            d.line([P(20, yy - 1), P(40, yy + 4)], fill="#9aa8b4", width=lw)
+            d.line([P(52, yy + 4), P(72, yy - 1)], fill="#9aa8b4", width=lw)
 
 def render_classic(w, h, lines, sub, color, kind):
     W, H = w * SS, h * SS
