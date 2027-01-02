@@ -6,6 +6,15 @@ description: 3Dプリンター、モニター、電子ペーパー端末、ス�
 permalink: /reviews/
 ---
 <p>自分で実際に買って、良かったと思えたものだけを紹介しています。</p>
+{%- comment %} Amazon初売りの案内（トップと同じ1行）。2027年1月8日0時に消える（日付は見る人の端末で判定）。1/8の直しのときに外す {%- endcomment %}
+{%- assign build_day = site.time | date: "%Y%m%d" | plus: 0 -%}
+{%- if build_day <= 20270107 %}
+{%- assign hatsuuri = site.posts | where: "slug", "amazon-hatsuuri" | first -%}
+{%- if hatsuuri %}
+<a class="deadline-notice deadline-link" id="deadline-amazon" href="{{ hatsuuri.url | relative_url }}" data-until="2027-01-08T00:00:00+09:00"><span>1月3日〜7日</span>Amazon初売りのポイント条件 ›</a>
+<script>(function(){var e=document.getElementById("deadline-amazon");if(e&&Date.now()>=Date.parse(e.getAttribute("data-until")))e.style.display="none";})();</script>
+{%- endif %}
+{%- endif %}
 {%- assign reviews = site.posts | where_exp: "p", "p.section != 'money'" -%}
 {%- if reviews.size > 0 %}
 {% include post-list.html posts=reviews %}
