@@ -263,6 +263,18 @@ def icon(d, kind, x, y, size, bg):
         for yy in (17, 24, 31):
             d.line([P(20, yy - 1), P(40, yy + 4)], fill="#9aa8b4", width=lw)
             d.line([P(52, yy + 4), P(72, yy - 1)], fill="#9aa8b4", width=lw)
+    elif kind == "donburi":
+        # 湯気の立つどんぶりと箸（外食・食費の話）
+        for xx in (34, 50, 66):
+            d.line([P(xx, 24), P(xx + 4, 18), P(xx - 2, 12), P(xx + 2, 5)], fill=white, width=lw, joint="curve")
+        d.line([P(58, 40), P(96, 12)], fill=ACCENT, width=int(size * 0.035))
+        d.line([P(64, 42), P(99, 20)], fill=ACCENT, width=int(size * 0.035))
+        d.pieslice(R(12, 26, 88, 70), 180, 360, fill="#a8683c", outline=white, width=lw)
+        for xx, yy in ((24, 38), (38, 32), (54, 34), (66, 40)):
+            d.arc(R(xx, yy, xx + 14, yy + 10), 190, 350, fill="#e8c9a0", width=lw)
+        d.pieslice(R(6, 8, 94, 92), 0, 180, fill=red, outline=white, width=lw)
+        d.rectangle(R(36, 88, 64, 96), fill=red, outline=white, width=lw)
+        d.line([P(13, 62), P(87, 62)], fill=white, width=lw)
 
 def render_classic(w, h, lines, sub, color, kind):
     W, H = w * SS, h * SS
